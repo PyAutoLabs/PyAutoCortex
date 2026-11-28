@@ -9,9 +9,11 @@ Just opened — nothing submitted yet.
 
 ## Runs
 
+- 417743 — open — gpu — 2026-11-28 — stage 1 step B at SLACS-like redshifts: fitted shear of 1,000 full-size sightlines at z_l 0.2, z_s 0.6 (seeds 0-999, 20 tasks x 50), three cases each, power law + shear refits from three starts, fit tolerance 1e-7; GPU array 0-19, one A100 each, at most 4 at a time; label population_zl0.2_zs0.6
 
 ## Log
 
+- 2026-11-28 — run — 417743 submitted: stage 1 step B at SLACS-like redshifts: fitted shear of 1,000 full-size sightlines at z_l 0.2, z_s 0.6 (seeds 0-999, 20 tasks x 50), three cases each, power law + shear refits from three starts, fit tolerance 1e-7; GPU array 0-19, one A100 each, at most 4 at a time; label population_zl0.2_zs0.6
 - 2026-11-28 — run — 417590 finished — wall 0:28: stage 1 step B, the rest of the 1,000 sightlines: fitted shear of 900 full-size sightlines (seeds 100-999, 18 tasks x 50), three cases each, power law + shear refits from three starts, fit tolerance 1e-7; GPU array 2-19, one A100 each, at most 4 at a time — 18/18 tasks completed, 900/900 sightlines fitted, none failed; tasks took 0:21 to 0:28 on one A100 each, the array 2:01 from first start to last end, about 7.2 GPU-hours
 - 2026-11-28 — run — 417590 submitted: stage 1 step B, the rest of the 1,000 sightlines: fitted shear of 900 full-size sightlines (seeds 100-999, 18 tasks x 50), three cases each, power law + shear refits from three starts, fit tolerance 1e-7; GPU array 2-19, one A100 each, at most 4 at a time
 - 2026-11-27 — run — 417565 finished — wall 1:41: stage 1 step B CPU pilot: fitted shear of 50 full-size sightlines (5 tasks x 10), three cases each, fit tolerance 1e-7; CPU array 0-4, 8 cores each — 5/5 tasks completed, 50/50 sightlines fitted, none failed; median 421 s per sightline on 8 cores (tasks took 1:07 to 1:41)
