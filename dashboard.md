@@ -11,7 +11,7 @@ One ledger per science project: what is on the cluster right now, what the human
 | Where | Count |
 |-------|------:|
 | [Running](#projects) | 1 |
-| [Open](#projects) | 2 |
+| [Open](#projects) | 4 |
 | [Active](#active) | 12 |
 | [Dormant](#dormant) | 2 |
 | [Retired](#retired) | 22 |
@@ -361,7 +361,7 @@ Development projects (`development/`): exploratory work that develops or validat
 | Development | Count |
 |-------|------:|
 | Running | 1 |
-| Open | 1 |
+| Open | 3 |
 | Projects | 8 |
 
 ### Summary
@@ -377,7 +377,7 @@ Development projects (`development/`): exploratory work that develops or validat
 | dm_sightlines | 0 | 0 | 2026-11-25 |
 | adapt_snr_cap | 1 | 1 | 2026-11-25 |
 | erc_angular_structure | 0 | 0 | 2026-11-26 |
-| galaxy_sightlines | 0 | 0 | 2026-11-29 |
+| galaxy_sightlines | 0 | 2 | 2026-11-29 |
 
 #### Dormant
 
@@ -674,7 +674,7 @@ active · ral · no issue yet
 
 </details>
 
-<details id="project-galaxy_sightlines"><summary><b>galaxy_sightlines</b> — Full line of sight of a strong lens: dark halos, galaxies, environment; external shear budget · no runs recorded · updated 2026-11-29</summary>
+<details id="project-galaxy_sightlines"><summary><b>galaxy_sightlines</b> — Full line of sight of a strong lens: dark halos, galaxies, environment; external shear budget · 0 running · 2 open · updated 2026-11-29</summary>
 
 **Registered:** 2026-11-27
 
@@ -694,17 +694,26 @@ Use the cortex skill. — resume galaxy_sightlines: read PyAutoCortex projects/g
 
 </details>
 
-**Runs** (0)
+**Runs** (2)
 
-_nothing on the cluster_
+| Job | State | Partition | Date | Description |
+|---|---|---|---|---|
+| `417796` | open | gpu | 11-29 | the same at SLACS-like redshifts, z_l 0.2, z_s 0.6; GPU array 0-19, one A100 each, at most 3 at a time; label population_frozen_zl0.2_zs0.6 |
+| `417795` | open | gpu | 11-29 | stage 1 on the frozen lens environment (satellite survival 0.35, lens satellite fraction 0.16), z_l 0.5, z_s 1.0: 1,000 full-size sightlines (seeds 0-999, 20 t… |
 
-<details><summary>Recent log — 5 of 16 entries</summary>
+<details><summary>Full descriptions (1 shortened above)</summary>
 
+- `417795` — stage 1 on the frozen lens environment (satellite survival 0.35, lens satellite fraction 0.16), z_l 0.5, z_s 1.0: 1,000 full-size sightlines (seeds 0-999, 20 tasks x 50), three cases each, fitted with the power law + shear and with the minimal line-of-sight model, fit tolerance 1e-7; GPU array 0-19, one A100 each, at most 3 at a time; label population_frozen_zl0.5_zs1.0
+
+</details>
+
+<details><summary>Recent log — 5 of 18 entries</summary>
+
+- 2026-11-29 — *run* — 417796 submitted: the same at SLACS-like redshifts, z_l 0.2, z_s 0.6; GPU array 0-19, one A100 each, at most 3 at a time; label population_frozen_zl0.2_zs0.6
+- 2026-11-29 — *run* — 417795 submitted: stage 1 on the frozen lens environment (satellite survival 0.35, lens satellite fraction 0.16), z_l 0.5, z_s 1.0: 1,000 full-size sightlines (seeds 0-999, 20 tasks x 50), three cases each, fitted with the power law + shear and with the minimal line-of-sight model, fit tolerance 1e-7; GPU array 0-19, one A100 each, at most 3 at a time; label population_frozen_zl0.5_zs1.0
 - 2026-11-29 — *run* — 417743 finished — wall 0:19: stage 1 step B at SLACS-like redshifts: fitted shear of 1,000 full-size sightlines at z_l 0.2, z_s 0.6 (seeds 0-999, 20 tasks x 50), three cases each, power law + shear refits from three starts, fit tolerance 1e-7; GPU array 0-19, one A100 each, at most 4 at a time; label population_zl0.2_zs0.6 — 20/20 tasks completed, 1,000/1,000 sightlines fitted, none failed; tasks took 0:13 to 0:19 on one A100 each, three at a time, the array 1:57 from first start to last end, about 5.5 GPU-hours
 - 2026-11-28 — *run* — 417743 submitted: stage 1 step B at SLACS-like redshifts: fitted shear of 1,000 full-size sightlines at z_l 0.2, z_s 0.6 (seeds 0-999, 20 tasks x 50), three cases each, power law + shear refits from three starts, fit tolerance 1e-7; GPU array 0-19, one A100 each, at most 4 at a time; label population_zl0.2_zs0.6
 - 2026-11-28 — *run* — 417590 finished — wall 0:28: stage 1 step B, the rest of the 1,000 sightlines: fitted shear of 900 full-size sightlines (seeds 100-999, 18 tasks x 50), three cases each, power law + shear refits from three starts, fit tolerance 1e-7; GPU array 2-19, one A100 each, at most 4 at a time — 18/18 tasks completed, 900/900 sightlines fitted, none failed; tasks took 0:21 to 0:28 on one A100 each, the array 2:01 from first start to last end, about 7.2 GPU-hours
-- 2026-11-28 — *run* — 417590 submitted: stage 1 step B, the rest of the 1,000 sightlines: fitted shear of 900 full-size sightlines (seeds 100-999, 18 tasks x 50), three cases each, power law + shear refits from three starts, fit tolerance 1e-7; GPU array 2-19, one A100 each, at most 4 at a time
-- 2026-11-27 — *run* — 417565 finished — wall 1:41: stage 1 step B CPU pilot: fitted shear of 50 full-size sightlines (5 tasks x 10), three cases each, fit tolerance 1e-7; CPU array 0-4, 8 cores each — 5/5 tasks completed, 50/50 sightlines fitted, none failed; median 421 s per sightline on 8 cores (tasks took 1:07 to 1:41)
 
 [full log](https://github.com/PyAutoLabs/PyAutoCortex/blob/main/projects/galaxy_sightlines.md)
 
