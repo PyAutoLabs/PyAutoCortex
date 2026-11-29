@@ -5,16 +5,16 @@ Issue: none
 
 ## Now
 
-Pilot slice finished 2026-11-28 and is pulled. Submitted 2026-11-28 on the human's word: the remaining 85 fits (417595, 417602) and an 8-task pilot of the slope profile with f_dm free (417659), which replaces the f_dm grid maps. The other 72 profiles wait for that pilot and the human's go.
+All 9 reference and 81 free fits are done and pulled (2026-11-29). The 8-task pilot of the slope profile with f_dm free finished but did not pass the agent's checks; the other 72 profiles are not submitted and wait for the human's decision on how to start the profile.
 
 ## Runs
 
-- 417595 — open — ral — 2026-11-28 — reference fits, the 7 mocks not in the pilot (campaign indices 1-2, 4-8)
-- 417602 — open — ral — 2026-11-28 — free fits n_live 400, the 78 not in the pilot (indices 10-14, 16-71, 73-89): P1-inv, P1p-f-inv, P1 on 9 mocks, 3 seeds
-- 417659 — open — ral — 2026-11-28 — pilot: slope profiles with f_dm free (slope_profile.py), realisation 0 of each of the 8 lenses (indices 90, 100, ..., 160)
 
 ## Log
 
+- 2026-11-28 — run — 417659 finished — wall 4:52: pilot: slope profiles with f_dm free (slope_profile.py), realisation 0 of each of the 8 lenses (indices 90, 100, ..., 160) — 8/8 profiles complete, 2.7-4.9 h each, peak 3.1 GB
+- 2026-11-28 — run — 417602 finished — wall 2:15: free fits n_live 400, the 78 not in the pilot (indices 10-14, 16-71, 73-89): P1-inv, P1p-f-inv, P1 on 9 mocks, 3 seeds — 78/78 completed, 0.4-2.2 h each, peak 5.8 GB
+- 2026-11-28 — run — 417595 finished — wall 0:18: reference fits, the 7 mocks not in the pilot (campaign indices 1-2, 4-8) — 7/7 completed, 14-18 min each, peak 5.6 GB
 - 2026-11-28 — run — 417659 submitted: pilot: slope profiles with f_dm free (slope_profile.py), realisation 0 of each of the 8 lenses (indices 90, 100, ..., 160)
 - 2026-11-28 — run — 417602 submitted: free fits n_live 400, the 78 not in the pilot (indices 10-14, 16-71, 73-89): P1-inv, P1p-f-inv, P1 on 9 mocks, 3 seeds
 - 2026-11-28 — run — 417595 submitted: reference fits, the 7 mocks not in the pilot (campaign indices 1-2, 4-8)
