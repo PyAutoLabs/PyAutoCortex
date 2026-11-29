@@ -5,7 +5,7 @@ Issue: none
 
 ## Now
 
-All 62 lenses running: chain to mass_total[1], then a 2x2 dark-subhalo grid compared with mass_total[1] (workspace form; ST and subhalo[none] dropped 2026-11-27).
+Nothing running. 2026-11-29: every job cancelled and all RAL results after source_lp[1] deleted on the human's instruction; the rerun of all lenses from source_pix[1] on PyAutoArray 8d0e5bf1 is not started. 8 leftover processes on euclid-ral-compute-10-2 and -3 must be killed first (jobs 417792, 417793 pending).
 
 ## Runs
 
