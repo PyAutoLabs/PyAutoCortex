@@ -11,7 +11,7 @@ One ledger per science project: what is on the cluster right now, what the human
 | Where | Count |
 |-------|------:|
 | [Running](#projects) | 1 |
-| [Open](#projects) | 4 |
+| [Open](#projects) | 5 |
 | [Active](#active) | 12 |
 | [Dormant](#dormant) | 2 |
 | [Retired](#retired) | 22 |
@@ -47,7 +47,7 @@ Paper-bound science projects (`active/`, and `complete/` or `archive/` once reti
 | Science | Count |
 |-------|------:|
 | Running | 0 |
-| Open | 3 |
+| Open | 4 |
 | Projects | 6 |
 
 ### Summary
@@ -59,7 +59,7 @@ Paper-bound science projects (`active/`, and `complete/` or `archive/` once reti
 | sdssj0946_subhalo | 0 | 0 | 2026-11-25 |
 | sdssj0946_subhalo_v2 | 0 | 3 | 2026-11-28 |
 | cowls_diana_v2 | 0 | 0 | 2026-11-29 |
-| stars_dm_slope_hst | 0 | 0 | 2026-11-28 |
+| stars_dm_slope_hst | 0 | 1 | 2026-11-29 |
 
 #### Dormant
 
@@ -229,7 +229,7 @@ active · ral · no issue yet
 
 </details>
 
-<details id="project-stars_dm_slope_hst"><summary><b>stars_dm_slope_hst</b> — Can HST imaging of SLACS-like lenses constrain a stars plus gNFW inner slope · no runs recorded · updated 2026-11-28</summary>
+<details id="project-stars_dm_slope_hst"><summary><b>stars_dm_slope_hst</b> — Can HST imaging of SLACS-like lenses constrain a stars plus gNFW inner slope · 0 running · 1 open · updated 2026-11-29</summary>
 
 **Registered:** 2026-11-27
 
@@ -239,7 +239,7 @@ active · ral · no issue yet
 
 **Current position**
 
-All 9 reference and 81 free fits are done and pulled (2026-11-29). The 8-task pilot of the slope profile with f_dm free finished but did not pass the agent's checks; the other 72 profiles are not submitted and wait for the human's decision on how to start the profile.
+All 9 reference and 81 free fits are done and pulled. The first slope-profile pilot (417659) did not pass; a 2-task pilot of the map-seeded profile (417794) was submitted 2026-11-29 on the human's word. The 80-dataset information test waits for it and the human's go.
 
 <details><summary title="Copy resume prompt for stars_dm_slope_hst">📋</summary>
 
@@ -249,17 +249,19 @@ Use the cortex skill. — resume stars_dm_slope_hst: read PyAutoCortex projects/
 
 </details>
 
-**Runs** (0)
+**Runs** (1)
 
-_nothing on the cluster_
+| Job | State | Partition | Date | Description |
+|---|---|---|---|---|
+| `417794` | open | ral | 11-29 | pilot: map-seeded slope profiles (slope_profile.py --from-map) on A_g10_r0 and B_g15_r0, whose maps exist (indices 90, 120) |
 
-<details><summary>Recent log — 5 of 13 entries</summary>
+<details><summary>Recent log — 5 of 14 entries</summary>
 
+- 2026-11-29 — *run* — 417794 submitted: pilot: map-seeded slope profiles (slope_profile.py --from-map) on A_g10_r0 and B_g15_r0, whose maps exist (indices 90, 120)
 - 2026-11-28 — *run* — 417659 finished — wall 4:52: pilot: slope profiles with f_dm free (slope_profile.py), realisation 0 of each of the 8 lenses (indices 90, 100, ..., 160) — 8/8 profiles complete, 2.7-4.9 h each, peak 3.1 GB
 - 2026-11-28 — *run* — 417602 finished — wall 2:15: free fits n_live 400, the 78 not in the pilot (indices 10-14, 16-71, 73-89): P1-inv, P1p-f-inv, P1 on 9 mocks, 3 seeds — 78/78 completed, 0.4-2.2 h each, peak 5.8 GB
 - 2026-11-28 — *run* — 417595 finished — wall 0:18: reference fits, the 7 mocks not in the pilot (campaign indices 1-2, 4-8) — 7/7 completed, 14-18 min each, peak 5.6 GB
 - 2026-11-28 — *run* — 417659 submitted: pilot: slope profiles with f_dm free (slope_profile.py), realisation 0 of each of the 8 lenses (indices 90, 100, ..., 160)
-- 2026-11-28 — *run* — 417602 submitted: free fits n_live 400, the 78 not in the pilot (indices 10-14, 16-71, 73-89): P1-inv, P1p-f-inv, P1 on 9 mocks, 3 seeds
 
 [full log](https://github.com/PyAutoLabs/PyAutoCortex/blob/main/projects/stars_dm_slope_hst.md)
 
