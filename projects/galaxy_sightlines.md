@@ -9,9 +9,13 @@ Just opened — nothing submitted yet.
 
 ## Runs
 
+- 417795 — open — gpu — 2026-11-29 — stage 1 on the frozen lens environment (satellite survival 0.35, lens satellite fraction 0.16), z_l 0.5, z_s 1.0: 1,000 full-size sightlines (seeds 0-999, 20 tasks x 50), three cases each, fitted with the power law + shear and with the minimal line-of-sight model, fit tolerance 1e-7; GPU array 0-19, one A100 each, at most 3 at a time; label population_frozen_zl0.5_zs1.0
+- 417796 — open — gpu — 2026-11-29 — the same at SLACS-like redshifts, z_l 0.2, z_s 0.6; GPU array 0-19, one A100 each, at most 3 at a time; label population_frozen_zl0.2_zs0.6
 
 ## Log
 
+- 2026-11-29 — run — 417796 submitted: the same at SLACS-like redshifts, z_l 0.2, z_s 0.6; GPU array 0-19, one A100 each, at most 3 at a time; label population_frozen_zl0.2_zs0.6
+- 2026-11-29 — run — 417795 submitted: stage 1 on the frozen lens environment (satellite survival 0.35, lens satellite fraction 0.16), z_l 0.5, z_s 1.0: 1,000 full-size sightlines (seeds 0-999, 20 tasks x 50), three cases each, fitted with the power law + shear and with the minimal line-of-sight model, fit tolerance 1e-7; GPU array 0-19, one A100 each, at most 3 at a time; label population_frozen_zl0.5_zs1.0
 - 2026-11-29 — run — 417743 finished — wall 0:19: stage 1 step B at SLACS-like redshifts: fitted shear of 1,000 full-size sightlines at z_l 0.2, z_s 0.6 (seeds 0-999, 20 tasks x 50), three cases each, power law + shear refits from three starts, fit tolerance 1e-7; GPU array 0-19, one A100 each, at most 4 at a time; label population_zl0.2_zs0.6 — 20/20 tasks completed, 1,000/1,000 sightlines fitted, none failed; tasks took 0:13 to 0:19 on one A100 each, three at a time, the array 1:57 from first start to last end, about 5.5 GPU-hours
 - 2026-11-28 — run — 417743 submitted: stage 1 step B at SLACS-like redshifts: fitted shear of 1,000 full-size sightlines at z_l 0.2, z_s 0.6 (seeds 0-999, 20 tasks x 50), three cases each, power law + shear refits from three starts, fit tolerance 1e-7; GPU array 0-19, one A100 each, at most 4 at a time; label population_zl0.2_zs0.6
 - 2026-11-28 — run — 417590 finished — wall 0:28: stage 1 step B, the rest of the 1,000 sightlines: fitted shear of 900 full-size sightlines (seeds 100-999, 18 tasks x 50), three cases each, power law + shear refits from three starts, fit tolerance 1e-7; GPU array 2-19, one A100 each, at most 4 at a time — 18/18 tasks completed, 900/900 sightlines fitted, none failed; tasks took 0:21 to 0:28 on one A100 each, the array 2:01 from first start to last end, about 7.2 GPU-hours
