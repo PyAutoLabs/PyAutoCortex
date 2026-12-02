@@ -5,13 +5,18 @@ Issue: none
 
 ## Now
 
-Nothing running. 2026-11-29: every job cancelled and all RAL results after source_lp[1] deleted on the human's instruction; the rerun of all lenses from source_pix[1] on PyAutoArray 8d0e5bf1 is not started. 8 leftover processes on euclid-ral-compute-10-2 and -3 must be killed first (jobs 417792, 417793 pending).
+Restarted from scratch 2026-12-02 on library mains after the profile refactor (pinned base PyAuto_wt/slacs-bells-v3; SHAs in its SHAS.txt). Chain 418939 (62 tasks, 15 running at submission) and grids 418940, 418941, 418957-419016 (afterok per lens). Old RAL output moved to output_pre_refactor_20261201.
 
 ## Runs
 
+- 418939 — open — ral — 2026-12-02 — SLaM chain from scratch on library mains of 2026-12-02 after the profile refactor (pinned PyAuto_wt/slacs-bells-v3), all 62 lenses, tasks 0-61, 4 CPU 16 GB
+- 418940 — open — ral — 2026-12-02 — subhalo[1]_[grid] 2x2 dark NFW from scratch on slacs-bells-v3: 62 single-task jobs 418940, 418941, 418957-419016 (task 0, 1, 2-61), each afterok on its 418939 task
 
 ## Log
 
+- 2026-12-02 — note — I want to run from scratch having done a big refactor of the mass and light profile module, can you pull all main branches on RAL PYAuto and then restart these slacs_bells runs
+- 2026-12-02 — run — 418940 submitted: subhalo[1]_[grid] 2x2 dark NFW from scratch on slacs-bells-v3: 62 single-task jobs 418940, 418941, 418957-419016 (task 0, 1, 2-61), each afterok on its 418939 task
+- 2026-12-02 — run — 418939 submitted: SLaM chain from scratch on library mains of 2026-12-02 after the profile refactor (pinned PyAuto_wt/slacs-bells-v3), all 62 lenses, tasks 0-61, 4 CPU 16 GB
 - 2026-11-29 — note — Rerun all from Pix1. cancel and delete old but dont start reruns
 - 2026-11-29 — run — 417777 failed: subhalo[1]_[grid] rerun after SuperLU SIGSEGV fix (PyAutoArray #723), resumes crashed grids 417112 tasks 0,4,6,7,9,14,17 and 417100_65 (slacs1430+4105, now task 32); no dependency, chains complete — cancelled after 24 min, 2026-11-29 00:50, on the human's instruction
 - 2026-11-29 — run — 417761 failed: SLaM chain rerun after SuperLU SIGSEGV fix (PyAutoArray #723, 8d0e5bf1 in v2 base), resumes 16 crashed 417110 tasks 2,3,5,8,18,20,25,37,38,43,47,48,49,51,56,58 — cancelled after 25 min, 2026-11-29 00:50, on the human's instruction
