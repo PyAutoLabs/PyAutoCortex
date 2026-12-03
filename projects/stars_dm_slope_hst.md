@@ -5,14 +5,14 @@ Issue: none
 
 ## Now
 
-All 90 recovery fits are done. The seeded profile stops 0.05-0.3 short on the quad; a direction-search stage passed a laptop pilot and is now piloted on RAL (419784, A_g10_r0 and B_g15_r0). The 78-dataset information test waits for it and the human's go.
+All 90 recovery fits are done. The direction-search stage of the slope profile was piloted on RAL (419784): it fixes the quad's shortfall near the peak, but leaves slopes far below the peak not fully converged. The 78-dataset information test waits for the human's go.
 
 ## Runs
 
-- 419784 — open — ral — 2026-12-03 — pilot: direction-search stage of slope_profile.py --from-map, resumed on the complete seeded profiles of A_g10_r0 and B_g15_r0 (indices 90, 120)
 
 ## Log
 
+- 2026-12-03 — run — 419784 finished — wall 1:11: pilot: direction-search stage of slope_profile.py --from-map, resumed on the complete seeded profiles of A_g10_r0 and B_g15_r0 (indices 90, 120) — 2/2 complete (direction stage 33 and 71 min, peak 2.9 GB); near the peak both profiles at or above every earlier one; B_g15_r0 slopes 0-0.2 (7-29 below the peak) gained 5-8.6 and were still moving at the 15-round cap; A_g10_r0 gained 0.36-0.43 at slopes 0.1-0.2
 - 2026-12-03 — run — 419784 submitted: pilot: direction-search stage of slope_profile.py --from-map, resumed on the complete seeded profiles of A_g10_r0 and B_g15_r0 (indices 90, 120)
 - 2026-11-30 — run — 417794 finished — wall 2:09: pilot: map-seeded slope profiles (slope_profile.py --from-map) on A_g10_r0 and B_g15_r0, whose maps exist (indices 90, 120) — 2/2 seeded profiles complete (profile stage 48 min and 129 min, peak 3.1 GB); A_g10_r0 passes all checks, B_g15_r0 lower than the 417659 profile at 8 slopes incl. the peak (by 0.18)
 - 2026-11-29 — run — 417794 submitted: pilot: map-seeded slope profiles (slope_profile.py --from-map) on A_g10_r0 and B_g15_r0, whose maps exist (indices 90, 120)
