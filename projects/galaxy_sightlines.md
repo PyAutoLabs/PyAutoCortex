@@ -5,13 +5,17 @@ Issue: none
 
 ## Now
 
-Just opened — nothing submitted yet.
+Paused 2026-12-03: the external-shear investigation is done for now. Left for the human: review the six intake prompts (Science/scratch/galaxy_sightlines_intake_prompts/), then file them.
 
 ## Runs
 
 
 ## Log
 
+- 2026-12-03 — note — The 2026-11-27 follow-up on big luminous galaxies within 10-20 arcsec is answered: 140 Euclid DR1 lenses in Legacy Survey DR10 have 0.45-0.61 neighbours above a tenth of the lens's mass at 10-20 arcsec, against the model's 0.33; the model's 'everything' case is not too high.
+- 2026-12-03 — result — Wrapped up for now (human: content with the investigation). External shear cannot supply the observed SLACS shears even with lenses in overdensities (maximal case: mean 4% against 8.5%), and it lines up with the lens mass only at chance (33%) against 74-80% observed, also for a lens of axis ratio 0.7. Real DR1 lenses have 1-2 times the model's bright neighbours (140 lenses in Legacy Survey DR10). At Euclid redshifts the amplitude comparison depends on the unmeasured source redshift. ERC section 2 rewritten with these numbers; six intake prompts await review.
+- 2026-12-03 — run — 419759 finished — wall 0:26: stage 1 with a flatter true lens (axis ratio 0.7), z_l 0.2, z_s 0.6, frozen environment with bound fraction 0.1 so the shape is the only change: 1,000 full-size sightlines (seeds 0-999, 20 tasks x 50), power law + shear and the minimal line-of-sight model; GPU array 0-19, one A100 each, at most 4 at a time; label population_frozen_q0.7_zl0.2_zs0.6 — 20 of 20 tasks, 1,000 of 1,000 sightlines, none failed; everything: mean fitted shear 0.019, 1.2% above 0.1; shears of 0.04 or more within 30 degrees of the mass axis 43% (40% at axis ratio 0.88, observed 76-80%): a flatter lens does not give the observed alignment (collected 2026-12-03)
+- 2026-12-02 — run — 419759 submitted: stage 1 with a flatter true lens (axis ratio 0.7), z_l 0.2, z_s 0.6, frozen environment with bound fraction 0.1 so the shape is the only change: 1,000 full-size sightlines (seeds 0-999, 20 tasks x 50), power law + shear and the minimal line-of-sight model; GPU array 0-19, one A100 each, at most 4 at a time; label population_frozen_q0.7_zl0.2_zs0.6
 - 2026-11-29 — run — 417796 finished — wall 3:20: the same at SLACS-like redshifts, z_l 0.2, z_s 0.6; GPU array 0-19, one A100 each, at most 3 at a time; label population_frozen_zl0.2_zs0.6 — 20 of 20 tasks, 1,000 of 1,000 sightlines; everything: mean fitted shear 0.020, 1.3% above 0.1; no sample reaches the observed SLACS means bar Shajib 2021 for satellites (collected 2026-11-30)
 - 2026-11-29 — run — 417795 finished — wall 5:11: stage 1 on the frozen lens environment (satellite survival 0.35, lens satellite fraction 0.16), z_l 0.5, z_s 1.0: 1,000 full-size sightlines (seeds 0-999, 20 tasks x 50), three cases each, fitted with the power law + shear and with the minimal line-of-sight model, fit tolerance 1e-7; GPU array 0-19, one A100 each, at most 3 at a time; label population_frozen_zl0.5_zs1.0 — 20 of 20 tasks, 1,000 of 1,000 sightlines; everything: mean fitted shear 0.041, 4.9% above 0.1; minimal model's gamma_LOS equals the standard shear to 0.004 at the median (collected 2026-11-30)
 - 2026-11-29 — run — 417796 submitted: the same at SLACS-like redshifts, z_l 0.2, z_s 0.6; GPU array 0-19, one A100 each, at most 3 at a time; label population_frozen_zl0.2_zs0.6
