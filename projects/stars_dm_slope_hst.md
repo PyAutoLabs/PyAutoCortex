@@ -5,14 +5,14 @@ Issue: none
 
 ## Now
 
-All 9 reference and 81 free fits are done and pulled. The first slope-profile pilot (417659) did not pass; a 2-task pilot of the map-seeded profile (417794) was submitted 2026-11-29 on the human's word. The 80-dataset information test waits for it and the human's go.
+All 90 recovery fits are done and pulled. The map-seeded slope-profile pilot (417794) finished 2026-11-30: A_g10_r0 passes, B_g15_r0 is below the old profile at 8 slopes, including the peak. The 80-dataset information test waits for the human's choice of method and go.
 
 ## Runs
 
-- 417794 — open — ral — 2026-11-29 — pilot: map-seeded slope profiles (slope_profile.py --from-map) on A_g10_r0 and B_g15_r0, whose maps exist (indices 90, 120)
 
 ## Log
 
+- 2026-11-30 — run — 417794 finished — wall 2:09: pilot: map-seeded slope profiles (slope_profile.py --from-map) on A_g10_r0 and B_g15_r0, whose maps exist (indices 90, 120) — 2/2 seeded profiles complete (profile stage 48 min and 129 min, peak 3.1 GB); A_g10_r0 passes all checks, B_g15_r0 lower than the 417659 profile at 8 slopes incl. the peak (by 0.18)
 - 2026-11-29 — run — 417794 submitted: pilot: map-seeded slope profiles (slope_profile.py --from-map) on A_g10_r0 and B_g15_r0, whose maps exist (indices 90, 120)
 - 2026-11-28 — run — 417659 finished — wall 4:52: pilot: slope profiles with f_dm free (slope_profile.py), realisation 0 of each of the 8 lenses (indices 90, 100, ..., 160) — 8/8 profiles complete, 2.7-4.9 h each, peak 3.1 GB
 - 2026-11-28 — run — 417602 finished — wall 2:15: free fits n_live 400, the 78 not in the pilot (indices 10-14, 16-71, 73-89): P1-inv, P1p-f-inv, P1 on 9 mocks, 3 seeds — 78/78 completed, 0.4-2.2 h each, peak 5.8 GB
