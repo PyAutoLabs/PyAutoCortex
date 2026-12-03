@@ -567,3 +567,16 @@ internal_shear:
   partition: ral
   status: active
   note: born 2026-12-03 for section 2 of the ERC proposal; sibling of galaxy_sightlines and dm_sightlines, whose raytrace and sightlines packages it imports; stages A and B (checks, small-size pilot) ran on the laptop; local git, no remote; stage 1 in full runs as a CPU array on ral
+
+reduce_hst_f814w:
+  remote: none
+  local_path: /mnt/c/Users/Jammy/Workspace/Science/development/reduce_hst_f814w
+  ral_root: /mnt/ral/jnightin/development/reduce_hst_f814w
+  mirror: none
+  sync_cli: hpc/sync
+  sync_verbs: [push, pull, logs, sync, push-data-init, pull-full, status, submit, push-submit, jobs, sacct, cancel, wait-and-pull, tail, du, check, clear-logs]
+  ledger: wiki/project/state.md
+  assistant: autolens_assistant
+  witness_file: results/**/*.json
+  partition: ral
+  status: active
