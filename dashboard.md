@@ -11,7 +11,7 @@ One ledger per science project: what is on the cluster right now, what the human
 | Where | Count |
 |-------|------:|
 | [Running](#projects) | 1 |
-| [Open](#projects) | 2 |
+| [Open](#projects) | 3 |
 | [Active](#active) | 12 |
 | [Dormant](#dormant) | 2 |
 | [Retired](#retired) | 22 |
@@ -47,7 +47,7 @@ Paper-bound science projects (`active/`, and `complete/` or `archive/` once reti
 | Science | Count |
 |-------|------:|
 | Running | 0 |
-| Open | 1 |
+| Open | 2 |
 | Projects | 6 |
 
 ### Summary
@@ -58,7 +58,7 @@ Paper-bound science projects (`active/`, and `complete/` or `archive/` once reti
 |---|---:|---:|---|
 | sdssj0946_subhalo | 0 | 0 | 2026-11-25 |
 | sdssj0946_subhalo_v2 | 0 | 0 | 2026-11-29 |
-| cowls_diana_v2 | 0 | 0 | 2026-11-29 |
+| cowls_diana_v2 | 0 | 1 | 2026-12-03 |
 | stars_dm_slope_hst | 0 | 1 | 2026-12-03 |
 
 #### Dormant
@@ -179,7 +179,7 @@ active · gpu · no issue yet
 
 </details>
 
-<details id="project-cowls_diana_v2"><summary><b>cowls_diana_v2</b> — SLaM chain (no subhalo) for 9 COWLS JWST F277W lenses, RAL CPU · no runs recorded · updated 2026-11-29</summary>
+<details id="project-cowls_diana_v2"><summary><b>cowls_diana_v2</b> — SLaM chain (no subhalo) for 9 COWLS JWST F277W lenses, RAL CPU · 0 running · 1 open · updated 2026-12-03</summary>
 
 **Registered:** 2026-11-26
 
@@ -199,17 +199,25 @@ Use the cortex skill. — resume cowls_diana_v2: read PyAutoCortex projects/cowl
 
 </details>
 
-**Runs** (0)
+**Runs** (1)
 
-_nothing on the cluster_
+| Job | State | Partition | Date | Description |
+|---|---|---|---|---|
+| `419787` | open | ral | 12-03 | rerun of all nine lenses on PyAutoArray 8d0e5bf1 (DelaunayNN barycentric fallback, no NaN into SuperLU): SLaM chain SP to mass_total[1], ral CPU array tasks 0-… |
 
-<details><summary>Recent log — 5 of 12 entries</summary>
+<details><summary>Full descriptions (1 shortened above)</summary>
 
+- `419787` — rerun of all nine lenses on PyAutoArray 8d0e5bf1 (DelaunayNN barycentric fallback, no NaN into SuperLU): SLaM chain SP to mass_total[1], ral CPU array tasks 0-8, 4 workers, numba sparse, 3.0 arcsec mask, v2 tag, all old output deleted; COSJ100018+022138 positions.json y negated in the project copy first (human, 2026-12-03), so all nine now use y-negated positions
+
+</details>
+
+<details><summary>Recent log — 5 of 13 entries</summary>
+
+- 2026-12-03 — *run* — 419787 submitted: rerun of all nine lenses on PyAutoArray 8d0e5bf1 (DelaunayNN barycentric fallback, no NaN into SuperLU): SLaM chain SP to mass_total[1], ral CPU array tasks 0-8, 4 workers, numba sparse, 3.0 arcsec mask, v2 tag, all old output deleted; COSJ100018+022138 positions.json y negated in the project copy first (human, 2026-12-03), so all nine now use y-negated positions
 - 2026-11-29 — *run* — 417636 failed — wall 9:10: SLaM chain SP to mass_total[1] for the 7 remaining lenses (ral CPU array tasks 0-4, 6, 7; 4 workers, numba sparse, 3.0 arcsec mask): COSJ095908+020157, COSJ095914+021219, COSJ095930+022026, COSJ100005+021223, COSJ100013+022949, COSJ100028+021600, COSJ100046+015029; positions.json y negated in the project copy for all 7 (human, 2026-11-28) — tasks 2 COSJ095930+022026 and 4 COSJ100013+022949 COMPLETED (7:40 and 7:32, through mass_total[1]); tasks 0, 1, 3, 6, 7 cancelled on purpose (human, 2026-11-29) while in light[1], no worker deaths, ahead of a rerun of all nine lenses on PyAutoArray 8d0e5bf1
 - 2026-11-28 — *run* — 417635 finished — wall 4:07: resubmit of 417195 task 5 COSJ100018+022138 (ral CPU, 4 workers, numba sparse, 3.0 arcsec mask): SP to light[1] load from disk, mass_total[1] starts new after the 417195_5 worker SIGSEGV; current code, chain ends at mass_total[1] — task 5 COSJ100018+022138 COMPLETED, exit 0: mass_total[1] finished on the old PyAutoArray 86623611
 - 2026-11-28 — *run* — 417636 submitted: SLaM chain SP to mass_total[1] for the 7 remaining lenses (ral CPU array tasks 0-4, 6, 7; 4 workers, numba sparse, 3.0 arcsec mask): COSJ095908+020157, COSJ095914+021219, COSJ095930+022026, COSJ100005+021223, COSJ100013+022949, COSJ100028+021600, COSJ100046+015029; positions.json y negated in the project copy for all 7 (human, 2026-11-28)
 - 2026-11-28 — *run* — 417635 submitted: resubmit of 417195 task 5 COSJ100018+022138 (ral CPU, 4 workers, numba sparse, 3.0 arcsec mask): SP to light[1] load from disk, mass_total[1] starts new after the 417195_5 worker SIGSEGV; current code, chain ends at mass_total[1]
-- 2026-11-28 — *run* — 417195 failed — wall 18:51: resubmit of 417101 with BLAS/OpenMP threads pinned to 1 (numba sparse, 4 workers, 3.0 arcsec mask): tasks 5 COSJ100018+022138 and 8 COSJ100140+020632; Pix1 resumes from checkpoint — task 8 COSJ100140+020632 COMPLETED in 18:51 (SP to mass_total[1], plus the unused source_tune[1]); task 5 COSJ100018+022138 FAILED after 7:28, exit 1: SP to light[1] complete, then a Nautilus likelihood worker died by SIGSEGV about 450 calls into mass_total[1]
 
 [full log](https://github.com/PyAutoLabs/PyAutoCortex/blob/main/projects/cowls_diana_v2.md)
 
