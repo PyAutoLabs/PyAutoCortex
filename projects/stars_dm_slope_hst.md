@@ -5,13 +5,15 @@ Issue: none
 
 ## Now
 
-All 90 recovery fits are done and pulled. The map-seeded slope-profile pilot (417794) finished 2026-11-30: A_g10_r0 passes, B_g15_r0 is below the old profile at 8 slopes, including the peak. The 80-dataset information test waits for the human's choice of method and go.
+All 90 recovery fits are done. The seeded profile stops 0.05-0.3 short on the quad; a direction-search stage passed a laptop pilot and is now piloted on RAL (419784, A_g10_r0 and B_g15_r0). The 78-dataset information test waits for it and the human's go.
 
 ## Runs
 
+- 419784 — open — ral — 2026-12-03 — pilot: direction-search stage of slope_profile.py --from-map, resumed on the complete seeded profiles of A_g10_r0 and B_g15_r0 (indices 90, 120)
 
 ## Log
 
+- 2026-12-03 — run — 419784 submitted: pilot: direction-search stage of slope_profile.py --from-map, resumed on the complete seeded profiles of A_g10_r0 and B_g15_r0 (indices 90, 120)
 - 2026-11-30 — run — 417794 finished — wall 2:09: pilot: map-seeded slope profiles (slope_profile.py --from-map) on A_g10_r0 and B_g15_r0, whose maps exist (indices 90, 120) — 2/2 seeded profiles complete (profile stage 48 min and 129 min, peak 3.1 GB); A_g10_r0 passes all checks, B_g15_r0 lower than the 417659 profile at 8 slopes incl. the peak (by 0.18)
 - 2026-11-29 — run — 417794 submitted: pilot: map-seeded slope profiles (slope_profile.py --from-map) on A_g10_r0 and B_g15_r0, whose maps exist (indices 90, 120)
 - 2026-11-28 — run — 417659 finished — wall 4:52: pilot: slope profiles with f_dm free (slope_profile.py), realisation 0 of each of the 8 lenses (indices 90, 100, ..., 160) — 8/8 profiles complete, 2.7-4.9 h each, peak 3.1 GB
