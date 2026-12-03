@@ -12,7 +12,7 @@ One ledger per science project: what is on the cluster right now, what the human
 |-------|------:|
 | [Running](#projects) | 1 |
 | [Open](#projects) | 3 |
-| [Active](#active) | 12 |
+| [Active](#active) | 13 |
 | [Dormant](#dormant) | 2 |
 | [Retired](#retired) | 22 |
 
@@ -370,7 +370,7 @@ Development projects (`development/`): exploratory work that develops or validat
 |-------|------:|
 | Running | 1 |
 | Open | 1 |
-| Projects | 8 |
+| Projects | 9 |
 
 ### Summary
 
@@ -386,6 +386,7 @@ Development projects (`development/`): exploratory work that develops or validat
 | adapt_snr_cap | 1 | 1 | 2026-11-25 |
 | erc_angular_structure | 0 | 0 | 2026-11-26 |
 | galaxy_sightlines | 0 | 0 | 2026-12-03 |
+| internal_shear | 0 | 0 | 2026-12-03 |
 
 #### Dormant
 
@@ -717,6 +718,42 @@ _nothing on the cluster_
 [full log](https://github.com/PyAutoLabs/PyAutoCortex/blob/main/projects/galaxy_sightlines.md)
 
 active · both · no issue yet
+
+</details>
+
+</details>
+
+<details id="project-internal_shear"><summary><b>internal_shear</b> — Fitted shear of lenses with internal angular structure and no external shear; ERC proposal · no runs recorded · updated 2026-12-03</summary>
+
+**Registered:** 2026-12-03
+
+**Local:** `` /mnt/c/Users/Jammy/Workspace/Science/development/internal_shear ``
+
+**RAL:** `` /mnt/ral/jnightin/development/internal_shear ``
+
+**Current position**
+
+Just opened — nothing submitted yet.
+
+<details><summary title="Copy resume prompt for internal_shear">📋</summary>
+
+```
+Use the cortex skill. — resume internal_shear: read PyAutoCortex projects/internal_shear.md (Now, Runs, Log) and then /mnt/c/Users/Jammy/Workspace/Science/development/internal_shear/wiki/project/state.md and the assistant autolens_assistant's AGENTS.md; tell me where I left off and what I said I would do next. Submit nothing and log nothing until I say.
+```
+
+</details>
+
+**Runs** (0)
+
+_nothing on the cluster_
+
+<details><summary>Recent log — 1 of 1 entry</summary>
+
+- 2026-12-03 — *note* — ledger opened
+
+[full log](https://github.com/PyAutoLabs/PyAutoCortex/blob/main/projects/internal_shear.md)
+
+active · ral · no issue yet
 
 </details>
 

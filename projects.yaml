@@ -553,3 +553,17 @@ stars_dm_slope_hst:
   partition: ral
   status: active
   note: "born 2026-11-27 from stars_dm_slope (human's ask): repeats its recovery fits and information test on HST / SLACS-like mocks (0.05 arcsec pixels) with that project's parameterisations; no git, no remote; RAL tree not created yet"
+
+internal_shear:
+  remote: none
+  local_path: /mnt/c/Users/Jammy/Workspace/Science/development/internal_shear
+  ral_root: /mnt/ral/jnightin/development/internal_shear
+  mirror: none
+  sync_cli: hpc/sync
+  sync_verbs: [push, pull, logs, sync, push-data-init, pull-full, status, plan, pilot, resubmit, report, act, results, submit, push-submit, jobs, sacct, cancel, wait-and-pull, tail, du, check, clear-logs]
+  ledger: wiki/project/state.md
+  assistant: autolens_assistant
+  witness_file: results/**/*.json
+  partition: ral
+  status: active
+  note: born 2026-12-03 for section 2 of the ERC proposal; sibling of galaxy_sightlines and dm_sightlines, whose raytrace and sightlines packages it imports; stages A and B (checks, small-size pilot) ran on the laptop; local git, no remote; stage 1 in full runs as a CPU array on ral
