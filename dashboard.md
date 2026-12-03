@@ -11,7 +11,7 @@ One ledger per science project: what is on the cluster right now, what the human
 | Where | Count |
 |-------|------:|
 | [Running](#projects) | 1 |
-| [Open](#projects) | 4 |
+| [Open](#projects) | 5 |
 | [Active](#active) | 13 |
 | [Dormant](#dormant) | 2 |
 | [Retired](#retired) | 22 |
@@ -47,7 +47,7 @@ Paper-bound science projects (`active/`, and `complete/` or `archive/` once reti
 | Science | Count |
 |-------|------:|
 | Running | 0 |
-| Open | 1 |
+| Open | 2 |
 | Projects | 6 |
 
 ### Summary
@@ -59,7 +59,7 @@ Paper-bound science projects (`active/`, and `complete/` or `archive/` once reti
 | sdssj0946_subhalo | 0 | 0 | 2026-11-25 |
 | sdssj0946_subhalo_v2 | 0 | 0 | 2026-11-29 |
 | cowls_diana_v2 | 0 | 1 | 2026-12-03 |
-| stars_dm_slope_hst | 0 | 0 | 2026-12-03 |
+| stars_dm_slope_hst | 0 | 1 | 2026-12-03 |
 
 #### Dormant
 
@@ -227,7 +227,7 @@ active · ral · no issue yet
 
 </details>
 
-<details id="project-stars_dm_slope_hst"><summary><b>stars_dm_slope_hst</b> — Can HST imaging of SLACS-like lenses constrain a stars plus gNFW inner slope · no runs recorded · updated 2026-12-03</summary>
+<details id="project-stars_dm_slope_hst"><summary><b>stars_dm_slope_hst</b> — Can HST imaging of SLACS-like lenses constrain a stars plus gNFW inner slope · 0 running · 1 open · updated 2026-12-03</summary>
 
 **Registered:** 2026-11-27
 
@@ -237,7 +237,7 @@ active · ral · no issue yet
 
 **Current position**
 
-All 90 recovery fits are done. The direction-search stage of the slope profile was piloted on RAL (419784): it fixes the quad's shortfall near the peak, but leaves slopes far below the peak not fully converged. The 78-dataset information test waits for the human's go.
+All 90 recovery fits are done. The information test (Map 1, seeded slope profile, direction search) is running on the 78 remaining datasets (419938); the 2 piloted ones are complete. Then combine_information.py over all 80.
 
 <details><summary title="Copy resume prompt for stars_dm_slope_hst">📋</summary>
 
@@ -247,17 +247,19 @@ Use the cortex skill. — resume stars_dm_slope_hst: read PyAutoCortex projects/
 
 </details>
 
-**Runs** (0)
+**Runs** (1)
 
-_nothing on the cluster_
+| Job | State | Partition | Date | Description |
+|---|---|---|---|---|
+| `419938` | open | ral | 12-03 | information test: Map 1, seeded slope profile and direction search on the 78 hst_info_v1 datasets not piloted (indices 91-119, 121-169) |
 
-<details><summary>Recent log — 5 of 17 entries</summary>
+<details><summary>Recent log — 5 of 18 entries</summary>
 
+- 2026-12-03 — *run* — 419938 submitted: information test: Map 1, seeded slope profile and direction search on the 78 hst_info_v1 datasets not piloted (indices 91-119, 121-169)
 - 2026-12-03 — *run* — 419784 finished — wall 1:11: pilot: direction-search stage of slope_profile.py --from-map, resumed on the complete seeded profiles of A_g10_r0 and B_g15_r0 (indices 90, 120) — 2/2 complete (direction stage 33 and 71 min, peak 2.9 GB); near the peak both profiles at or above every earlier one; B_g15_r0 slopes 0-0.2 (7-29 below the peak) gained 5-8.6 and were still moving at the 15-round cap; A_g10_r0 gained 0.36-0.43 at slopes 0.1-0.2
 - 2026-12-03 — *run* — 419784 submitted: pilot: direction-search stage of slope_profile.py --from-map, resumed on the complete seeded profiles of A_g10_r0 and B_g15_r0 (indices 90, 120)
 - 2026-11-30 — *run* — 417794 finished — wall 2:09: pilot: map-seeded slope profiles (slope_profile.py --from-map) on A_g10_r0 and B_g15_r0, whose maps exist (indices 90, 120) — 2/2 seeded profiles complete (profile stage 48 min and 129 min, peak 3.1 GB); A_g10_r0 passes all checks, B_g15_r0 lower than the 417659 profile at 8 slopes incl. the peak (by 0.18)
 - 2026-11-29 — *run* — 417794 submitted: pilot: map-seeded slope profiles (slope_profile.py --from-map) on A_g10_r0 and B_g15_r0, whose maps exist (indices 90, 120)
-- 2026-11-28 — *run* — 417659 finished — wall 4:52: pilot: slope profiles with f_dm free (slope_profile.py), realisation 0 of each of the 8 lenses (indices 90, 100, ..., 160) — 8/8 profiles complete, 2.7-4.9 h each, peak 3.1 GB
 
 [full log](https://github.com/PyAutoLabs/PyAutoCortex/blob/main/projects/stars_dm_slope_hst.md)
 
