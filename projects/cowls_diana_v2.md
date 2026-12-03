@@ -9,9 +9,11 @@ Set up 2026-11-26: 9 lenses, 3.0" minimum mask, sdssj0946_subhalo_v2 chain on RA
 
 ## Runs
 
+- 419787 — open — ral — 2026-12-03 — rerun of all nine lenses on PyAutoArray 8d0e5bf1 (DelaunayNN barycentric fallback, no NaN into SuperLU): SLaM chain SP to mass_total[1], ral CPU array tasks 0-8, 4 workers, numba sparse, 3.0 arcsec mask, v2 tag, all old output deleted; COSJ100018+022138 positions.json y negated in the project copy first (human, 2026-12-03), so all nine now use y-negated positions
 
 ## Log
 
+- 2026-12-03 — run — 419787 submitted: rerun of all nine lenses on PyAutoArray 8d0e5bf1 (DelaunayNN barycentric fallback, no NaN into SuperLU): SLaM chain SP to mass_total[1], ral CPU array tasks 0-8, 4 workers, numba sparse, 3.0 arcsec mask, v2 tag, all old output deleted; COSJ100018+022138 positions.json y negated in the project copy first (human, 2026-12-03), so all nine now use y-negated positions
 - 2026-11-29 — run — 417636 failed — wall 9:10: SLaM chain SP to mass_total[1] for the 7 remaining lenses (ral CPU array tasks 0-4, 6, 7; 4 workers, numba sparse, 3.0 arcsec mask): COSJ095908+020157, COSJ095914+021219, COSJ095930+022026, COSJ100005+021223, COSJ100013+022949, COSJ100028+021600, COSJ100046+015029; positions.json y negated in the project copy for all 7 (human, 2026-11-28) — tasks 2 COSJ095930+022026 and 4 COSJ100013+022949 COMPLETED (7:40 and 7:32, through mass_total[1]); tasks 0, 1, 3, 6, 7 cancelled on purpose (human, 2026-11-29) while in light[1], no worker deaths, ahead of a rerun of all nine lenses on PyAutoArray 8d0e5bf1
 - 2026-11-28 — run — 417635 finished — wall 4:07: resubmit of 417195 task 5 COSJ100018+022138 (ral CPU, 4 workers, numba sparse, 3.0 arcsec mask): SP to light[1] load from disk, mass_total[1] starts new after the 417195_5 worker SIGSEGV; current code, chain ends at mass_total[1] — task 5 COSJ100018+022138 COMPLETED, exit 0: mass_total[1] finished on the old PyAutoArray 86623611
 - 2026-11-28 — run — 417636 submitted: SLaM chain SP to mass_total[1] for the 7 remaining lenses (ral CPU array tasks 0-4, 6, 7; 4 workers, numba sparse, 3.0 arcsec mask): COSJ095908+020157, COSJ095914+021219, COSJ095930+022026, COSJ100005+021223, COSJ100013+022949, COSJ100028+021600, COSJ100046+015029; positions.json y negated in the project copy for all 7 (human, 2026-11-28)
