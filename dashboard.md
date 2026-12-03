@@ -11,7 +11,7 @@ One ledger per science project: what is on the cluster right now, what the human
 | Where | Count |
 |-------|------:|
 | [Running](#projects) | 1 |
-| [Open](#projects) | 5 |
+| [Open](#projects) | 3 |
 | [Active](#active) | 14 |
 | [Dormant](#dormant) | 2 |
 | [Retired](#retired) | 22 |
@@ -369,7 +369,7 @@ Development projects (`development/`): exploratory work that develops or validat
 | Development | Count |
 |-------|------:|
 | Running | 1 |
-| Open | 3 |
+| Open | 1 |
 | Projects | 10 |
 
 ### Summary
@@ -386,7 +386,7 @@ Development projects (`development/`): exploratory work that develops or validat
 | adapt_snr_cap | 1 | 1 | 2026-11-25 |
 | erc_angular_structure | 0 | 0 | 2026-11-26 |
 | galaxy_sightlines | 0 | 0 | 2026-12-03 |
-| internal_shear | 0 | 2 | 2026-12-03 |
+| internal_shear | 0 | 0 | 2026-12-03 |
 | reduce_hst_f814w | 0 | 0 | 2026-12-03 |
 
 #### Dormant
@@ -724,7 +724,7 @@ active · both · no issue yet
 
 </details>
 
-<details id="project-internal_shear"><summary><b>internal_shear</b> — Fitted shear of lenses with internal angular structure and no external shear; ERC proposal · 0 running · 2 open · updated 2026-12-03</summary>
+<details id="project-internal_shear"><summary><b>internal_shear</b> — Fitted shear of lenses with internal angular structure and no external shear; ERC proposal · no runs recorded · updated 2026-12-03</summary>
 
 **Registered:** 2026-12-03
 
@@ -744,15 +744,14 @@ Use the cortex skill. — resume internal_shear: read PyAutoCortex projects/inte
 
 </details>
 
-**Runs** (2)
+**Runs** (0)
 
-| Job | State | Partition | Date | Description |
-|---|---|---|---|---|
-| `419937` | open | ral | 12-03 | stage 1 timing at 8 CPUs: tasks 0 (baseline) and 29 (bar), 3 sources, both models, full size |
-| `419936` | open | ral | 12-03 | stage 1 timing at 2 CPUs: tasks 0 (baseline) and 29 (bar), 3 sources, both models, full size |
+_nothing on the cluster_
 
-<details><summary>Recent log — 3 of 3 entries</summary>
+<details><summary>Recent log — 5 of 5 entries</summary>
 
+- 2026-12-03 — *run* — 419937 finished — wall 0:36: stage 1 timing at 8 CPUs: tasks 0 (baseline) and 29 (bar), 3 sources, both models, full size — completed; 8 CPUs: 156 s and 199 s per mock, 1.6x for 4x the cores; same fits as 2 CPUs
+- 2026-12-03 — *run* — 419936 finished — wall 0:59: stage 1 timing at 2 CPUs: tasks 0 (baseline) and 29 (bar), 3 sources, both models, full size — completed; 2 CPUs: 254 s per mock (baseline), 330 s (bar); all fits solved; sizes the array at 2 CPUs
 - 2026-12-03 — *run* — 419937 submitted: stage 1 timing at 8 CPUs: tasks 0 (baseline) and 29 (bar), 3 sources, both models, full size
 - 2026-12-03 — *run* — 419936 submitted: stage 1 timing at 2 CPUs: tasks 0 (baseline) and 29 (bar), 3 sources, both models, full size
 - 2026-12-03 — *note* — ledger opened
