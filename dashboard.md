@@ -11,7 +11,7 @@ One ledger per science project: what is on the cluster right now, what the human
 | Where | Count |
 |-------|------:|
 | [Running](#projects) | 1 |
-| [Open](#projects) | 7 |
+| [Open](#projects) | 17 |
 | [Active](#active) | 14 |
 | [Dormant](#dormant) | 2 |
 | [Retired](#retired) | 22 |
@@ -370,7 +370,7 @@ Development projects (`development/`): exploratory work that develops or validat
 | Development | Count |
 |-------|------:|
 | Running | 1 |
-| Open | 4 |
+| Open | 14 |
 | Projects | 10 |
 
 ### Summary
@@ -388,7 +388,7 @@ Development projects (`development/`): exploratory work that develops or validat
 | erc_angular_structure | 0 | 0 | 2026-11-26 |
 | galaxy_sightlines | 0 | 0 | 2026-12-03 |
 | internal_shear | 0 | 3 | 2026-12-04 |
-| reduce_hst_f814w | 0 | 0 | 2026-12-03 |
+| reduce_hst_f814w | 0 | 10 | 2026-12-04 |
 
 #### Dormant
 
@@ -769,7 +769,7 @@ active · ral · no issue yet
 
 </details>
 
-<details id="project-reduce_hst_f814w"><summary><b>reduce_hst_f814w</b> — PyAutoReduce HST F814W validation on three SLACS lenses, pixels to subhalo detection · no runs recorded · updated 2026-12-03</summary>
+<details id="project-reduce_hst_f814w"><summary><b>reduce_hst_f814w</b> — PyAutoReduce HST F814W validation on three SLACS lenses, pixels to subhalo detection · 0 running · 10 open · updated 2026-12-04</summary>
 
 **Registered:** 2026-12-03
 
@@ -789,13 +789,28 @@ Use the cortex skill. — resume reduce_hst_f814w: read PyAutoCortex projects/re
 
 </details>
 
-**Runs** (0)
+**Runs** (10)
 
-_nothing on the cluster_
+| Job | State | Partition | Date | Description |
+|---|---|---|---|---|
+| `420302` | open | ral | 12-04 | wave 1 subhalo 2x2 grid, task 8 slacs0252+0039@legacy_reseed (afterok 420293_8) |
+| `420301` | open | ral | 12-04 | wave 1 subhalo 2x2 grid, task 7 slacs1430+4105@legacy_reseed (afterok 420293_7) |
+| `420300` | open | ral | 12-04 | wave 1 subhalo 2x2 grid, task 6 slacs0946+1006@legacy_reseed (afterok 420293_6) |
+| `420299` | open | ral | 12-04 | wave 1 subhalo 2x2 grid, task 5 slacs0252+0039@ivm_r (afterok 420293_5) |
+| `420298` | open | ral | 12-04 | wave 1 subhalo 2x2 grid, task 4 slacs1430+4105@ivm_r (afterok 420293_4) |
+| `420297` | open | ral | 12-04 | wave 1 subhalo 2x2 grid, task 3 slacs0946+1006@ivm_r (afterok 420293_3) |
+| `420296` | open | ral | 12-04 | wave 1 subhalo 2x2 grid, task 2 slacs0252+0039@empirical (afterok 420293_2) |
+| `420295` | open | ral | 12-04 | wave 1 subhalo 2x2 grid, task 1 slacs1430+4105@empirical (afterok 420293_1) |
+| `420294` | open | ral | 12-04 | wave 1 subhalo 2x2 grid, task 0 slacs0946+1006@empirical (afterok 420293_0) |
+| `420293` | open | ral | 12-04 | wave 1 noise: SP->Pix1->Pix2->L->M chain, tasks 0-8 = {0946,1430,0252} x {@empirical,@ivm_r,@legacy_reseed}, legacy PSF, slacs-bells-v3 base |
 
-<details><summary>Recent log — 1 of 1 entry</summary>
+<details><summary>Recent log — 5 of 11 entries</summary>
 
-- 2026-12-03 — *note* — ledger opened
+- 2026-12-04 — *run* — 420302 submitted: wave 1 subhalo 2x2 grid, task 8 slacs0252+0039@legacy_reseed (afterok 420293_8)
+- 2026-12-04 — *run* — 420301 submitted: wave 1 subhalo 2x2 grid, task 7 slacs1430+4105@legacy_reseed (afterok 420293_7)
+- 2026-12-04 — *run* — 420300 submitted: wave 1 subhalo 2x2 grid, task 6 slacs0946+1006@legacy_reseed (afterok 420293_6)
+- 2026-12-04 — *run* — 420299 submitted: wave 1 subhalo 2x2 grid, task 5 slacs0252+0039@ivm_r (afterok 420293_5)
+- 2026-12-04 — *run* — 420298 submitted: wave 1 subhalo 2x2 grid, task 4 slacs1430+4105@ivm_r (afterok 420293_4)
 
 [full log](https://github.com/PyAutoLabs/PyAutoCortex/blob/main/projects/reduce_hst_f814w.md)
 
