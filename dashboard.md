@@ -12,7 +12,7 @@ One ledger per science project: what is on the cluster right now, what the human
 |-------|------:|
 | [Running](#projects) | 2 |
 | [Open](#projects) | 12 |
-| [Active](#active) | 14 |
+| [Active](#active) | 15 |
 | [Dormant](#dormant) | 2 |
 | [Retired](#retired) | 22 |
 
@@ -376,7 +376,7 @@ Development projects (`development/`): exploratory work that develops or validat
 |-------|------:|
 | Running | 1 |
 | Open | 11 |
-| Projects | 10 |
+| Projects | 11 |
 
 ### Summary
 
@@ -394,6 +394,7 @@ Development projects (`development/`): exploratory work that develops or validat
 | galaxy_sightlines | 0 | 0 | 2026-12-03 |
 | internal_shear | 0 | 0 | 2026-12-04 |
 | reduce_hst_f814w | 0 | 10 | 2026-12-04 |
+| reduce_hst_f160w | 0 | 0 | 2026-12-07 |
 
 #### Dormant
 
@@ -814,6 +815,42 @@ Use the cortex skill. — resume reduce_hst_f814w: read PyAutoCortex projects/re
 - 2026-12-04 — *run* — 420298 submitted: wave 1 subhalo 2x2 grid, task 4 slacs1430+4105@ivm_r (afterok 420293_4)
 
 [full log](https://github.com/PyAutoLabs/PyAutoCortex/blob/main/projects/reduce_hst_f814w.md)
+
+active · ral · no issue yet
+
+</details>
+
+</details>
+
+<details id="project-reduce_hst_f160w"><summary><b>reduce_hst_f160w</b> — Validate PyAutoReduce on HST WFC3/IR F160W for three SLACS lenses · no runs recorded · updated 2026-12-07</summary>
+
+**Registered:** 2026-12-07
+
+**Local:** `` /mnt/c/Users/Jammy/Workspace/Science/development/reduce_hst_f160w ``
+
+**RAL:** `` /mnt/ral/jnightin/development/reduce_hst_f160w ``
+
+**Current position**
+
+Session 1 (laptop, 2026-12-07) done; project state in wiki/project/state.md. No RAL run yet.
+
+<details><summary title="Copy resume prompt for reduce_hst_f160w">📋</summary>
+
+```
+Use the cortex skill. — resume reduce_hst_f160w: read PyAutoCortex projects/reduce_hst_f160w.md (Now, Runs, Log) and then /mnt/c/Users/Jammy/Workspace/Science/development/reduce_hst_f160w/wiki/project/state.md and the assistant autolens_assistant's AGENTS.md; tell me where I left off and what I said I would do next. Submit nothing and log nothing until I say.
+```
+
+</details>
+
+**Runs** (0)
+
+_nothing on the cluster_
+
+<details><summary>Recent log — 1 of 1 entry</summary>
+
+- 2026-12-07 — *note* — ledger opened
+
+[full log](https://github.com/PyAutoLabs/PyAutoCortex/blob/main/projects/reduce_hst_f160w.md)
 
 active · ral · no issue yet
 
