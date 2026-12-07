@@ -580,3 +580,15 @@ reduce_hst_f814w:
   witness_file: results/**/*.json
   partition: ral
   status: active
+reduce_hst_f160w:
+  remote: none
+  local_path: /mnt/c/Users/Jammy/Workspace/Science/development/reduce_hst_f160w
+  ral_root: /mnt/ral/jnightin/development/reduce_hst_f160w
+  mirror: none
+  sync_cli: hpc/sync
+  sync_verbs: [push, pull, logs, sync, push-data-init, pull-full, status, submit, push-submit, jobs, sacct, cancel, wait-and-pull, tail, du, check, clear-logs]
+  ledger: wiki/project/state.md
+  assistant: autolens_assistant
+  witness_file: results/**/*.json
+  partition: ral
+  status: active
