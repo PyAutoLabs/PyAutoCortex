@@ -11,7 +11,7 @@ One ledger per science project: what is on the cluster right now, what the human
 | Where | Count |
 |-------|------:|
 | [Running](#projects) | 1 |
-| [Open](#projects) | 15 |
+| [Open](#projects) | 12 |
 | [Active](#active) | 14 |
 | [Dormant](#dormant) | 2 |
 | [Retired](#retired) | 22 |
@@ -367,7 +367,7 @@ Development projects (`development/`): exploratory work that develops or validat
 | Development | Count |
 |-------|------:|
 | Running | 1 |
-| Open | 14 |
+| Open | 11 |
 | Projects | 10 |
 
 ### Summary
@@ -384,7 +384,7 @@ Development projects (`development/`): exploratory work that develops or validat
 | adapt_snr_cap | 1 | 1 | 2026-11-25 |
 | erc_angular_structure | 0 | 0 | 2026-11-26 |
 | galaxy_sightlines | 0 | 0 | 2026-12-03 |
-| internal_shear | 0 | 3 | 2026-12-04 |
+| internal_shear | 0 | 0 | 2026-12-04 |
 | reduce_hst_f814w | 0 | 10 | 2026-12-04 |
 
 #### Dormant
@@ -722,7 +722,7 @@ active · both · no issue yet
 
 </details>
 
-<details id="project-internal_shear"><summary><b>internal_shear</b> — Fitted shear of lenses with internal angular structure and no external shear; ERC proposal · 0 running · 3 open · updated 2026-12-04</summary>
+<details id="project-internal_shear"><summary><b>internal_shear</b> — Fitted shear of lenses with internal angular structure and no external shear; ERC proposal · no runs recorded · updated 2026-12-04</summary>
 
 **Registered:** 2026-12-03
 
@@ -742,21 +742,17 @@ Use the cortex skill. — resume internal_shear: read PyAutoCortex projects/inte
 
 </details>
 
-**Runs** (3)
+**Runs** (0)
 
-| Job | State | Partition | Date | Description |
-|---|---|---|---|---|
-| `420210` | open | ral | 12-04 | array B: power-law sample vs Etherington 2024, B1 50 + B2 200 lenses x 4 sources (commit 541f1de) |
-| `420169` | open | ral | 12-04 | array A: aligned flatter halo at full size, 54 lenses x 12 sources, power law + shear (commit 541f1de) |
-| `419968` | open | ral | 12-03 | stage 1 array: 151 lenses x 12 sources x 2 models, full size; 2 CPUs, 24 h, throttle 50; commit 753acaa |
+_nothing on the cluster_
 
-<details><summary>Recent log — 5 of 8 entries</summary>
+<details><summary>Recent log — 5 of 11 entries</summary>
 
+- 2026-12-04 — *run* — 420210 finished — wall 3:56: array B: power-law sample vs Etherington 2024, B1 50 + B2 200 lenses x 4 sources (commit 541f1de)
+- 2026-12-04 — *run* — 420169 finished — wall 8:49: array A: aligned flatter halo at full size, 54 lenses x 12 sources, power law + shear (commit 541f1de)
+- 2026-12-04 — *run* — 419968 finished — wall 18:35: stage 1 array: 151 lenses x 12 sources x 2 models, full size; 2 CPUs, 24 h, throttle 50; commit 753acaa
 - 2026-12-04 — *run* — 420210 submitted: array B: power-law sample vs Etherington 2024, B1 50 + B2 200 lenses x 4 sources (commit 541f1de)
 - 2026-12-04 — *run* — 420169 submitted: array A: aligned flatter halo at full size, 54 lenses x 12 sources, power law + shear (commit 541f1de)
-- 2026-12-03 — *run* — 419968 submitted: stage 1 array: 151 lenses x 12 sources x 2 models, full size; 2 CPUs, 24 h, throttle 50; commit 753acaa
-- 2026-12-03 — *run* — 419937 finished — wall 0:36: stage 1 timing at 8 CPUs: tasks 0 (baseline) and 29 (bar), 3 sources, both models, full size — completed; 8 CPUs: 156 s and 199 s per mock, 1.6x for 4x the cores; same fits as 2 CPUs
-- 2026-12-03 — *run* — 419936 finished — wall 0:59: stage 1 timing at 2 CPUs: tasks 0 (baseline) and 29 (bar), 3 sources, both models, full size — completed; 2 CPUs: 254 s per mock (baseline), 330 s (bar); all fits solved; sizes the array at 2 CPUs
 
 [full log](https://github.com/PyAutoLabs/PyAutoCortex/blob/main/projects/internal_shear.md)
 
