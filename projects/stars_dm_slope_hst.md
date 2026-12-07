@@ -9,11 +9,11 @@ Information test running: 25 of 80 profiles complete (419938: 23 + 2 pilots); ma
 
 ## Runs
 
-- 419938 — open — ral — 2026-12-03 — information test: Map 1, seeded slope profile and direction search on the 78 hst_info_v1 datasets not piloted (indices 91-119, 121-169)
-- 420159 — open — ral — 2026-12-04 — resume: the 9 info_seeded tasks of 419938 that reached the 11 h budget without completing (indices 94-96, 98, 100-104; A_g10_r4-6, r8, A_g15_r0-4)
 
 ## Log
 
+- 2026-12-05 — run — 419938 failed — wall 11:49: information test: Map 1, seeded slope profile and direction search on the 78 hst_info_v1 datasets not piloted (indices 91-119, 121-169) — 70/78 tasks COMPLETED, 8 FAILED at the 11:49 limit (indices 124, 127, 128, 159-161, 163, 167); after 420159, 57/80 datasets have a complete map and seeded profile, 23 do not (indices 123-129, 141, 151-152, 157-169), F_g15_r9 map incomplete
+- 2026-12-04 — run — 420159 finished — wall 6:55: resume: the 9 info_seeded tasks of 419938 that reached the 11 h budget without completing (indices 94-96, 98, 100-104; A_g10_r4-6, r8, A_g15_r0-4) — 9/9 tasks COMPLETED (0.2-6.9 h)
 - 2026-12-04 — run — 420159 submitted: resume: the 9 info_seeded tasks of 419938 that reached the 11 h budget without completing (indices 94-96, 98, 100-104; A_g10_r4-6, r8, A_g15_r0-4)
 - 2026-12-03 — run — 419938 submitted: information test: Map 1, seeded slope profile and direction search on the 78 hst_info_v1 datasets not piloted (indices 91-119, 121-169)
 - 2026-12-03 — run — 419784 finished — wall 1:11: pilot: direction-search stage of slope_profile.py --from-map, resumed on the complete seeded profiles of A_g10_r0 and B_g15_r0 (indices 90, 120) — 2/2 complete (direction stage 33 and 71 min, peak 2.9 GB); near the peak both profiles at or above every earlier one; B_g15_r0 slopes 0-0.2 (7-29 below the peak) gained 5-8.6 and were still moving at the 15-round cap; A_g10_r0 gained 0.36-0.43 at slopes 0.1-0.2
