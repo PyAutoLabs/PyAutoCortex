@@ -10,7 +10,7 @@ One ledger per science project: what is on the cluster right now, what the human
 
 | Where | Count |
 |-------|------:|
-| [Running](#projects) | 1 |
+| [Running](#projects) | 2 |
 | [Open](#projects) | 12 |
 | [Active](#active) | 14 |
 | [Dormant](#dormant) | 2 |
@@ -46,7 +46,7 @@ Paper-bound science projects (`active/`, and `complete/` or `archive/` once reti
 
 | Science | Count |
 |-------|------:|
-| Running | 0 |
+| Running | 1 |
 | Open | 1 |
 | Projects | 6 |
 
@@ -59,7 +59,7 @@ Paper-bound science projects (`active/`, and `complete/` or `archive/` once reti
 | sdssj0946_subhalo | 0 | 0 | 2026-11-25 |
 | sdssj0946_subhalo_v2 | 0 | 0 | 2026-11-29 |
 | cowls_diana_v2 | 0 | 1 | 2026-12-03 |
-| stars_dm_slope_hst | 0 | 0 | 2026-12-05 |
+| stars_dm_slope_hst | 1 | 0 | 2026-12-07 |
 
 #### Dormant
 
@@ -227,7 +227,7 @@ active · ral · no issue yet
 
 </details>
 
-<details id="project-stars_dm_slope_hst"><summary><b>stars_dm_slope_hst</b> — Can HST imaging of SLACS-like lenses constrain a stars plus gNFW inner slope · no runs recorded · updated 2026-12-05</summary>
+<details id="project-stars_dm_slope_hst"><summary><b>stars_dm_slope_hst</b> — Can HST imaging of SLACS-like lenses constrain a stars plus gNFW inner slope · 1 running · 0 open · updated 2026-12-07</summary>
 
 **Registered:** 2026-11-27
 
@@ -247,17 +247,25 @@ Use the cortex skill. — resume stars_dm_slope_hst: read PyAutoCortex projects/
 
 </details>
 
-**Runs** (0)
+**Runs** (1)
 
-_nothing on the cluster_
+| Job | State | Partition | Date | Description |
+|---|---|---|---|---|
+| `421049` | running | ral | 12-07 | resume: the 23 info_seeded datasets without a complete map and seeded profile after 419938 and 420159 (indices 123-129, 141, 151-152, 157-169; B_g15_r3-9, C_g1… |
 
-<details><summary>Recent log — 5 of 21 entries</summary>
+<details><summary>Full descriptions (1 shortened above)</summary>
 
+- `421049` — resume: the 23 info_seeded datasets without a complete map and seeded profile after 419938 and 420159 (indices 123-129, 141, 151-152, 157-169; B_g15_r3-9, C_g15_r1, F_g10_r1-2, r7-9, all F_g15)
+
+</details>
+
+<details><summary>Recent log — 5 of 22 entries</summary>
+
+- 2026-12-07 — *run* — 421049 submitted: resume: the 23 info_seeded datasets without a complete map and seeded profile after 419938 and 420159 (indices 123-129, 141, 151-152, 157-169; B_g15_r3-9, C_g15_r1, F_g10_r1-2, r7-9, all F_g15)
 - 2026-12-05 — *run* — 419938 failed — wall 11:49: information test: Map 1, seeded slope profile and direction search on the 78 hst_info_v1 datasets not piloted (indices 91-119, 121-169) — 70/78 tasks COMPLETED, 8 FAILED at the 11:49 limit (indices 124, 127, 128, 159-161, 163, 167); after 420159, 57/80 datasets have a complete map and seeded profile, 23 do not (indices 123-129, 141, 151-152, 157-169), F_g15_r9 map incomplete
 - 2026-12-04 — *run* — 420159 finished — wall 6:55: resume: the 9 info_seeded tasks of 419938 that reached the 11 h budget without completing (indices 94-96, 98, 100-104; A_g10_r4-6, r8, A_g15_r0-4) — 9/9 tasks COMPLETED (0.2-6.9 h)
 - 2026-12-04 — *run* — 420159 submitted: resume: the 9 info_seeded tasks of 419938 that reached the 11 h budget without completing (indices 94-96, 98, 100-104; A_g10_r4-6, r8, A_g15_r0-4)
 - 2026-12-03 — *run* — 419938 submitted: information test: Map 1, seeded slope profile and direction search on the 78 hst_info_v1 datasets not piloted (indices 91-119, 121-169)
-- 2026-12-03 — *run* — 419784 finished — wall 1:11: pilot: direction-search stage of slope_profile.py --from-map, resumed on the complete seeded profiles of A_g10_r0 and B_g15_r0 (indices 90, 120) — 2/2 complete (direction stage 33 and 71 min, peak 2.9 GB); near the peak both profiles at or above every earlier one; B_g15_r0 slopes 0-0.2 (7-29 below the peak) gained 5-8.6 and were still moving at the 15-round cap; A_g10_r0 gained 0.36-0.43 at slopes 0.1-0.2
 
 [full log](https://github.com/PyAutoLabs/PyAutoCortex/blob/main/projects/stars_dm_slope_hst.md)
 
