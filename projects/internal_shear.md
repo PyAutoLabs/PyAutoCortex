@@ -9,12 +9,12 @@ Just opened — nothing submitted yet.
 
 ## Runs
 
-- 419968 — open — ral — 2026-12-03 — stage 1 array: 151 lenses x 12 sources x 2 models, full size; 2 CPUs, 24 h, throttle 50; commit 753acaa
-- 420169 — open — ral — 2026-12-04 — array A: aligned flatter halo at full size, 54 lenses x 12 sources, power law + shear (commit 541f1de)
-- 420210 — open — ral — 2026-12-04 — array B: power-law sample vs Etherington 2024, B1 50 + B2 200 lenses x 4 sources (commit 541f1de)
 
 ## Log
 
+- 2026-12-04 — run — 420210 finished — wall 3:56: array B: power-law sample vs Etherington 2024, B1 50 + B2 200 lenses x 4 sources (commit 541f1de)
+- 2026-12-04 — run — 420169 finished — wall 8:49: array A: aligned flatter halo at full size, 54 lenses x 12 sources, power law + shear (commit 541f1de)
+- 2026-12-04 — run — 419968 finished — wall 18:35: stage 1 array: 151 lenses x 12 sources x 2 models, full size; 2 CPUs, 24 h, throttle 50; commit 753acaa
 - 2026-12-04 — run — 420210 submitted: array B: power-law sample vs Etherington 2024, B1 50 + B2 200 lenses x 4 sources (commit 541f1de)
 - 2026-12-04 — run — 420169 submitted: array A: aligned flatter halo at full size, 54 lenses x 12 sources, power law + shear (commit 541f1de)
 - 2026-12-03 — run — 419968 submitted: stage 1 array: 151 lenses x 12 sources x 2 models, full size; 2 CPUs, 24 h, throttle 50; commit 753acaa
