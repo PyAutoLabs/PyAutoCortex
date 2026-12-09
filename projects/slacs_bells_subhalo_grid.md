@@ -13,12 +13,22 @@ Restarted from scratch 2026-12-02 on library mains after the profile refactor (p
 - 418940 — open — ral — 2026-12-02 — subhalo[1]_[grid] 2x2 dark NFW from scratch on slacs-bells-v3: 62 single-task jobs 418940, 418941, 418957-419016 (task 0, 1, 2-61), each afterok on its 418939 task
 - 421389 — open — ral — 2026-12-09 — chain reruns after human review: slacs0728+3835 from mass_total[1] (demagnified), SDSSJ1116+0915 from source_pix[1] (demagnified), slacs1451-0239 and SDSSJ0237-0641 from source_lp[1] with observed positions kept in every chained PositionsLH (extra images)
 - 421390 — open — ral — 2026-12-09 — 2x2 subhalo grid slacs0728+3835 (afterok chain 421389_6)
-- 421391 — open — ral — 2026-12-09 — 2x2 subhalo grid slacs1451-0239 (afterok chain 421389_34)
-- 421392 — open — ral — 2026-12-09 — 2x2 subhalo grid SDSSJ0237-0641 (afterok chain 421389_45)
 - 421393 — open — ral — 2026-12-09 — 2x2 subhalo grid SDSSJ1116+0915 (afterok chain 421389_52)
+- 421399 — open — ral — 2026-12-09 — chain reruns slacs1451-0239 (34) and SDSSJ0237-0641 (45) from source_lp[1]: tight SP priors (mass centre, ell_comps, shear) and observed positions kept in every chained PositionsLH; replaces 421389_34/45
+- 421400 — open — ral — 2026-12-09 — 2x2 subhalo grid slacs1451-0239 (afterok chain 421399_34)
+- 421401 — open — ral — 2026-12-09 — 2x2 subhalo grid SDSSJ0237-0641 (afterok chain 421399_45)
+- 421402 — open — ral — 2026-12-09 — resume grids that hit 120 h, 240 h walltime: tasks 1 slacs0029-0055, 25 slacs1205+4910, 43 SDSSJ0113+0250, 47 SDSSJ0755+3445, 56 SDSSJ2228+1205, 57 SDSSJ2342-0120
+- 421403 — open — ral — 2026-12-09 — resume grid task 50 SDSSJ1110+2808, 240 h, afterany 419005_50
 
 ## Log
 
+- 2026-12-09 — run — 421403 submitted: resume grid task 50 SDSSJ1110+2808, 240 h, afterany 419005_50
+- 2026-12-09 — run — 421402 submitted: resume grids that hit 120 h, 240 h walltime: tasks 1 slacs0029-0055, 25 slacs1205+4910, 43 SDSSJ0113+0250, 47 SDSSJ0755+3445, 56 SDSSJ2228+1205, 57 SDSSJ2342-0120
+- 2026-12-09 — run — 421401 submitted: 2x2 subhalo grid SDSSJ0237-0641 (afterok chain 421399_45)
+- 2026-12-09 — run — 421400 submitted: 2x2 subhalo grid slacs1451-0239 (afterok chain 421399_34)
+- 2026-12-09 — run — 421399 submitted: chain reruns slacs1451-0239 (34) and SDSSJ0237-0641 (45) from source_lp[1]: tight SP priors (mass centre, ell_comps, shear) and observed positions kept in every chained PositionsLH; replaces 421389_34/45
+- 2026-12-09 — run — 421392 failed: 2x2 subhalo grid SDSSJ0237-0641 (afterok chain 421389_45) — cancelled: chain task 421389_45 cancelled after 10 min to tighten SP priors; replaced by 421401
+- 2026-12-09 — run — 421391 failed: 2x2 subhalo grid slacs1451-0239 (afterok chain 421389_34) — cancelled: chain task 421389_34 cancelled after 10 min to tighten SP priors; replaced by 421400
 - 2026-12-09 — run — 421393 submitted: 2x2 subhalo grid SDSSJ1116+0915 (afterok chain 421389_52)
 - 2026-12-09 — run — 421392 submitted: 2x2 subhalo grid SDSSJ0237-0641 (afterok chain 421389_45)
 - 2026-12-09 — run — 421391 submitted: 2x2 subhalo grid slacs1451-0239 (afterok chain 421389_34)
