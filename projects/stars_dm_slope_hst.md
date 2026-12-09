@@ -5,14 +5,16 @@ Issue: none
 
 ## Now
 
-Information test running: 25 of 80 profiles complete (419938: 23 + 2 pilots); maps take 9-11 h, not 3-5, so 9 tasks hit the time budget and were resumed (420159). Then combine_information.py over all 80.
+Information test: 79 of 80 profiles complete (results pulled 2026-12-09); 421380 resumes the last, F_g15_r9. Then combine_information.py over all 80.
 
 ## Runs
 
-- 421049 — running — ral — 2026-12-07 — resume: the 23 info_seeded datasets without a complete map and seeded profile after 419938 and 420159 (indices 123-129, 141, 151-152, 157-169; B_g15_r3-9, C_g15_r1, F_g10_r1-2, r7-9, all F_g15)
+- 421380 — open — ral — 2026-12-09 — resume: F_g15_r9 (index 169), the last info_seeded dataset without a complete seeded profile after 421049
 
 ## Log
 
+- 2026-12-09 — run — 421380 submitted: resume: F_g15_r9 (index 169), the last info_seeded dataset without a complete seeded profile after 421049
+- 2026-12-07 — run — 421049 finished — wall 11:00: resume: the 23 info_seeded datasets without a complete map and seeded profile after 419938 and 420159 (indices 123-129, 141, 151-152, 157-169; B_g15_r3-9, C_g15_r1, F_g10_r1-2, r7-9, all F_g15) — 23/23 tasks COMPLETED; 22 datasets complete, F_g15_r9 (index 169) stopped at the 11 h budget in the passes after the polish (map complete, profile not); 79/80 datasets now have a complete map and seeded profile
 - 2026-12-07 — run — 421049 submitted: resume: the 23 info_seeded datasets without a complete map and seeded profile after 419938 and 420159 (indices 123-129, 141, 151-152, 157-169; B_g15_r3-9, C_g15_r1, F_g10_r1-2, r7-9, all F_g15)
 - 2026-12-05 — run — 419938 failed — wall 11:49: information test: Map 1, seeded slope profile and direction search on the 78 hst_info_v1 datasets not piloted (indices 91-119, 121-169) — 70/78 tasks COMPLETED, 8 FAILED at the 11:49 limit (indices 124, 127, 128, 159-161, 163, 167); after 420159, 57/80 datasets have a complete map and seeded profile, 23 do not (indices 123-129, 141, 151-152, 157-169), F_g15_r9 map incomplete
 - 2026-12-04 — run — 420159 finished — wall 6:55: resume: the 9 info_seeded tasks of 419938 that reached the 11 h budget without completing (indices 94-96, 98, 100-104; A_g10_r4-6, r8, A_g15_r0-4) — 9/9 tasks COMPLETED (0.2-6.9 h)
