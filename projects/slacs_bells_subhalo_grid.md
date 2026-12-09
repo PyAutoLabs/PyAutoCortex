@@ -11,9 +11,19 @@ Restarted from scratch 2026-12-02 on library mains after the profile refactor (p
 
 - 418939 — open — ral — 2026-12-02 — SLaM chain from scratch on library mains of 2026-12-02 after the profile refactor (pinned PyAuto_wt/slacs-bells-v3), all 62 lenses, tasks 0-61, 4 CPU 16 GB
 - 418940 — open — ral — 2026-12-02 — subhalo[1]_[grid] 2x2 dark NFW from scratch on slacs-bells-v3: 62 single-task jobs 418940, 418941, 418957-419016 (task 0, 1, 2-61), each afterok on its 418939 task
+- 421389 — open — ral — 2026-12-09 — chain reruns after human review: slacs0728+3835 from mass_total[1] (demagnified), SDSSJ1116+0915 from source_pix[1] (demagnified), slacs1451-0239 and SDSSJ0237-0641 from source_lp[1] with observed positions kept in every chained PositionsLH (extra images)
+- 421390 — open — ral — 2026-12-09 — 2x2 subhalo grid slacs0728+3835 (afterok chain 421389_6)
+- 421391 — open — ral — 2026-12-09 — 2x2 subhalo grid slacs1451-0239 (afterok chain 421389_34)
+- 421392 — open — ral — 2026-12-09 — 2x2 subhalo grid SDSSJ0237-0641 (afterok chain 421389_45)
+- 421393 — open — ral — 2026-12-09 — 2x2 subhalo grid SDSSJ1116+0915 (afterok chain 421389_52)
 
 ## Log
 
+- 2026-12-09 — run — 421393 submitted: 2x2 subhalo grid SDSSJ1116+0915 (afterok chain 421389_52)
+- 2026-12-09 — run — 421392 submitted: 2x2 subhalo grid SDSSJ0237-0641 (afterok chain 421389_45)
+- 2026-12-09 — run — 421391 submitted: 2x2 subhalo grid slacs1451-0239 (afterok chain 421389_34)
+- 2026-12-09 — run — 421390 submitted: 2x2 subhalo grid slacs0728+3835 (afterok chain 421389_6)
+- 2026-12-09 — run — 421389 submitted: chain reruns after human review: slacs0728+3835 from mass_total[1] (demagnified), SDSSJ1116+0915 from source_pix[1] (demagnified), slacs1451-0239 and SDSSJ0237-0641 from source_lp[1] with observed positions kept in every chained PositionsLH (extra images)
 - 2026-12-02 — note — I want to run from scratch having done a big refactor of the mass and light profile module, can you pull all main branches on RAL PYAuto and then restart these slacs_bells runs
 - 2026-12-02 — run — 418940 submitted: subhalo[1]_[grid] 2x2 dark NFW from scratch on slacs-bells-v3: 62 single-task jobs 418940, 418941, 418957-419016 (task 0, 1, 2-61), each afterok on its 418939 task
 - 2026-12-02 — run — 418939 submitted: SLaM chain from scratch on library mains of 2026-12-02 after the profile refactor (pinned PyAuto_wt/slacs-bells-v3), all 62 lenses, tasks 0-61, 4 CPU 16 GB
