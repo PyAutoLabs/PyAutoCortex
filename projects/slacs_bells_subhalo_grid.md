@@ -16,9 +16,15 @@ Restarted from scratch 2026-12-02 on library mains after the profile refactor (p
 - 421401 — open — ral — 2026-12-09 — 2x2 subhalo grid SDSSJ0237-0641 (afterok chain 421399_45)
 - 421402 — open — ral — 2026-12-09 — resume grids that hit 120 h, 240 h walltime: tasks 1 slacs0029-0055, 25 slacs1205+4910, 43 SDSSJ0113+0250, 47 SDSSJ0755+3445, 56 SDSSJ2228+1205, 57 SDSSJ2342-0120
 - 421403 — open — ral — 2026-12-09 — resume grid task 50 SDSSJ1110+2808, 240 h, afterany 419005_50
+- 421494 — open — ral — 2026-12-10 — chain reruns from source_lp[1] with tight SP priors (mass centre, ell_comps, shear): slacs0728+3835 (6) and SDSSJ1116+0915 (52), demagnified twice before
+- 421495 — open — ral — 2026-12-10 — 2x2 subhalo grid slacs0728+3835 (afterok chain 421494_6)
+- 421496 — open — ral — 2026-12-10 — 2x2 subhalo grid SDSSJ1116+0915 (afterok chain 421494_52)
 
 ## Log
 
+- 2026-12-10 — run — 421496 submitted: 2x2 subhalo grid SDSSJ1116+0915 (afterok chain 421494_52)
+- 2026-12-10 — run — 421495 submitted: 2x2 subhalo grid slacs0728+3835 (afterok chain 421494_6)
+- 2026-12-10 — run — 421494 submitted: chain reruns from source_lp[1] with tight SP priors (mass centre, ell_comps, shear): slacs0728+3835 (6) and SDSSJ1116+0915 (52), demagnified twice before
 - 2026-12-10 — run — 421393 failed: 2x2 subhalo grid SDSSJ1116+0915 (afterok chain 421389_52) — cancelled before start: SDSSJ1116+0915 chain demagnified
 - 2026-12-10 — run — 421390 failed: 2x2 subhalo grid slacs0728+3835 (afterok chain 421389_6) — cancelled after 13 h: grid on the demagnified slacs0728+3835 mass_total[1]
 - 2026-12-10 — run — 421389 failed: chain reruns after human review: slacs0728+3835 from mass_total[1] (demagnified), SDSSJ1116+0915 from source_pix[1] (demagnified), slacs1451-0239 and SDSSJ0237-0641 from source_lp[1] with observed positions kept in every chained PositionsLH (extra images) — task 6 slacs0728+3835 completed but mass_total[1] demagnified again (ER 0.699, slope 1.506, same as before); task 52 SDSSJ1116+0915 cancelled in light[1], source_pix[1] demagnified again (ER 0.823); human: cancel
