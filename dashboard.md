@@ -251,16 +251,16 @@ Use the cortex skill. — resume stars_dm_slope_hst: read PyAutoCortex projects/
 
 | Job | State | Partition | Date | Description |
 |---|---|---|---|---|
-| `421499` | running | ral | 12-10 | pilot: EP plan arm 1, one-by-one free fit (P1-inv, r_s truth, n_live 400) on euclid_info_v1 A_g10_r0 (index 250, stage oneby_euclid; Euclid control) |
+| `421500` | running | ral | 12-10 | EP plan arm 1: one-by-one free fits on the other 79 euclid_info_v1 datasets (indices 251-329, stage oneby_euclid; Euclid control) |
 | `421498` | running | ral | 12-10 | pilot: EP plan arm 1, one-by-one free fit (P1-inv, r_s truth, n_live 400) on hst_info_v1 A_g10_r0 (index 170, stage oneby_hst) |
 
-<details><summary>Recent log — 5 of 29 entries</summary>
+<details><summary>Recent log — 5 of 31 entries</summary>
 
+- 2026-12-10 — *run* — 421500 submitted: EP plan arm 1: one-by-one free fits on the other 79 euclid_info_v1 datasets (indices 251-329, stage oneby_euclid; Euclid control)
+- 2026-12-10 — *run* — 421499 finished — wall 0:08: pilot: EP plan arm 1, one-by-one free fit (P1-inv, r_s truth, n_live 400) on euclid_info_v1 A_g10_r0 (index 250, stage oneby_euclid; Euclid control) — 1/1 COMPLETED in 8.4 min; max image log L 0.16 below the Map 1 truth log L
 - 2026-12-10 — *run* — 421499 submitted: pilot: EP plan arm 1, one-by-one free fit (P1-inv, r_s truth, n_live 400) on euclid_info_v1 A_g10_r0 (index 250, stage oneby_euclid; Euclid control)
 - 2026-12-10 — *run* — 421498 submitted: pilot: EP plan arm 1, one-by-one free fit (P1-inv, r_s truth, n_live 400) on hst_info_v1 A_g10_r0 (index 170, stage oneby_hst)
 - 2026-12-10 — *note* — EP plan approved as drafted (wiki/project/2026-12-10-ep-plan.md): one-by-one free fits on hst_info_v1 and the Euclid control euclid_info_v1 as the exact reference, then an EP pilot, then EP on 4 sets of 40
-- 2026-12-10 — *result* — For a true input slope of 1.0, the lenses infer a group population slope of around 0.7; there does seem to be a bias or uncertainty around the NFW which tends to more cored profiles. I guess the posterior for a slope of 1.0 and for shallower cored profiles effectively doesn't change. For an input slope of 1.5, which is steeper and changes the lensing, good constraints are feasible. This means if there were one genuine slope throughout we could confidently distinguish these two solutions, but we would need to be aware that estimates below 1.0 probably have a larger error.
-- 2026-12-09 — *run* — 421380 finished — wall 5:35: resume: F_g15_r9 (index 169), the last info_seeded dataset without a complete seeded profile after 421049 — 1/1 task COMPLETED; F_g15_r9 profile complete; all 80 hst_info_v1 datasets now have a complete map and seeded profile (pulled 2026-12-10)
 
 [full log](https://github.com/PyAutoLabs/PyAutoCortex/blob/main/projects/stars_dm_slope_hst.md)
 
