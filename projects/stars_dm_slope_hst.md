@@ -10,10 +10,12 @@ Information test: 79 of 80 profiles complete (results pulled 2026-12-09); 421380
 ## Runs
 
 - 421498 — running — ral — 2026-12-10 — pilot: EP plan arm 1, one-by-one free fit (P1-inv, r_s truth, n_live 400) on hst_info_v1 A_g10_r0 (index 170, stage oneby_hst)
-- 421499 — running — ral — 2026-12-10 — pilot: EP plan arm 1, one-by-one free fit (P1-inv, r_s truth, n_live 400) on euclid_info_v1 A_g10_r0 (index 250, stage oneby_euclid; Euclid control)
+- 421500 — running — ral — 2026-12-10 — EP plan arm 1: one-by-one free fits on the other 79 euclid_info_v1 datasets (indices 251-329, stage oneby_euclid; Euclid control)
 
 ## Log
 
+- 2026-12-10 — run — 421500 submitted: EP plan arm 1: one-by-one free fits on the other 79 euclid_info_v1 datasets (indices 251-329, stage oneby_euclid; Euclid control)
+- 2026-12-10 — run — 421499 finished — wall 0:08: pilot: EP plan arm 1, one-by-one free fit (P1-inv, r_s truth, n_live 400) on euclid_info_v1 A_g10_r0 (index 250, stage oneby_euclid; Euclid control) — 1/1 COMPLETED in 8.4 min; max image log L 0.16 below the Map 1 truth log L
 - 2026-12-10 — run — 421499 submitted: pilot: EP plan arm 1, one-by-one free fit (P1-inv, r_s truth, n_live 400) on euclid_info_v1 A_g10_r0 (index 250, stage oneby_euclid; Euclid control)
 - 2026-12-10 — run — 421498 submitted: pilot: EP plan arm 1, one-by-one free fit (P1-inv, r_s truth, n_live 400) on hst_info_v1 A_g10_r0 (index 170, stage oneby_hst)
 - 2026-12-10 — note — EP plan approved as drafted (wiki/project/2026-12-10-ep-plan.md): one-by-one free fits on hst_info_v1 and the Euclid control euclid_info_v1 as the exact reference, then an EP pilot, then EP on 4 sets of 40
