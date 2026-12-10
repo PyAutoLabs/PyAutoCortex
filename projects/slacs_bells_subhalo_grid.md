@@ -11,9 +11,6 @@ Restarted from scratch 2026-12-02 on library mains after the profile refactor (p
 
 - 418939 — open — ral — 2026-12-02 — SLaM chain from scratch on library mains of 2026-12-02 after the profile refactor (pinned PyAuto_wt/slacs-bells-v3), all 62 lenses, tasks 0-61, 4 CPU 16 GB
 - 418940 — open — ral — 2026-12-02 — subhalo[1]_[grid] 2x2 dark NFW from scratch on slacs-bells-v3: 62 single-task jobs 418940, 418941, 418957-419016 (task 0, 1, 2-61), each afterok on its 418939 task
-- 421389 — open — ral — 2026-12-09 — chain reruns after human review: slacs0728+3835 from mass_total[1] (demagnified), SDSSJ1116+0915 from source_pix[1] (demagnified), slacs1451-0239 and SDSSJ0237-0641 from source_lp[1] with observed positions kept in every chained PositionsLH (extra images)
-- 421390 — open — ral — 2026-12-09 — 2x2 subhalo grid slacs0728+3835 (afterok chain 421389_6)
-- 421393 — open — ral — 2026-12-09 — 2x2 subhalo grid SDSSJ1116+0915 (afterok chain 421389_52)
 - 421399 — open — ral — 2026-12-09 — chain reruns slacs1451-0239 (34) and SDSSJ0237-0641 (45) from source_lp[1]: tight SP priors (mass centre, ell_comps, shear) and observed positions kept in every chained PositionsLH; replaces 421389_34/45
 - 421400 — open — ral — 2026-12-09 — 2x2 subhalo grid slacs1451-0239 (afterok chain 421399_34)
 - 421401 — open — ral — 2026-12-09 — 2x2 subhalo grid SDSSJ0237-0641 (afterok chain 421399_45)
@@ -22,6 +19,9 @@ Restarted from scratch 2026-12-02 on library mains after the profile refactor (p
 
 ## Log
 
+- 2026-12-10 — run — 421393 failed: 2x2 subhalo grid SDSSJ1116+0915 (afterok chain 421389_52) — cancelled before start: SDSSJ1116+0915 chain demagnified
+- 2026-12-10 — run — 421390 failed: 2x2 subhalo grid slacs0728+3835 (afterok chain 421389_6) — cancelled after 13 h: grid on the demagnified slacs0728+3835 mass_total[1]
+- 2026-12-10 — run — 421389 failed: chain reruns after human review: slacs0728+3835 from mass_total[1] (demagnified), SDSSJ1116+0915 from source_pix[1] (demagnified), slacs1451-0239 and SDSSJ0237-0641 from source_lp[1] with observed positions kept in every chained PositionsLH (extra images) — task 6 slacs0728+3835 completed but mass_total[1] demagnified again (ER 0.699, slope 1.506, same as before); task 52 SDSSJ1116+0915 cancelled in light[1], source_pix[1] demagnified again (ER 0.823); human: cancel
 - 2026-12-09 — run — 421403 submitted: resume grid task 50 SDSSJ1110+2808, 240 h, afterany 419005_50
 - 2026-12-09 — run — 421402 submitted: resume grids that hit 120 h, 240 h walltime: tasks 1 slacs0029-0055, 25 slacs1205+4910, 43 SDSSJ0113+0250, 47 SDSSJ0755+3445, 56 SDSSJ2228+1205, 57 SDSSJ2342-0120
 - 2026-12-09 — run — 421401 submitted: 2x2 subhalo grid SDSSJ0237-0641 (afterok chain 421399_45)
