@@ -16,9 +16,11 @@ Wave 1 (noise) done: default reduction = PyAutoReduce defaults + empirical noise
 - 421147 — open — ral — 2026-12-08 — wave 2 subhalo 2x2 grid, task 12 slacs0946+1006@psf_starred (afterok 421143_12)
 - 421148 — open — ral — 2026-12-08 — wave 2 subhalo 2x2 grid, task 13 slacs1430+4105@psf_starred (afterok 421143_13)
 - 421149 — open — ral — 2026-12-08 — wave 2 subhalo 2x2 grid, task 14 slacs0252+0039@psf_starred (afterok 421143_14)
+- 421631 — open — ral — 2026-12-10 — 1430 @grid_centred chain (task 15): AstroDrizzle grid centred on the lens light, tests the central residual
 
 ## Log
 
+- 2026-12-10 — run — 421631 submitted: 1430 @grid_centred chain (task 15): AstroDrizzle grid centred on the lens light, tests the central residual
 - 2026-12-08 — run — 421149 submitted: wave 2 subhalo 2x2 grid, task 14 slacs0252+0039@psf_starred (afterok 421143_14)
 - 2026-12-08 — run — 421148 submitted: wave 2 subhalo 2x2 grid, task 13 slacs1430+4105@psf_starred (afterok 421143_13)
 - 2026-12-08 — run — 421147 submitted: wave 2 subhalo 2x2 grid, task 12 slacs0946+1006@psf_starred (afterok 421143_12)
