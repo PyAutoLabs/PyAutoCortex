@@ -10,7 +10,7 @@ One ledger per science project: what is on the cluster right now, what the human
 
 | Where | Count |
 |-------|------:|
-| [Running](#projects) | 1 |
+| [Running](#projects) | 3 |
 | [Open](#projects) | 9 |
 | [Active](#active) | 14 |
 | [Dormant](#dormant) | 2 |
@@ -46,7 +46,7 @@ Paper-bound science projects (`active/`, and `complete/` or `archive/` once reti
 
 | Science | Count |
 |-------|------:|
-| Running | 0 |
+| Running | 2 |
 | Open | 1 |
 | Projects | 6 |
 
@@ -59,7 +59,7 @@ Paper-bound science projects (`active/`, and `complete/` or `archive/` once reti
 | sdssj0946_subhalo | 0 | 0 | 2026-11-25 |
 | sdssj0946_subhalo_v2 | 0 | 0 | 2026-11-29 |
 | cowls_diana_v2 | 0 | 1 | 2026-12-03 |
-| stars_dm_slope_hst | 0 | 0 | 2026-12-09 |
+| stars_dm_slope_hst | 2 | 0 | 2026-12-10 |
 
 #### Dormant
 
@@ -227,7 +227,7 @@ active · ral · no issue yet
 
 </details>
 
-<details id="project-stars_dm_slope_hst"><summary><b>stars_dm_slope_hst</b> — Can HST imaging of SLACS-like lenses constrain a stars plus gNFW inner slope · no runs recorded · updated 2026-12-09</summary>
+<details id="project-stars_dm_slope_hst"><summary><b>stars_dm_slope_hst</b> — Can HST imaging of SLACS-like lenses constrain a stars plus gNFW inner slope · 2 running · 0 open · updated 2026-12-10</summary>
 
 **Registered:** 2026-11-27
 
@@ -247,17 +247,20 @@ Use the cortex skill. — resume stars_dm_slope_hst: read PyAutoCortex projects/
 
 </details>
 
-**Runs** (0)
+**Runs** (2)
 
-_nothing on the cluster_
+| Job | State | Partition | Date | Description |
+|---|---|---|---|---|
+| `421499` | running | ral | 12-10 | pilot: EP plan arm 1, one-by-one free fit (P1-inv, r_s truth, n_live 400) on euclid_info_v1 A_g10_r0 (index 250, stage oneby_euclid; Euclid control) |
+| `421498` | running | ral | 12-10 | pilot: EP plan arm 1, one-by-one free fit (P1-inv, r_s truth, n_live 400) on hst_info_v1 A_g10_r0 (index 170, stage oneby_hst) |
 
-<details><summary>Recent log — 5 of 25 entries</summary>
+<details><summary>Recent log — 5 of 29 entries</summary>
 
+- 2026-12-10 — *run* — 421499 submitted: pilot: EP plan arm 1, one-by-one free fit (P1-inv, r_s truth, n_live 400) on euclid_info_v1 A_g10_r0 (index 250, stage oneby_euclid; Euclid control)
+- 2026-12-10 — *run* — 421498 submitted: pilot: EP plan arm 1, one-by-one free fit (P1-inv, r_s truth, n_live 400) on hst_info_v1 A_g10_r0 (index 170, stage oneby_hst)
+- 2026-12-10 — *note* — EP plan approved as drafted (wiki/project/2026-12-10-ep-plan.md): one-by-one free fits on hst_info_v1 and the Euclid control euclid_info_v1 as the exact reference, then an EP pilot, then EP on 4 sets of 40
+- 2026-12-10 — *result* — For a true input slope of 1.0, the lenses infer a group population slope of around 0.7; there does seem to be a bias or uncertainty around the NFW which tends to more cored profiles. I guess the posterior for a slope of 1.0 and for shallower cored profiles effectively doesn't change. For an input slope of 1.5, which is steeper and changes the lensing, good constraints are feasible. This means if there were one genuine slope throughout we could confidently distinguish these two solutions, but we would need to be aware that estimates below 1.0 probably have a larger error.
 - 2026-12-09 — *run* — 421380 finished — wall 5:35: resume: F_g15_r9 (index 169), the last info_seeded dataset without a complete seeded profile after 421049 — 1/1 task COMPLETED; F_g15_r9 profile complete; all 80 hst_info_v1 datasets now have a complete map and seeded profile (pulled 2026-12-10)
-- 2026-12-09 — *run* — 421380 submitted: resume: F_g15_r9 (index 169), the last info_seeded dataset without a complete seeded profile after 421049
-- 2026-12-07 — *run* — 421049 finished — wall 11:00: resume: the 23 info_seeded datasets without a complete map and seeded profile after 419938 and 420159 (indices 123-129, 141, 151-152, 157-169; B_g15_r3-9, C_g15_r1, F_g10_r1-2, r7-9, all F_g15) — 23/23 tasks COMPLETED; 22 datasets complete, F_g15_r9 (index 169) stopped at the 11 h budget in the passes after the polish (map complete, profile not); 79/80 datasets now have a complete map and seeded profile
-- 2026-12-07 — *run* — 421049 submitted: resume: the 23 info_seeded datasets without a complete map and seeded profile after 419938 and 420159 (indices 123-129, 141, 151-152, 157-169; B_g15_r3-9, C_g15_r1, F_g10_r1-2, r7-9, all F_g15)
-- 2026-12-05 — *run* — 419938 failed — wall 11:49: information test: Map 1, seeded slope profile and direction search on the 78 hst_info_v1 datasets not piloted (indices 91-119, 121-169) — 70/78 tasks COMPLETED, 8 FAILED at the 11:49 limit (indices 124, 127, 128, 159-161, 163, 167); after 420159, 57/80 datasets have a complete map and seeded profile, 23 do not (indices 123-129, 141, 151-152, 157-169), F_g15_r9 map incomplete
 
 [full log](https://github.com/PyAutoLabs/PyAutoCortex/blob/main/projects/stars_dm_slope_hst.md)
 
