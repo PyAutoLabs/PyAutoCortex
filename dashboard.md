@@ -171,7 +171,7 @@ _nothing on the cluster_
 - 2026-11-28 — *run* — 417629 finished — wall 4:16: SLaM chain repeat h25_rep1, 3.5 arcsec mask (independent end-to-end repeat of 417093; private base PyAuto_wt/sdssj0946-v2) — sacct: COMPLETED 0:0, ended 2026-11-28 19:38
 - 2026-11-28 — *run* — 417631 submitted: Subhalo phase on h25_rep1, 3.5 arcsec mask, Vegetti light prior: luminous / light_only (array 2-3, n_live 2400; held on afterok:417629 and 417630 start + 20 min)
 
-[full log](https://github.com/PyAutoLabs/PyAutoCortex/blob/main/projects/sdssj0946_subhalo_v2.md)
+[full log](https://github.com/PyAutoLabs/PyAutoCortex/blob/main/projects/sdssj0946_subhalo_v2.md) · [results site →](https://pyauto-results-site.pages.dev/sdssj0946_subhalo_v2/)
 
 active · gpu · no issue yet
 
