@@ -526,3 +526,59 @@ def test_the_committed_board_files_each_project_under_its_folders_kind():
                       else (science, development))
         assert card in home, f"{key} is not in its {parent or 'science'} section"
         assert card not in away, f"{key} is in both sections"
+
+
+# --- results_site (results-library slice 6e, schema decision 67) ------------
+SITE = "https://pyauto-results-site.pages.dev/example/"
+
+
+def _with_site(tmp_path: Path, value: str) -> Path:
+    root = _copy(tmp_path)
+    _edit(root, "projects.yaml", '  note: "the fixture project"',
+          f'  note: "the fixture project"\n  results_site: {value}')
+    return root
+
+
+@pytest.mark.parametrize("value,parsed", [(f'"{SITE}"', SITE), (SITE, SITE), ("none", "none")])
+def test_check_accepts_a_results_site_url_or_none(tmp_path, value, parsed):
+    root = _with_site(tmp_path, value)
+    assert _problems(root) == []
+    rows, _ = cortex.load_projects(root)
+    assert rows["example"]["results_site"] == parsed
+
+
+@pytest.mark.parametrize("value,message", [
+    ('""', "results_site is empty"),
+    ("", "results_site has no value"),
+    ('"http://pyauto-results-site.pages.dev/example/"', "results_site must be an https URL or none"),
+    ("pyauto-results-site.pages.dev/example/", "results_site must be an https URL or none"),
+    ('"https://"', "results_site must be an https URL or none"),
+])
+def test_check_rejects_an_empty_or_non_https_results_site(tmp_path, value, message):
+    root = _with_site(tmp_path, value)
+    assert any(message in p for p in _problems(root)), _problems(root)
+
+
+def test_issue_block_links_the_results_site_when_set():
+    led = _ledger(SKELETON)
+    block = cortex.issue_block(led, {"status": "active", "results_site": SITE}, 5)
+    meta = block.splitlines()[2]
+    assert meta.startswith("_active · ledger: ") and meta.endswith("_")
+    assert meta.endswith(f" · [results site →]({SITE})_")
+
+
+@pytest.mark.parametrize("row", [{"status": "active"}, {"status": "active", "results_site": "none"}])
+def test_issue_block_is_unchanged_without_a_results_site(row):
+    led = _ledger(SKELETON)
+    block = cortex.issue_block(led, row, 5)
+    assert "results site" not in block
+    assert block == cortex.issue_block(led, {"status": "active"}, 5)
+    updated = f" · updated {led.updated()}" if led.updated() else ""
+    assert block.splitlines()[2] == f"_active · ledger: [{EX}]({EX}){updated}_"
+
+
+def test_the_live_sdssj0946_v2_row_links_its_results_site():
+    rows, problems = cortex.load_projects(REPO)
+    assert problems == []
+    assert rows["sdssj0946_subhalo_v2"]["results_site"] == \
+        "https://pyauto-results-site.pages.dev/sdssj0946_subhalo_v2/"

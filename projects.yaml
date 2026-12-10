@@ -28,12 +28,16 @@
 #     witness_file: <glob>        # where a run's witness lands, relative to the mirror
 #     partition: gpu | ral | both # which SLURM partition(s) the project runs on
 #     status: active | dormant | planned | retired   # `cortex.py retire` writes the last
-#     note: <text>                # OPTIONAL, and the only optional field — free text
-#                                 # about the row; an empty `note:` is drift
+#     note: <text>                # OPTIONAL — free text about the row; an empty `note:` is drift
+#     results_site: <url | none>  # OPTIONAL — the project's section of the private results
+#                                 # site (an https URL, quoted for its `:`) or `none`; the
+#                                 # issue block and board card link it; empty is drift
+#     campaign_file: <path>       # OPTIONAL — the PyAutoFit campaign.yaml (REFERENCE.md)
+#     digest: <path>              # OPTIONAL — the pulled campaign digest.json (REFERENCE.md)
 #
 # Scalars are bare unless they contain `#`, `:` or edge spaces (then "..."
 # with no escapes); comments on their own line or after ` #`; no block lists,
-# no deeper nesting, no anchors, no `---`. Every field but `note` is required;
+# no deeper nesting, no anchors, no `---`. Every field but the OPTIONAL ones is required;
 # an unknown field is an error.
 #
 # THE WORKSPACE-PATHS EXCEPTION. `local_path` and `mirror` are absolute laptop
@@ -511,6 +515,7 @@ sdssj0946_subhalo_v2:
   partition: gpu
   status: active
   note: "born 2026-11-26: v2 of sdssj0946_subhalo (retired) — repeats the He et al. 2025 SDSSJ0946+1006 analysis with the HilbertSNR image mesh, 2.2 and 3.5 arcsec masks, H25 and Vegetti/He priors on the subhalo light; light plus dark matter models once the library supports them; local git, no remote"
+  results_site: "https://pyauto-results-site.pages.dev/sdssj0946_subhalo_v2/"
 
 cowls_diana_v2:
   remote: none
