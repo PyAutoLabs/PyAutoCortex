@@ -11,7 +11,7 @@ One ledger per science project: what is on the cluster right now, what the human
 | Where | Count |
 |-------|------:|
 | [Running](#projects) | 2 |
-| [Open](#projects) | 10 |
+| [Open](#projects) | 11 |
 | [Active](#active) | 14 |
 | [Dormant](#dormant) | 2 |
 | [Retired](#retired) | 22 |
@@ -370,7 +370,7 @@ Development projects (`development/`): exploratory work that develops or validat
 | Development | Count |
 |-------|------:|
 | Running | 1 |
-| Open | 8 |
+| Open | 9 |
 | Projects | 10 |
 
 ### Summary
@@ -388,7 +388,7 @@ Development projects (`development/`): exploratory work that develops or validat
 | erc_angular_structure | 0 | 0 | 2026-11-26 |
 | galaxy_sightlines | 0 | 0 | 2026-12-03 |
 | internal_shear | 0 | 0 | 2026-12-04 |
-| reduce_hst_f814w | 0 | 7 | 2026-12-08 |
+| reduce_hst_f814w | 0 | 8 | 2026-12-10 |
 
 #### Dormant
 
@@ -765,7 +765,7 @@ active · ral · no issue yet
 
 </details>
 
-<details id="project-reduce_hst_f814w"><summary><b>reduce_hst_f814w</b> — PyAutoReduce HST F814W validation on three SLACS lenses, pixels to subhalo detection · 0 running · 7 open · updated 2026-12-08</summary>
+<details id="project-reduce_hst_f814w"><summary><b>reduce_hst_f814w</b> — PyAutoReduce HST F814W validation on three SLACS lenses, pixels to subhalo detection · 0 running · 8 open · updated 2026-12-10</summary>
 
 **Registered:** 2026-12-03
 
@@ -785,10 +785,11 @@ Use the cortex skill. — resume reduce_hst_f814w: read PyAutoCortex projects/re
 
 </details>
 
-**Runs** (7)
+**Runs** (8)
 
 | Job | State | Partition | Date | Description |
 |---|---|---|---|---|
+| `421631` | open | ral | 12-10 | 1430 @grid_centred chain (task 15): AstroDrizzle grid centred on the lens light, tests the central residual |
 | `421149` | open | ral | 12-08 | wave 2 subhalo 2x2 grid, task 14 slacs0252+0039@psf_starred (afterok 421143_14) |
 | `421148` | open | ral | 12-08 | wave 2 subhalo 2x2 grid, task 13 slacs1430+4105@psf_starred (afterok 421143_13) |
 | `421147` | open | ral | 12-08 | wave 2 subhalo 2x2 grid, task 12 slacs0946+1006@psf_starred (afterok 421143_12) |
@@ -797,13 +798,13 @@ Use the cortex skill. — resume reduce_hst_f814w: read PyAutoCortex projects/re
 | `421144` | open | ral | 12-08 | wave 2 subhalo 2x2 grid, task 9 slacs0946+1006@psf_stdpbf (afterok 421143_9) |
 | `421143` | open | ral | 12-08 | wave 2 PSF: SP->Pix1->Pix2->L->M chain, tasks 9-14 = {0946,1430,0252} x {@psf_stdpbf,@psf_starred}, @empirical data+noise, slacs-bells-v3 base |
 
-<details><summary>Recent log — 5 of 28 entries</summary>
+<details><summary>Recent log — 5 of 29 entries</summary>
 
+- 2026-12-10 — *run* — 421631 submitted: 1430 @grid_centred chain (task 15): AstroDrizzle grid centred on the lens light, tests the central residual
 - 2026-12-08 — *run* — 421149 submitted: wave 2 subhalo 2x2 grid, task 14 slacs0252+0039@psf_starred (afterok 421143_14)
 - 2026-12-08 — *run* — 421148 submitted: wave 2 subhalo 2x2 grid, task 13 slacs1430+4105@psf_starred (afterok 421143_13)
 - 2026-12-08 — *run* — 421147 submitted: wave 2 subhalo 2x2 grid, task 12 slacs0946+1006@psf_starred (afterok 421143_12)
 - 2026-12-08 — *run* — 421146 submitted: wave 2 subhalo 2x2 grid, task 11 slacs0252+0039@psf_stdpbf (afterok 421143_11)
-- 2026-12-08 — *run* — 421145 submitted: wave 2 subhalo 2x2 grid, task 10 slacs1430+4105@psf_stdpbf (afterok 421143_10)
 
 [full log](https://github.com/PyAutoLabs/PyAutoCortex/blob/main/projects/reduce_hst_f814w.md)
 
