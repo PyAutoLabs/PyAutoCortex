@@ -9,10 +9,10 @@ Information test: 79 of 80 profiles complete (results pulled 2026-12-09); 421380
 
 ## Runs
 
-- 421380 — open — ral — 2026-12-09 — resume: F_g15_r9 (index 169), the last info_seeded dataset without a complete seeded profile after 421049
 
 ## Log
 
+- 2026-12-09 — run — 421380 finished — wall 5:35: resume: F_g15_r9 (index 169), the last info_seeded dataset without a complete seeded profile after 421049 — 1/1 task COMPLETED; F_g15_r9 profile complete; all 80 hst_info_v1 datasets now have a complete map and seeded profile (pulled 2026-12-10)
 - 2026-12-09 — run — 421380 submitted: resume: F_g15_r9 (index 169), the last info_seeded dataset without a complete seeded profile after 421049
 - 2026-12-07 — run — 421049 finished — wall 11:00: resume: the 23 info_seeded datasets without a complete map and seeded profile after 419938 and 420159 (indices 123-129, 141, 151-152, 157-169; B_g15_r3-9, C_g15_r1, F_g10_r1-2, r7-9, all F_g15) — 23/23 tasks COMPLETED; 22 datasets complete, F_g15_r9 (index 169) stopped at the 11 h budget in the passes after the polish (map complete, profile not); 79/80 datasets now have a complete map and seeded profile
 - 2026-12-07 — run — 421049 submitted: resume: the 23 info_seeded datasets without a complete map and seeded profile after 419938 and 420159 (indices 123-129, 141, 151-152, 157-169; B_g15_r3-9, C_g15_r1, F_g10_r1-2, r7-9, all F_g15)
