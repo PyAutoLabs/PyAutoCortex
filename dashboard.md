@@ -10,8 +10,8 @@ One ledger per science project: what is on the cluster right now, what the human
 
 | Where | Count |
 |-------|------:|
-| [Running](#projects) | 2 |
-| [Open](#projects) | 10 |
+| [Running](#projects) | 1 |
+| [Open](#projects) | 9 |
 | [Active](#active) | 14 |
 | [Dormant](#dormant) | 2 |
 | [Retired](#retired) | 22 |
@@ -46,8 +46,8 @@ Paper-bound science projects (`active/`, and `complete/` or `archive/` once reti
 
 | Science | Count |
 |-------|------:|
-| Running | 1 |
-| Open | 2 |
+| Running | 0 |
+| Open | 1 |
 | Projects | 6 |
 
 ### Summary
@@ -59,7 +59,7 @@ Paper-bound science projects (`active/`, and `complete/` or `archive/` once reti
 | sdssj0946_subhalo | 0 | 0 | 2026-11-25 |
 | sdssj0946_subhalo_v2 | 0 | 0 | 2026-11-29 |
 | cowls_diana_v2 | 0 | 1 | 2026-12-03 |
-| stars_dm_slope_hst | 1 | 1 | 2026-12-10 |
+| stars_dm_slope_hst | 0 | 0 | 2026-12-10 |
 
 #### Dormant
 
@@ -227,7 +227,7 @@ active · ral · no issue yet
 
 </details>
 
-<details id="project-stars_dm_slope_hst"><summary><b>stars_dm_slope_hst</b> — Can HST imaging of SLACS-like lenses constrain a stars plus gNFW inner slope · 1 running · 1 open · updated 2026-12-10</summary>
+<details id="project-stars_dm_slope_hst"><summary><b>stars_dm_slope_hst</b> — Can HST imaging of SLACS-like lenses constrain a stars plus gNFW inner slope · no runs recorded · updated 2026-12-10</summary>
 
 **Registered:** 2026-11-27
 
@@ -247,20 +247,17 @@ Use the cortex skill. — resume stars_dm_slope_hst: read PyAutoCortex projects/
 
 </details>
 
-**Runs** (2)
+**Runs** (0)
 
-| Job | State | Partition | Date | Description |
-|---|---|---|---|---|
-| `421579` | open | ral | 12-10 | EP plan arm 1: one-by-one free fits on the other 79 hst_info_v1 datasets (indices 171-249, stage oneby_hst) |
-| `421500` | running | ral | 12-10 | EP plan arm 1: one-by-one free fits on the other 79 euclid_info_v1 datasets (indices 251-329, stage oneby_euclid; Euclid control) |
+_nothing on the cluster_
 
-<details><summary>Recent log — 5 of 33 entries</summary>
+<details><summary>Recent log — 5 of 35 entries</summary>
 
+- 2026-12-10 — *run* — 421579 finished — wall 1:14: EP plan arm 1: one-by-one free fits on the other 79 hst_info_v1 datasets (indices 171-249, stage oneby_hst) — 79/79 COMPLETED (0.6-1.2 h); with 421498 all 80 hst_info_v1 fits healthy (max image log L -1.81 to above the Map 1 truth log L)
+- 2026-12-10 — *run* — 421500 finished — wall 0:26: EP plan arm 1: one-by-one free fits on the other 79 euclid_info_v1 datasets (indices 251-329, stage oneby_euclid; Euclid control) — 79/79 COMPLETED; with 421499 all 80 euclid_info_v1 fits healthy (max image log L -0.75 to above the Map 1 truth log L)
 - 2026-12-10 — *run* — 421579 submitted: EP plan arm 1: one-by-one free fits on the other 79 hst_info_v1 datasets (indices 171-249, stage oneby_hst)
 - 2026-12-10 — *run* — 421498 finished — wall 0:46: pilot: EP plan arm 1, one-by-one free fit (P1-inv, r_s truth, n_live 400) on hst_info_v1 A_g10_r0 (index 170, stage oneby_hst) — 1/1 COMPLETED in 45.9 min; max image log L 0.62 above the Map 1 truth log L
 - 2026-12-10 — *run* — 421500 submitted: EP plan arm 1: one-by-one free fits on the other 79 euclid_info_v1 datasets (indices 251-329, stage oneby_euclid; Euclid control)
-- 2026-12-10 — *run* — 421499 finished — wall 0:08: pilot: EP plan arm 1, one-by-one free fit (P1-inv, r_s truth, n_live 400) on euclid_info_v1 A_g10_r0 (index 250, stage oneby_euclid; Euclid control) — 1/1 COMPLETED in 8.4 min; max image log L 0.16 below the Map 1 truth log L
-- 2026-12-10 — *run* — 421499 submitted: pilot: EP plan arm 1, one-by-one free fit (P1-inv, r_s truth, n_live 400) on euclid_info_v1 A_g10_r0 (index 250, stage oneby_euclid; Euclid control)
 
 [full log](https://github.com/PyAutoLabs/PyAutoCortex/blob/main/projects/stars_dm_slope_hst.md)
 
