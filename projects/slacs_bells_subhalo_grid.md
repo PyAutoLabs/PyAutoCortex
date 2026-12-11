@@ -11,17 +11,21 @@ Restarted from scratch 2026-12-02 on library mains after the profile refactor (p
 
 - 418939 — open — ral — 2026-12-02 — SLaM chain from scratch on library mains of 2026-12-02 after the profile refactor (pinned PyAuto_wt/slacs-bells-v3), all 62 lenses, tasks 0-61, 4 CPU 16 GB
 - 418940 — open — ral — 2026-12-02 — subhalo[1]_[grid] 2x2 dark NFW from scratch on slacs-bells-v3: 62 single-task jobs 418940, 418941, 418957-419016 (task 0, 1, 2-61), each afterok on its 418939 task
-- 421399 — open — ral — 2026-12-09 — chain reruns slacs1451-0239 (34) and SDSSJ0237-0641 (45) from source_lp[1]: tight SP priors (mass centre, ell_comps, shear) and observed positions kept in every chained PositionsLH; replaces 421389_34/45
 - 421400 — open — ral — 2026-12-09 — 2x2 subhalo grid slacs1451-0239 (afterok chain 421399_34)
 - 421401 — open — ral — 2026-12-09 — 2x2 subhalo grid SDSSJ0237-0641 (afterok chain 421399_45)
 - 421402 — open — ral — 2026-12-09 — resume grids that hit 120 h, 240 h walltime: tasks 1 slacs0029-0055, 25 slacs1205+4910, 43 SDSSJ0113+0250, 47 SDSSJ0755+3445, 56 SDSSJ2228+1205, 57 SDSSJ2342-0120
 - 421403 — open — ral — 2026-12-09 — resume grid task 50 SDSSJ1110+2808, 240 h, afterany 419005_50
-- 421494 — open — ral — 2026-12-10 — chain reruns from source_lp[1] with tight SP priors (mass centre, ell_comps, shear): slacs0728+3835 (6) and SDSSJ1116+0915 (52), demagnified twice before
 - 421495 — open — ral — 2026-12-10 — 2x2 subhalo grid slacs0728+3835 (afterok chain 421494_6)
-- 421496 — open — ral — 2026-12-10 — 2x2 subhalo grid SDSSJ1116+0915 (afterok chain 421494_52)
+- 421972 — open — ral — 2026-12-11 — SDSSJ1116+0915 (52) mass_total[1] rerun with observed positions in every chained PositionsLH; SP-light[1] reused
+- 421973 — open — ral — 2026-12-11 — 2x2 subhalo grid SDSSJ1116+0915 (afterok chain 421972_52)
 
 ## Log
 
+- 2026-12-11 — run — 421973 submitted: 2x2 subhalo grid SDSSJ1116+0915 (afterok chain 421972_52)
+- 2026-12-11 — run — 421972 submitted: SDSSJ1116+0915 (52) mass_total[1] rerun with observed positions in every chained PositionsLH; SP-light[1] reused
+- 2026-12-11 — run — 421399 finished: chain reruns slacs1451-0239 (34) and SDSSJ0237-0641 (45) from source_lp[1]: tight SP priors (mass centre, ell_comps, shear) and observed positions kept in every chained PositionsLH; replaces 421389_34/45 — chains done with tight SP priors: slacs1451-0239 ER 1.03, slope 2.18; SDSSJ0237-0641 ER 0.64, slope 1.75
+- 2026-12-11 — run — 421496 failed: 2x2 subhalo grid SDSSJ1116+0915 (afterok chain 421494_52) — cancelled after 5.5 h: grid on SDSSJ1116+0915 mass_total[1] with slope at 1.5; human: rerun with observed positions
+- 2026-12-11 — run — 421494 finished: chain reruns from source_lp[1] with tight SP priors (mass centre, ell_comps, shear): slacs0728+3835 (6) and SDSSJ1116+0915 (52), demagnified twice before — chains done: slacs0728+3835 mass_total[1] ER 1.21, slope 1.73 (not demagnified); SDSSJ1116+0915 mass_total[1] slope 1.500, ER 0.80 (still off)
 - 2026-12-10 — run — 421496 submitted: 2x2 subhalo grid SDSSJ1116+0915 (afterok chain 421494_52)
 - 2026-12-10 — run — 421495 submitted: 2x2 subhalo grid slacs0728+3835 (afterok chain 421494_6)
 - 2026-12-10 — run — 421494 submitted: chain reruns from source_lp[1] with tight SP priors (mass centre, ell_comps, shear): slacs0728+3835 (6) and SDSSJ1116+0915 (52), demagnified twice before
