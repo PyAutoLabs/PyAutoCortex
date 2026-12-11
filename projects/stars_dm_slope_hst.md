@@ -9,9 +9,13 @@ Information test: 79 of 80 profiles complete (results pulled 2026-12-09); 421380
 
 ## Runs
 
+- 421938 — open — ral — 2026-12-11 — EP plan arm 2 pilot: ep_fit.py on hst_info_v1 slope 1.5, 5 lenses (A,B,C,F,A r0-r1), n_live 400, max 2 sweeps, 12 h (hpc/batch_cpu/ep_pilot)
+- 421939 — open — ral — 2026-12-11 — EP plan arm 2 pilot: ep_fit.py on euclid_info_v1 slope 1.0 (the control), 5 lenses, n_live 400, max 4 sweeps, 4 h (hpc/batch_cpu/ep_pilot)
 
 ## Log
 
+- 2026-12-11 — run — 421939 submitted: EP plan arm 2 pilot: ep_fit.py on euclid_info_v1 slope 1.0 (the control), 5 lenses, n_live 400, max 4 sweeps, 4 h (hpc/batch_cpu/ep_pilot)
+- 2026-12-11 — run — 421938 submitted: EP plan arm 2 pilot: ep_fit.py on hst_info_v1 slope 1.5, 5 lenses (A,B,C,F,A r0-r1), n_live 400, max 2 sweeps, 12 h (hpc/batch_cpu/ep_pilot)
 - 2026-12-10 — run — 421579 finished — wall 1:14: EP plan arm 1: one-by-one free fits on the other 79 hst_info_v1 datasets (indices 171-249, stage oneby_hst) — 79/79 COMPLETED (0.6-1.2 h); with 421498 all 80 hst_info_v1 fits healthy (max image log L -1.81 to above the Map 1 truth log L)
 - 2026-12-10 — run — 421500 finished — wall 0:26: EP plan arm 1: one-by-one free fits on the other 79 euclid_info_v1 datasets (indices 251-329, stage oneby_euclid; Euclid control) — 79/79 COMPLETED; with 421499 all 80 euclid_info_v1 fits healthy (max image log L -0.75 to above the Map 1 truth log L)
 - 2026-12-10 — run — 421579 submitted: EP plan arm 1: one-by-one free fits on the other 79 hst_info_v1 datasets (indices 171-249, stage oneby_hst)
