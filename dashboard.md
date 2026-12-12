@@ -46,9 +46,9 @@ Paper-bound science projects (`active/`, and `complete/` or `archive/` once reti
 
 | Science | Count |
 |-------|------:|
-| Running | 0 |
+| Running | 2 |
 | Open | 2 |
-| Projects | 6 |
+| Projects | 7 |
 
 ### Summary
 
@@ -60,6 +60,7 @@ Paper-bound science projects (`active/`, and `complete/` or `archive/` once reti
 | sdssj0946_subhalo_v2 | 0 | 0 | 2026-11-29 |
 | cowls_diana_v2 | 0 | 1 | 2026-12-03 |
 | stars_dm_slope_hst | 0 | 1 | 2026-12-12 |
+| reduce_hst_f814w | 2 | 0 | 2026-12-12 |
 
 #### Dormant
 
@@ -275,6 +276,49 @@ active · ral · no issue yet
 
 </details>
 
+<details id="project-reduce_hst_f814w"><summary><b>reduce_hst_f814w</b> — PyAutoReduce HST F814W validation on three SLACS lenses, pixels to subhalo detection · 2 running · 0 open · updated 2026-12-12</summary>
+
+**Registered:** 2026-12-03
+
+**Local:** `` /mnt/c/Users/Jammy/Workspace/Science/complete/reduce_hst_f814w ``
+
+**RAL:** `` /mnt/ral/jnightin/development/reduce_hst_f814w ``
+
+**Current position**
+
+Wave 1 (noise) done: default reduction = PyAutoReduce defaults + empirical noise (0946 dlogZ 84.3, inside the reseed scatter; 1430/0252 null). Wave 2 (PSF: focus-matched STScI library, STARRED) submitted 2026-12-08, tasks 9-14, chain 421143, grids 421144-421149.
+
+<details><summary title="Copy resume prompt for reduce_hst_f814w">📋</summary>
+
+```
+Use the cortex skill. — resume reduce_hst_f814w: read PyAutoCortex projects/reduce_hst_f814w.md (Now, Runs, Log) and then /mnt/c/Users/Jammy/Workspace/Science/complete/reduce_hst_f814w/wiki/project/state.md and the assistant autolens_assistant's AGENTS.md; tell me where I left off and what I said I would do next. Submit nothing and log nothing until I say.
+```
+
+</details>
+
+**Runs** (2)
+
+| Job | State | Partition | Date | Description |
+|---|---|---|---|---|
+| `422307` | running | ral | 12-12 | 1430 @empirical_blur0375 chain (task 16): our data blurred σ=0.375 px, tests smoothing in the original |
+| `421147` | running | ral | 12-08 | wave 2 subhalo 2x2 grid, task 12 slacs0946+1006@psf_starred (afterok 421143_12) |
+
+<details><summary>Recent log — 5 of 37 entries</summary>
+
+- 2026-12-12 — *run* — 421149 finished: wave 2 subhalo 2x2 grid, task 14 slacs0252+0039@psf_starred (afterok 421143_14) — COMPLETED (sacct)
+- 2026-12-12 — *run* — 421148 finished: wave 2 subhalo 2x2 grid, task 13 slacs1430+4105@psf_starred (afterok 421143_13) — COMPLETED (sacct)
+- 2026-12-12 — *run* — 421146 finished: wave 2 subhalo 2x2 grid, task 11 slacs0252+0039@psf_stdpbf (afterok 421143_11) — COMPLETED (sacct)
+- 2026-12-12 — *run* — 421145 finished: wave 2 subhalo 2x2 grid, task 10 slacs1430+4105@psf_stdpbf (afterok 421143_10) — COMPLETED (sacct)
+- 2026-12-12 — *run* — 421144 finished: wave 2 subhalo 2x2 grid, task 9 slacs0946+1006@psf_stdpbf (afterok 421143_9) — COMPLETED (sacct)
+
+[full log](https://github.com/PyAutoLabs/PyAutoCortex/blob/main/projects/reduce_hst_f814w.md)
+
+active · ral · no issue yet
+
+</details>
+
+</details>
+
 #### Dormant
 
 <details id="project-autofit_inference"><summary><b>autofit_inference</b> — PyAutoFit search benchmark on gaussian_x3: which searches find the right answer fastest · dormant · no runs recorded · updated 2026-11-13</summary>
@@ -374,9 +418,9 @@ Development projects (`development/`): exploratory work that develops or validat
 
 | Development | Count |
 |-------|------:|
-| Running | 3 |
+| Running | 1 |
 | Open | 1 |
-| Projects | 11 |
+| Projects | 10 |
 
 ### Summary
 
@@ -393,7 +437,6 @@ Development projects (`development/`): exploratory work that develops or validat
 | erc_angular_structure | 0 | 0 | 2026-11-26 |
 | galaxy_sightlines | 0 | 0 | 2026-12-03 |
 | internal_shear | 0 | 0 | 2026-12-04 |
-| reduce_hst_f814w | 2 | 0 | 2026-12-12 |
 | reduce_hst_f160w | 0 | 0 | 2026-12-12 |
 
 #### Dormant
@@ -771,49 +814,6 @@ active · ral · no issue yet
 
 </details>
 
-<details id="project-reduce_hst_f814w"><summary><b>reduce_hst_f814w</b> — PyAutoReduce HST F814W validation on three SLACS lenses, pixels to subhalo detection · 2 running · 0 open · updated 2026-12-12</summary>
-
-**Registered:** 2026-12-03
-
-**Local:** `` /mnt/c/Users/Jammy/Workspace/Science/development/reduce_hst_f814w ``
-
-**RAL:** `` /mnt/ral/jnightin/development/reduce_hst_f814w ``
-
-**Current position**
-
-Wave 1 (noise) done: default reduction = PyAutoReduce defaults + empirical noise (0946 dlogZ 84.3, inside the reseed scatter; 1430/0252 null). Wave 2 (PSF: focus-matched STScI library, STARRED) submitted 2026-12-08, tasks 9-14, chain 421143, grids 421144-421149.
-
-<details><summary title="Copy resume prompt for reduce_hst_f814w">📋</summary>
-
-```
-Use the cortex skill. — resume reduce_hst_f814w: read PyAutoCortex projects/reduce_hst_f814w.md (Now, Runs, Log) and then /mnt/c/Users/Jammy/Workspace/Science/development/reduce_hst_f814w/wiki/project/state.md and the assistant autolens_assistant's AGENTS.md; tell me where I left off and what I said I would do next. Submit nothing and log nothing until I say.
-```
-
-</details>
-
-**Runs** (2)
-
-| Job | State | Partition | Date | Description |
-|---|---|---|---|---|
-| `422307` | running | ral | 12-12 | 1430 @empirical_blur0375 chain (task 16): our data blurred σ=0.375 px, tests smoothing in the original |
-| `421147` | running | ral | 12-08 | wave 2 subhalo 2x2 grid, task 12 slacs0946+1006@psf_starred (afterok 421143_12) |
-
-<details><summary>Recent log — 5 of 37 entries</summary>
-
-- 2026-12-12 — *run* — 421149 finished: wave 2 subhalo 2x2 grid, task 14 slacs0252+0039@psf_starred (afterok 421143_14) — COMPLETED (sacct)
-- 2026-12-12 — *run* — 421148 finished: wave 2 subhalo 2x2 grid, task 13 slacs1430+4105@psf_starred (afterok 421143_13) — COMPLETED (sacct)
-- 2026-12-12 — *run* — 421146 finished: wave 2 subhalo 2x2 grid, task 11 slacs0252+0039@psf_stdpbf (afterok 421143_11) — COMPLETED (sacct)
-- 2026-12-12 — *run* — 421145 finished: wave 2 subhalo 2x2 grid, task 10 slacs1430+4105@psf_stdpbf (afterok 421143_10) — COMPLETED (sacct)
-- 2026-12-12 — *run* — 421144 finished: wave 2 subhalo 2x2 grid, task 9 slacs0946+1006@psf_stdpbf (afterok 421143_9) — COMPLETED (sacct)
-
-[full log](https://github.com/PyAutoLabs/PyAutoCortex/blob/main/projects/reduce_hst_f814w.md)
-
-active · ral · no issue yet
-
-</details>
-
-</details>
-
 <details id="project-reduce_hst_f160w"><summary><b>reduce_hst_f160w</b> — Validate PyAutoReduce on HST WFC3/IR F160W for three SLACS lenses · no runs recorded · updated 2026-12-12</summary>
 
 **Registered:** 2026-12-07
@@ -848,7 +848,7 @@ _nothing on the cluster_
 
 [full log](https://github.com/PyAutoLabs/PyAutoCortex/blob/main/projects/reduce_hst_f160w.md)
 
-active · ral · no issue yet
+active · both · no issue yet
 
 </details>
 
