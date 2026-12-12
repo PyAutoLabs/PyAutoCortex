@@ -127,6 +127,7 @@ scans the raw column-0 keys and reports every duplicate with its line numbers:
 | `partition` | `gpu` \| `ral` \| `both` | which SLURM partition(s) the project runs on; `run` needs `--partition` on `both` |
 | `status` | `active` \| `dormant` \| `planned` \| `retired` | `retire` writes the last |
 | `note` | free text, **optional** | an empty `note:` is drift |
+| `results_site` | an `https://` URL (quoted for its `:`) or `none`, **optional** | the project's section of the private results site; `issue_block`'s metadata line (and the board card, rendered by the Brain's cortex conductor) show a "results site →" link when set; an empty value is drift |
 | `campaign_file` | path relative to `local_path` (or absolute), **optional** | the project's PyAutoFit `campaign.yaml`; must end `.yaml`/`.yml`, no `..` |
 | `digest` | path relative to `local_path` (or absolute), **optional** | the pulled campaign `digest.json` `sync-runs` reads by default; must name a `digest.json`, no `..` |
 

@@ -76,9 +76,11 @@ LOG_WINDOW = 5
 PROJECT_FIELDS = ("remote", "local_path", "ral_root", "mirror", "sync_cli",
                   "sync_verbs", "ledger", "assistant", "witness_file", "partition",
                   "status")
-PROJECT_OPTIONAL_FIELDS = ("note", "campaign_file", "digest")
+PROJECT_OPTIONAL_FIELDS = ("note", "results_site", "campaign_file", "digest")
 #: the optional campaign fields: paths relative to `local_path` (or absolute).
 CAMPAIGN_FIELDS = ("campaign_file", "digest")
+#: `results_site`: the project's section of the private results site, or `none`.
+RESULTS_SITE_RE = re.compile(r"^(?:none|https://[^\s/]+(?:/\S*)?)$")
 PARTITIONS = ("gpu", "ral", "both")
 PROJECT_STATUSES = ("active", "dormant", "planned", "retired")
 
@@ -287,6 +289,10 @@ def _finish_row(key: str, row: dict, problems: "list[str]") -> None:
     if assistant and assistant != "none" and not re.match(r"^[A-Za-z0-9_.-]+$", assistant):
         problems.append(f"projects.yaml: {key}.assistant must be 'none' or a bare "
                         f"workspace-relative directory name (got {assistant!r})")
+    site = row.get("results_site")
+    if site and site.strip() and not RESULTS_SITE_RE.match(site):
+        problems.append(f"projects.yaml: {key}.results_site must be an https URL or none "
+                        f"(got {site!r})")
     for f in CAMPAIGN_FIELDS:
         value = row.get(f)
         if not value:
@@ -723,6 +729,12 @@ def issue_url(ref: str) -> str:
     return f"https://github.com/{DEFAULT_ISSUE_OWNER}/{repo}/issues/{n}"
 
 
+def results_site(row: dict) -> str:
+    """The row's results-site URL, or "" when it has none (absent or `none`)."""
+    site = (row.get("results_site") or "").strip()
+    return site if site and site != "none" else ""
+
+
 def issue_block(led: Ledger, row: dict, n: int = LOG_WINDOW, home: str = "") -> str:
     """The concise, human-readable ledger that sits at the top of a project's
     issue: Now, the runs on the cluster, the last `n` entries. Markdown, fenced
@@ -731,7 +743,9 @@ def issue_block(led: Ledger, row: dict, n: int = LOG_WINDOW, home: str = "") -> 
     out = [ISSUE_BEGIN.format(key=led.key),
            f"**{led.key}** — {led.summary}  ",
            f"_{row.get('status', '?')} · ledger: [{led.rel}]({link})"
-           + (f" · updated {led.updated()}" if led.updated() else "") + "_",
+           + (f" · updated {led.updated()}" if led.updated() else "")
+           + (f" · [results site →]({site})" if (site := results_site(row)) else "")
+           + "_",
            "", "**Now**", "", led.now or "_(nothing yet)_", "", "**Runs**", ""]
     if led.runs:
         out += [f"- `{r.ident}` — {r.state} — {r.partition} — {r.date} — {r.text()}"
