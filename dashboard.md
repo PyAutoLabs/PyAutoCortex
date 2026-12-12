@@ -10,8 +10,8 @@ One ledger per science project: what is on the cluster right now, what the human
 
 | Where | Count |
 |-------|------:|
-| [Running](#projects) | 1 |
-| [Open](#projects) | 11 |
+| [Running](#projects) | 3 |
+| [Open](#projects) | 3 |
 | [Active](#active) | 15 |
 | [Dormant](#dormant) | 2 |
 | [Retired](#retired) | 22 |
@@ -374,8 +374,8 @@ Development projects (`development/`): exploratory work that develops or validat
 
 | Development | Count |
 |-------|------:|
-| Running | 1 |
-| Open | 9 |
+| Running | 3 |
+| Open | 1 |
 | Projects | 11 |
 
 ### Summary
@@ -393,7 +393,7 @@ Development projects (`development/`): exploratory work that develops or validat
 | erc_angular_structure | 0 | 0 | 2026-11-26 |
 | galaxy_sightlines | 0 | 0 | 2026-12-03 |
 | internal_shear | 0 | 0 | 2026-12-04 |
-| reduce_hst_f814w | 0 | 8 | 2026-12-12 |
+| reduce_hst_f814w | 2 | 0 | 2026-12-12 |
 | reduce_hst_f160w | 0 | 0 | 2026-12-12 |
 
 #### Dormant
@@ -771,7 +771,7 @@ active · ral · no issue yet
 
 </details>
 
-<details id="project-reduce_hst_f814w"><summary><b>reduce_hst_f814w</b> — PyAutoReduce HST F814W validation on three SLACS lenses, pixels to subhalo detection · 0 running · 8 open · updated 2026-12-12</summary>
+<details id="project-reduce_hst_f814w"><summary><b>reduce_hst_f814w</b> — PyAutoReduce HST F814W validation on three SLACS lenses, pixels to subhalo detection · 2 running · 0 open · updated 2026-12-12</summary>
 
 **Registered:** 2026-12-03
 
@@ -791,26 +791,20 @@ Use the cortex skill. — resume reduce_hst_f814w: read PyAutoCortex projects/re
 
 </details>
 
-**Runs** (8)
+**Runs** (2)
 
 | Job | State | Partition | Date | Description |
 |---|---|---|---|---|
-| `422307` | open | ral | 12-12 | 1430 @empirical_blur0375 chain (task 16): our data blurred σ=0.375 px, tests smoothing in the original |
-| `421149` | open | ral | 12-08 | wave 2 subhalo 2x2 grid, task 14 slacs0252+0039@psf_starred (afterok 421143_14) |
-| `421148` | open | ral | 12-08 | wave 2 subhalo 2x2 grid, task 13 slacs1430+4105@psf_starred (afterok 421143_13) |
-| `421147` | open | ral | 12-08 | wave 2 subhalo 2x2 grid, task 12 slacs0946+1006@psf_starred (afterok 421143_12) |
-| `421146` | open | ral | 12-08 | wave 2 subhalo 2x2 grid, task 11 slacs0252+0039@psf_stdpbf (afterok 421143_11) |
-| `421145` | open | ral | 12-08 | wave 2 subhalo 2x2 grid, task 10 slacs1430+4105@psf_stdpbf (afterok 421143_10) |
-| `421144` | open | ral | 12-08 | wave 2 subhalo 2x2 grid, task 9 slacs0946+1006@psf_stdpbf (afterok 421143_9) |
-| `421143` | open | ral | 12-08 | wave 2 PSF: SP->Pix1->Pix2->L->M chain, tasks 9-14 = {0946,1430,0252} x {@psf_stdpbf,@psf_starred}, @empirical data+noise, slacs-bells-v3 base |
+| `422307` | running | ral | 12-12 | 1430 @empirical_blur0375 chain (task 16): our data blurred σ=0.375 px, tests smoothing in the original |
+| `421147` | running | ral | 12-08 | wave 2 subhalo 2x2 grid, task 12 slacs0946+1006@psf_starred (afterok 421143_12) |
 
-<details><summary>Recent log — 5 of 31 entries</summary>
+<details><summary>Recent log — 5 of 37 entries</summary>
 
-- 2026-12-12 — *run* — 422307 submitted: 1430 @empirical_blur0375 chain (task 16): our data blurred σ=0.375 px, tests smoothing in the original
-- 2026-12-11 — *run* — 421631 finished — wall 18:14: 1430 @grid_centred chain (task 15): AstroDrizzle grid centred on the lens light, tests the central residual
-- 2026-12-10 — *run* — 421631 submitted: 1430 @grid_centred chain (task 15): AstroDrizzle grid centred on the lens light, tests the central residual
-- 2026-12-08 — *run* — 421149 submitted: wave 2 subhalo 2x2 grid, task 14 slacs0252+0039@psf_starred (afterok 421143_14)
-- 2026-12-08 — *run* — 421148 submitted: wave 2 subhalo 2x2 grid, task 13 slacs1430+4105@psf_starred (afterok 421143_13)
+- 2026-12-12 — *run* — 421149 finished: wave 2 subhalo 2x2 grid, task 14 slacs0252+0039@psf_starred (afterok 421143_14) — COMPLETED (sacct)
+- 2026-12-12 — *run* — 421148 finished: wave 2 subhalo 2x2 grid, task 13 slacs1430+4105@psf_starred (afterok 421143_13) — COMPLETED (sacct)
+- 2026-12-12 — *run* — 421146 finished: wave 2 subhalo 2x2 grid, task 11 slacs0252+0039@psf_stdpbf (afterok 421143_11) — COMPLETED (sacct)
+- 2026-12-12 — *run* — 421145 finished: wave 2 subhalo 2x2 grid, task 10 slacs1430+4105@psf_stdpbf (afterok 421143_10) — COMPLETED (sacct)
+- 2026-12-12 — *run* — 421144 finished: wave 2 subhalo 2x2 grid, task 9 slacs0946+1006@psf_stdpbf (afterok 421143_9) — COMPLETED (sacct)
 
 [full log](https://github.com/PyAutoLabs/PyAutoCortex/blob/main/projects/reduce_hst_f814w.md)
 
@@ -844,13 +838,13 @@ Use the cortex skill. — resume reduce_hst_f160w: read PyAutoCortex projects/re
 
 _nothing on the cluster_
 
-<details><summary>Recent log — 5 of 15 entries</summary>
+<details><summary>Recent log — 5 of 23 entries</summary>
 
-- 2026-12-12 — *run* — 421320 finished — wall 26:53: wave 1 task 4 subhalo 2x2 grid, slacs0946+1006@f160w_legacy_rc (afterok 421319) — 4/4: 61.2 in the F814W subhalo cell (7.5e9 Msun); max 68.4 is an edge 8e11 halo, not real
-- 2026-12-12 — *run* — 421157 finished — wall 31:27: wave 1 subhalo 2x2 grid, task 0 slacs0946+1006@f160w_lib (afterok 421156_0) — 0946 lib grid 4/4: max dlogZ 63.1, subhalo at F814W position, 1.1e10 Msun (F814W 84.3)
-- 2026-12-11 — *run* — 421159 finished — wall 25:59: wave 1 subhalo 2x2 grid, task 2 slacs0252+0039@f160w_lib (afterok 421156_2) — 0252 lib grid 4/4: max dlogZ -0.4, null as F814W
-- 2026-12-11 — *run* — 421158 finished — wall 23:45: wave 1 subhalo 2x2 grid, task 1 slacs1430+4105@f160w_lib (afterok 421156_1) — 1430 lib grid 4/4: max dlogZ 15.3 (F814W 0.3), probably drizzle aliasing
-- 2026-12-11 — *run* — 421156 finished — wall 61:26: wave 1 F160W: SP->Pix1->Pix2->L->M chain, tasks 0-3 = {0946,1430,0252}@f160w_lib (PyAutoReduce default 0.065", empirical noise, STScI library PSF drizzled at lens; 1430 recentred on its light) + 0946@f160w_legacy (legacy F160W, own frame/PSF), slacs-bells-v3 base — all 4 tasks COMPLETED; task 3 (legacy) invalid: lens light off-centre, slope on prior floor; lib Einstein radii 1.464/1.466/1.021
+- 2026-12-12 — *run* — 422308 finished: aliasing: registration-first fit (--register), manifest lines 18-19 (submitted 2026-12-12) — tasks 18-19 COMPLETED (sacct)
+- 2026-12-12 — *run* — 422308 submitted: aliasing: registration-first fit (--register), manifest lines 18-19 (submitted 2026-12-12)
+- 2026-12-12 — *run* — 421935 finished: aliasing: long free-offset fits with and without free rotation, standard and deboxed, manifest lines 14-17 (submitted 2026-12-11; recorded 2026-12-12 from the journal) — tasks 14-17 COMPLETED (sacct)
+- 2026-12-12 — *run* — 421935 submitted: aliasing: long free-offset fits with and without free rotation, standard and deboxed, manifest lines 14-17 (submitted 2026-12-11; recorded 2026-12-12 from the journal)
+- 2026-12-12 — *run* — 421694 finished: aliasing: FLT fit with exposure 2-4 offsets free, standard and deboxed, manifest lines 12-13 (submitted 2026-12-10; recorded 2026-12-12 from the journal) — COMPLETED (journal)
 
 [full log](https://github.com/PyAutoLabs/PyAutoCortex/blob/main/projects/reduce_hst_f160w.md)
 

@@ -9,17 +9,17 @@ Wave 1 (noise) done: default reduction = PyAutoReduce defaults + empirical noise
 
 ## Runs
 
-- 421143 — open — ral — 2026-12-08 — wave 2 PSF: SP->Pix1->Pix2->L->M chain, tasks 9-14 = {0946,1430,0252} x {@psf_stdpbf,@psf_starred}, @empirical data+noise, slacs-bells-v3 base
-- 421144 — open — ral — 2026-12-08 — wave 2 subhalo 2x2 grid, task 9 slacs0946+1006@psf_stdpbf (afterok 421143_9)
-- 421145 — open — ral — 2026-12-08 — wave 2 subhalo 2x2 grid, task 10 slacs1430+4105@psf_stdpbf (afterok 421143_10)
-- 421146 — open — ral — 2026-12-08 — wave 2 subhalo 2x2 grid, task 11 slacs0252+0039@psf_stdpbf (afterok 421143_11)
-- 421147 — open — ral — 2026-12-08 — wave 2 subhalo 2x2 grid, task 12 slacs0946+1006@psf_starred (afterok 421143_12)
-- 421148 — open — ral — 2026-12-08 — wave 2 subhalo 2x2 grid, task 13 slacs1430+4105@psf_starred (afterok 421143_13)
-- 421149 — open — ral — 2026-12-08 — wave 2 subhalo 2x2 grid, task 14 slacs0252+0039@psf_starred (afterok 421143_14)
-- 422307 — open — ral — 2026-12-12 — 1430 @empirical_blur0375 chain (task 16): our data blurred σ=0.375 px, tests smoothing in the original
+- 421147 — running — ral — 2026-12-08 — wave 2 subhalo 2x2 grid, task 12 slacs0946+1006@psf_starred (afterok 421143_12)
+- 422307 — running — ral — 2026-12-12 — 1430 @empirical_blur0375 chain (task 16): our data blurred σ=0.375 px, tests smoothing in the original
 
 ## Log
 
+- 2026-12-12 — run — 421149 finished: wave 2 subhalo 2x2 grid, task 14 slacs0252+0039@psf_starred (afterok 421143_14) — COMPLETED (sacct)
+- 2026-12-12 — run — 421148 finished: wave 2 subhalo 2x2 grid, task 13 slacs1430+4105@psf_starred (afterok 421143_13) — COMPLETED (sacct)
+- 2026-12-12 — run — 421146 finished: wave 2 subhalo 2x2 grid, task 11 slacs0252+0039@psf_stdpbf (afterok 421143_11) — COMPLETED (sacct)
+- 2026-12-12 — run — 421145 finished: wave 2 subhalo 2x2 grid, task 10 slacs1430+4105@psf_stdpbf (afterok 421143_10) — COMPLETED (sacct)
+- 2026-12-12 — run — 421144 finished: wave 2 subhalo 2x2 grid, task 9 slacs0946+1006@psf_stdpbf (afterok 421143_9) — COMPLETED (sacct)
+- 2026-12-12 — run — 421143 finished: wave 2 PSF: SP->Pix1->Pix2->L->M chain, tasks 9-14 = {0946,1430,0252} x {@psf_stdpbf,@psf_starred}, @empirical data+noise, slacs-bells-v3 base — tasks 9-14 COMPLETED (sacct), last end 2026-12-10
 - 2026-12-12 — run — 422307 submitted: 1430 @empirical_blur0375 chain (task 16): our data blurred σ=0.375 px, tests smoothing in the original
 - 2026-12-11 — run — 421631 finished — wall 18:14: 1430 @grid_centred chain (task 15): AstroDrizzle grid centred on the lens light, tests the central residual
 - 2026-12-10 — run — 421631 submitted: 1430 @grid_centred chain (task 15): AstroDrizzle grid centred on the lens light, tests the central residual
