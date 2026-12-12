@@ -11,8 +11,8 @@ One ledger per science project: what is on the cluster right now, what the human
 | Where | Count |
 |-------|------:|
 | [Running](#projects) | 1 |
-| [Open](#projects) | 11 |
-| [Active](#active) | 14 |
+| [Open](#projects) | 16 |
+| [Active](#active) | 15 |
 | [Dormant](#dormant) | 2 |
 | [Retired](#retired) | 22 |
 
@@ -375,8 +375,8 @@ Development projects (`development/`): exploratory work that develops or validat
 | Development | Count |
 |-------|------:|
 | Running | 1 |
-| Open | 9 |
-| Projects | 10 |
+| Open | 14 |
+| Projects | 11 |
 
 ### Summary
 
@@ -394,6 +394,7 @@ Development projects (`development/`): exploratory work that develops or validat
 | galaxy_sightlines | 0 | 0 | 2026-12-03 |
 | internal_shear | 0 | 0 | 2026-12-04 |
 | reduce_hst_f814w | 0 | 8 | 2026-12-12 |
+| reduce_hst_f160w | 0 | 5 | 2026-12-08 |
 
 #### Dormant
 
@@ -812,6 +813,58 @@ Use the cortex skill. — resume reduce_hst_f814w: read PyAutoCortex projects/re
 - 2026-12-08 — *run* — 421148 submitted: wave 2 subhalo 2x2 grid, task 13 slacs1430+4105@psf_starred (afterok 421143_13)
 
 [full log](https://github.com/PyAutoLabs/PyAutoCortex/blob/main/projects/reduce_hst_f814w.md)
+
+active · ral · no issue yet
+
+</details>
+
+</details>
+
+<details id="project-reduce_hst_f160w"><summary><b>reduce_hst_f160w</b> — Validate PyAutoReduce on HST WFC3/IR F160W for three SLACS lenses · 0 running · 5 open · updated 2026-12-08</summary>
+
+**Registered:** 2026-12-07
+
+**Local:** `` /mnt/c/Users/Jammy/Workspace/Science/development/reduce_hst_f160w ``
+
+**RAL:** `` /mnt/ral/jnightin/development/reduce_hst_f160w ``
+
+**Current position**
+
+Session 1 (laptop, 2026-12-07) done; project state in wiki/project/state.md. No RAL run yet.
+
+<details><summary title="Copy resume prompt for reduce_hst_f160w">📋</summary>
+
+```
+Use the cortex skill. — resume reduce_hst_f160w: read PyAutoCortex projects/reduce_hst_f160w.md (Now, Runs, Log) and then /mnt/c/Users/Jammy/Workspace/Science/development/reduce_hst_f160w/wiki/project/state.md and the assistant autolens_assistant's AGENTS.md; tell me where I left off and what I said I would do next. Submit nothing and log nothing until I say.
+```
+
+</details>
+
+**Runs** (5)
+
+| Job | State | Partition | Date | Description |
+|---|---|---|---|---|
+| `421160` | open | ral | 12-08 | wave 1 subhalo 2x2 grid, task 3 slacs0946+1006@f160w_legacy (afterok 421156_3) |
+| `421159` | open | ral | 12-08 | wave 1 subhalo 2x2 grid, task 2 slacs0252+0039@f160w_lib (afterok 421156_2) |
+| `421158` | open | ral | 12-08 | wave 1 subhalo 2x2 grid, task 1 slacs1430+4105@f160w_lib (afterok 421156_1) |
+| `421157` | open | ral | 12-08 | wave 1 subhalo 2x2 grid, task 0 slacs0946+1006@f160w_lib (afterok 421156_0) |
+| `421156` | open | ral | 12-08 | wave 1 F160W: SP->Pix1->Pix2->L->M chain, tasks 0-3 = {0946,1430,0252}@f160w_lib (PyAutoReduce default 0.065", empirical noise, STScI library PSF drizzled at l… |
+
+<details><summary>Full descriptions (1 shortened above)</summary>
+
+- `421156` — wave 1 F160W: SP->Pix1->Pix2->L->M chain, tasks 0-3 = {0946,1430,0252}@f160w_lib (PyAutoReduce default 0.065", empirical noise, STScI library PSF drizzled at lens; 1430 recentred on its light) + 0946@f160w_legacy (legacy F160W, own frame/PSF), slacs-bells-v3 base
+
+</details>
+
+<details><summary>Recent log — 5 of 6 entries</summary>
+
+- 2026-12-08 — *run* — 421160 submitted: wave 1 subhalo 2x2 grid, task 3 slacs0946+1006@f160w_legacy (afterok 421156_3)
+- 2026-12-08 — *run* — 421159 submitted: wave 1 subhalo 2x2 grid, task 2 slacs0252+0039@f160w_lib (afterok 421156_2)
+- 2026-12-08 — *run* — 421158 submitted: wave 1 subhalo 2x2 grid, task 1 slacs1430+4105@f160w_lib (afterok 421156_1)
+- 2026-12-08 — *run* — 421157 submitted: wave 1 subhalo 2x2 grid, task 0 slacs0946+1006@f160w_lib (afterok 421156_0)
+- 2026-12-08 — *run* — 421156 submitted: wave 1 F160W: SP->Pix1->Pix2->L->M chain, tasks 0-3 = {0946,1430,0252}@f160w_lib (PyAutoReduce default 0.065", empirical noise, STScI library PSF drizzled at lens; 1430 recentred on its light) + 0946@f160w_legacy (legacy F160W, own frame/PSF), slacs-bells-v3 base
+
+[full log](https://github.com/PyAutoLabs/PyAutoCortex/blob/main/projects/reduce_hst_f160w.md)
 
 active · ral · no issue yet
 
