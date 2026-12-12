@@ -12,6 +12,14 @@ Wrapped up 2026-12-12 (done for now, stays in development/). Wave 1 complete: 14
 
 ## Log
 
+- 2026-12-12 — run — 422308 finished: aliasing: registration-first fit (--register), manifest lines 18-19 (submitted 2026-12-12) — tasks 18-19 COMPLETED (sacct)
+- 2026-12-12 — run — 422308 submitted: aliasing: registration-first fit (--register), manifest lines 18-19 (submitted 2026-12-12)
+- 2026-12-12 — run — 421935 finished: aliasing: long free-offset fits with and without free rotation, standard and deboxed, manifest lines 14-17 (submitted 2026-12-11; recorded 2026-12-12 from the journal) — tasks 14-17 COMPLETED (sacct)
+- 2026-12-12 — run — 421935 submitted: aliasing: long free-offset fits with and without free rotation, standard and deboxed, manifest lines 14-17 (submitted 2026-12-11; recorded 2026-12-12 from the journal)
+- 2026-12-12 — run — 421694 finished: aliasing: FLT fit with exposure 2-4 offsets free, standard and deboxed, manifest lines 12-13 (submitted 2026-12-10; recorded 2026-12-12 from the journal) — COMPLETED (journal)
+- 2026-12-12 — run — 421694 submitted: aliasing: FLT fit with exposure 2-4 offsets free, standard and deboxed, manifest lines 12-13 (submitted 2026-12-10; recorded 2026-12-12 from the journal)
+- 2026-12-12 — run — 421632 finished: aliasing test 2+4: 1430 core fits, 12 tasks (submitted 2026-12-10; recorded 2026-12-12 from the journal) — 12 tasks COMPLETED (sacct)
+- 2026-12-12 — run — 421632 submitted: aliasing test 2+4: 1430 core fits, 12 tasks (submitted 2026-12-10; recorded 2026-12-12 from the journal)
 - 2026-12-12 — run — 421320 finished — wall 26:53: wave 1 task 4 subhalo 2x2 grid, slacs0946+1006@f160w_legacy_rc (afterok 421319) — 4/4: 61.2 in the F814W subhalo cell (7.5e9 Msun); max 68.4 is an edge 8e11 halo, not real
 - 2026-12-12 — run — 421157 finished — wall 31:27: wave 1 subhalo 2x2 grid, task 0 slacs0946+1006@f160w_lib (afterok 421156_0) — 0946 lib grid 4/4: max dlogZ 63.1, subhalo at F814W position, 1.1e10 Msun (F814W 84.3)
 - 2026-12-11 — run — 421159 finished — wall 25:59: wave 1 subhalo 2x2 grid, task 2 slacs0252+0039@f160w_lib (afterok 421156_2) — 0252 lib grid 4/4: max dlogZ -0.4, null as F814W
