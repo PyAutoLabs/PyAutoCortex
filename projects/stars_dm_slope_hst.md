@@ -9,9 +9,11 @@ Information test: 79 of 80 profiles complete (results pulled 2026-12-09); 421380
 
 ## Runs
 
+- 422310 — open — ral — 2026-12-12 — EP plan arm 2 pilot rerun of 421938 at 14 h: ep_fit.py on hst_info_v1 slope 1.5, 5 lenses (A,B,C,F,A r0-r1), n_live 400, max 2 sweeps (hpc/batch_cpu/ep_pilot --time=14:00:00); same output folder, so finished factor searches can be reused
 
 ## Log
 
+- 2026-12-12 — run — 422310 submitted: EP plan arm 2 pilot rerun of 421938 at 14 h: ep_fit.py on hst_info_v1 slope 1.5, 5 lenses (A,B,C,F,A r0-r1), n_live 400, max 2 sweeps (hpc/batch_cpu/ep_pilot --time=14:00:00); same output folder, so finished factor searches can be reused
 - 2026-12-11 — run — 421938 failed — wall 12:00: EP plan arm 2 pilot: ep_fit.py on hst_info_v1 slope 1.5, 5 lenses (A,B,C,F,A r0-r1), n_live 400, max 2 sweeps, 12 h (hpc/batch_cpu/ep_pilot) — CANCELLED DUE TO TIME LIMIT at 22:57; six factor searches finished, log ends inside a further EP factor step on A_g15_r1; no EP summary line written
 - 2026-12-11 — run — 421939 finished — wall 2:54: EP plan arm 2 pilot: ep_fit.py on euclid_info_v1 slope 1.0 (the control), 5 lenses, n_live 400, max 4 sweeps, 4 h (hpc/batch_cpu/ep_pilot) — exit 0; log summary: shared slope 1.0100 +- 0.5196 (truth 1.0, pull +0.02), factors healthy 0/5, slope reverted every sweep on B_g10_r0 and C_g10_r0, EP warned STALE FACTORS (PriorFactor39 never updated; 1 BAD_PROJECTION); output output/euclid_info_v1/ep/ep_g10_n5_live400_s1
 - 2026-12-11 — run — 421939 submitted: EP plan arm 2 pilot: ep_fit.py on euclid_info_v1 slope 1.0 (the control), 5 lenses, n_live 400, max 4 sweeps, 4 h (hpc/batch_cpu/ep_pilot)
