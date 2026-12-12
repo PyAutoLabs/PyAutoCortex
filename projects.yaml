@@ -575,7 +575,7 @@ internal_shear:
 
 reduce_hst_f814w:
   remote: none
-  local_path: /mnt/c/Users/Jammy/Workspace/Science/development/reduce_hst_f814w
+  local_path: /mnt/c/Users/Jammy/Workspace/Science/complete/reduce_hst_f814w
   ral_root: /mnt/ral/jnightin/development/reduce_hst_f814w
   mirror: none
   sync_cli: hpc/sync
@@ -595,5 +595,5 @@ reduce_hst_f160w:
   ledger: wiki/project/state.md
   assistant: autolens_assistant
   witness_file: results/**/*.json
-  partition: ral
+  partition: both
   status: active
