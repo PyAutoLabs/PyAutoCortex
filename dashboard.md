@@ -11,7 +11,7 @@ One ledger per science project: what is on the cluster right now, what the human
 | Where | Count |
 |-------|------:|
 | [Running](#projects) | 1 |
-| [Open](#projects) | 16 |
+| [Open](#projects) | 11 |
 | [Active](#active) | 15 |
 | [Dormant](#dormant) | 2 |
 | [Retired](#retired) | 22 |
@@ -375,7 +375,7 @@ Development projects (`development/`): exploratory work that develops or validat
 | Development | Count |
 |-------|------:|
 | Running | 1 |
-| Open | 14 |
+| Open | 9 |
 | Projects | 11 |
 
 ### Summary
@@ -394,7 +394,7 @@ Development projects (`development/`): exploratory work that develops or validat
 | galaxy_sightlines | 0 | 0 | 2026-12-03 |
 | internal_shear | 0 | 0 | 2026-12-04 |
 | reduce_hst_f814w | 0 | 8 | 2026-12-12 |
-| reduce_hst_f160w | 0 | 5 | 2026-12-08 |
+| reduce_hst_f160w | 0 | 0 | 2026-12-12 |
 
 #### Dormant
 
@@ -820,7 +820,7 @@ active · ral · no issue yet
 
 </details>
 
-<details id="project-reduce_hst_f160w"><summary><b>reduce_hst_f160w</b> — Validate PyAutoReduce on HST WFC3/IR F160W for three SLACS lenses · 0 running · 5 open · updated 2026-12-08</summary>
+<details id="project-reduce_hst_f160w"><summary><b>reduce_hst_f160w</b> — Validate PyAutoReduce on HST WFC3/IR F160W for three SLACS lenses · no runs recorded · updated 2026-12-12</summary>
 
 **Registered:** 2026-12-07
 
@@ -830,7 +830,7 @@ active · ral · no issue yet
 
 **Current position**
 
-Session 1 (laptop, 2026-12-07) done; project state in wiki/project/state.md. No RAL run yet.
+Wrapped up 2026-12-12 (done for now, stays in development/). Wave 1 complete: 1430 matches F814W, 0252 null, 0946 subhalo recovered at the F814W position and mass. Drizzled F160W is not publication quality (aliasing report); exposure-level fitting is the fix and resumes after the PyAutoReduce work. Results: wiki/project/results_summary.md; lessons: wiki/project/handoff_pyautoreduce.md.
 
 <details><summary title="Copy resume prompt for reduce_hst_f160w">📋</summary>
 
@@ -840,29 +840,17 @@ Use the cortex skill. — resume reduce_hst_f160w: read PyAutoCortex projects/re
 
 </details>
 
-**Runs** (5)
+**Runs** (0)
 
-| Job | State | Partition | Date | Description |
-|---|---|---|---|---|
-| `421160` | open | ral | 12-08 | wave 1 subhalo 2x2 grid, task 3 slacs0946+1006@f160w_legacy (afterok 421156_3) |
-| `421159` | open | ral | 12-08 | wave 1 subhalo 2x2 grid, task 2 slacs0252+0039@f160w_lib (afterok 421156_2) |
-| `421158` | open | ral | 12-08 | wave 1 subhalo 2x2 grid, task 1 slacs1430+4105@f160w_lib (afterok 421156_1) |
-| `421157` | open | ral | 12-08 | wave 1 subhalo 2x2 grid, task 0 slacs0946+1006@f160w_lib (afterok 421156_0) |
-| `421156` | open | ral | 12-08 | wave 1 F160W: SP->Pix1->Pix2->L->M chain, tasks 0-3 = {0946,1430,0252}@f160w_lib (PyAutoReduce default 0.065", empirical noise, STScI library PSF drizzled at l… |
+_nothing on the cluster_
 
-<details><summary>Full descriptions (1 shortened above)</summary>
+<details><summary>Recent log — 5 of 15 entries</summary>
 
-- `421156` — wave 1 F160W: SP->Pix1->Pix2->L->M chain, tasks 0-3 = {0946,1430,0252}@f160w_lib (PyAutoReduce default 0.065", empirical noise, STScI library PSF drizzled at lens; 1430 recentred on its light) + 0946@f160w_legacy (legacy F160W, own frame/PSF), slacs-bells-v3 base
-
-</details>
-
-<details><summary>Recent log — 5 of 6 entries</summary>
-
-- 2026-12-08 — *run* — 421160 submitted: wave 1 subhalo 2x2 grid, task 3 slacs0946+1006@f160w_legacy (afterok 421156_3)
-- 2026-12-08 — *run* — 421159 submitted: wave 1 subhalo 2x2 grid, task 2 slacs0252+0039@f160w_lib (afterok 421156_2)
-- 2026-12-08 — *run* — 421158 submitted: wave 1 subhalo 2x2 grid, task 1 slacs1430+4105@f160w_lib (afterok 421156_1)
-- 2026-12-08 — *run* — 421157 submitted: wave 1 subhalo 2x2 grid, task 0 slacs0946+1006@f160w_lib (afterok 421156_0)
-- 2026-12-08 — *run* — 421156 submitted: wave 1 F160W: SP->Pix1->Pix2->L->M chain, tasks 0-3 = {0946,1430,0252}@f160w_lib (PyAutoReduce default 0.065", empirical noise, STScI library PSF drizzled at lens; 1430 recentred on its light) + 0946@f160w_legacy (legacy F160W, own frame/PSF), slacs-bells-v3 base
+- 2026-12-12 — *run* — 421320 finished — wall 26:53: wave 1 task 4 subhalo 2x2 grid, slacs0946+1006@f160w_legacy_rc (afterok 421319) — 4/4: 61.2 in the F814W subhalo cell (7.5e9 Msun); max 68.4 is an edge 8e11 halo, not real
+- 2026-12-12 — *run* — 421157 finished — wall 31:27: wave 1 subhalo 2x2 grid, task 0 slacs0946+1006@f160w_lib (afterok 421156_0) — 0946 lib grid 4/4: max dlogZ 63.1, subhalo at F814W position, 1.1e10 Msun (F814W 84.3)
+- 2026-12-11 — *run* — 421159 finished — wall 25:59: wave 1 subhalo 2x2 grid, task 2 slacs0252+0039@f160w_lib (afterok 421156_2) — 0252 lib grid 4/4: max dlogZ -0.4, null as F814W
+- 2026-12-11 — *run* — 421158 finished — wall 23:45: wave 1 subhalo 2x2 grid, task 1 slacs1430+4105@f160w_lib (afterok 421156_1) — 1430 lib grid 4/4: max dlogZ 15.3 (F814W 0.3), probably drizzle aliasing
+- 2026-12-11 — *run* — 421156 finished — wall 61:26: wave 1 F160W: SP->Pix1->Pix2->L->M chain, tasks 0-3 = {0946,1430,0252}@f160w_lib (PyAutoReduce default 0.065", empirical noise, STScI library PSF drizzled at lens; 1430 recentred on its light) + 0946@f160w_legacy (legacy F160W, own frame/PSF), slacs-bells-v3 base — all 4 tasks COMPLETED; task 3 (legacy) invalid: lens light off-centre, slope on prior floor; lib Einstein radii 1.464/1.466/1.021
 
 [full log](https://github.com/PyAutoLabs/PyAutoCortex/blob/main/projects/reduce_hst_f160w.md)
 
