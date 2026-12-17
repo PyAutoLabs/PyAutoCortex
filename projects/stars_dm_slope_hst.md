@@ -5,13 +5,17 @@ Issue: none
 
 ## Now
 
-Information test: 79 of 80 profiles complete (results pulled 2026-12-09); 421380 resumes the last, F_g15_r9. Then combine_information.py over all 80.
+EP pilots rerunning on RAL since 2026-12-17 with the fixed PyAutoFit: 422662 (HST, slope 1.5) and 422663 (Euclid, slope 1.0), five lenses each. When they finish, compare each with the product of the same five one-by-one fits. The information test and the one-by-one fits are complete.
 
 ## Runs
 
+- 422662 — open — ral — 2026-12-17 — EP pilot rerun on fixed PyAutoFit: hst_info_v1 slope 1.5, 5 lenses, n_live 400, max 4 sweeps, 48 h (private PyAutoFit bd7ace951 = main bbe44f5a2 + PR 1867, tag suffix fix3, hpc/batch_cpu/ep_pilot)
+- 422663 — open — ral — 2026-12-17 — EP pilot rerun on fixed PyAutoFit: euclid_info_v1 slope 1.0, 5 lenses, n_live 400, max 4 sweeps, 24 h (private PyAutoFit bd7ace951 = main bbe44f5a2 + PR 1867, tag suffix fix3, hpc/batch_cpu/ep_pilot)
 
 ## Log
 
+- 2026-12-17 — run — 422663 submitted: EP pilot rerun on fixed PyAutoFit: euclid_info_v1 slope 1.0, 5 lenses, n_live 400, max 4 sweeps, 24 h (private PyAutoFit bd7ace951 = main bbe44f5a2 + PR 1867, tag suffix fix3, hpc/batch_cpu/ep_pilot)
+- 2026-12-17 — run — 422662 submitted: EP pilot rerun on fixed PyAutoFit: hst_info_v1 slope 1.5, 5 lenses, n_live 400, max 4 sweeps, 48 h (private PyAutoFit bd7ace951 = main bbe44f5a2 + PR 1867, tag suffix fix3, hpc/batch_cpu/ep_pilot)
 - 2026-12-12 — run — 422310 finished: EP plan arm 2 pilot rerun of 421938 at 14 h: ep_fit.py on hst_info_v1 slope 1.5, 5 lenses (A,B,C,F,A r0-r1), n_live 400, max 2 sweeps (hpc/batch_cpu/ep_pilot --time=14:00:00); same output folder, so finished factor searches can be reused — exit 0 at 12:13 (EP summary 37.4 min, finished factor searches reused); log summary: shared slope 1.2171 +- 0.1977 (truth 1.5, pull -1.43), factors healthy 5/5, slope reverted every sweep on B_g15_r0, C_g15_r0, A_g15_r1; PriorFactor flags BAD_PROJECTION 4, NO_CHANGE 1, SUCCESS 37; output output/hst_info_v1/ep/ep_g15_n5_live400_s1
 - 2026-12-12 — run — 422310 submitted: EP plan arm 2 pilot rerun of 421938 at 14 h: ep_fit.py on hst_info_v1 slope 1.5, 5 lenses (A,B,C,F,A r0-r1), n_live 400, max 2 sweeps (hpc/batch_cpu/ep_pilot --time=14:00:00); same output folder, so finished factor searches can be reused
 - 2026-12-11 — run — 421938 failed — wall 12:00: EP plan arm 2 pilot: ep_fit.py on hst_info_v1 slope 1.5, 5 lenses (A,B,C,F,A r0-r1), n_live 400, max 2 sweeps, 12 h (hpc/batch_cpu/ep_pilot) — CANCELLED DUE TO TIME LIMIT at 22:57; six factor searches finished, log ends inside a further EP factor step on A_g15_r1; no EP summary line written
