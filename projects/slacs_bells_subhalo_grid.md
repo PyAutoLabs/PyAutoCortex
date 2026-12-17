@@ -13,9 +13,14 @@ Rerun from scratch 2026-12-17 on north-up data (SLACS rotated 90 deg + WCS, BELL
 - 422719 — open — ral — 2026-12-17 — subhalo[1]_[grid] 2x2 dark NFWM200Sph (free c200) on north-up data, slacs-bells-v4, 240 h: grids 422719 (13), 422721 (43), afterok per chain task
 - 422722 — open — ral — 2026-12-17 — SLaM chain from scratch on north-up data, slacs-bells-v4, the other 55 lenses: tasks 0-8,10-12,17-42,44-48,50-61
 - 422723 — open — ral — 2026-12-17 — subhalo[1]_[grid] 2x2 NFWM200Sph on north-up data, slacs-bells-v4, 240 h: 55 single-task jobs 422723-422729, 422784-422831, afterok on their 422722 task
+- 422834 — open — ral — 2026-12-17 — SDSSJ1116+0915 (52) chain resubmitted with mass_total[1] slope prior Uniform(1.8, 3.0); replaces 422722_52 (cancelled after 41 min in source_lp[1], resumed from its checkpoint)
+- 422835 — open — ral — 2026-12-17 — 2x2 subhalo grid SDSSJ1116+0915, afterok 422834_52; replaces 422822
 
 ## Log
 
+- 2026-12-17 — run — 422835 submitted: 2x2 subhalo grid SDSSJ1116+0915, afterok 422834_52; replaces 422822
+- 2026-12-17 — run — 422834 submitted: SDSSJ1116+0915 (52) chain resubmitted with mass_total[1] slope prior Uniform(1.8, 3.0); replaces 422722_52 (cancelled after 41 min in source_lp[1], resumed from its checkpoint)
+- 2026-12-17 — note — actually raise to 1.8 (SDSSJ1116+0915 mass_total[1] PowerLaw slope lower limit)
 - 2026-12-17 — run — 422723 submitted: subhalo[1]_[grid] 2x2 NFWM200Sph on north-up data, slacs-bells-v4, 240 h: 55 single-task jobs 422723-422729, 422784-422831, afterok on their 422722 task
 - 2026-12-17 — run — 422722 submitted: SLaM chain from scratch on north-up data, slacs-bells-v4, the other 55 lenses: tasks 0-8,10-12,17-42,44-48,50-61
 - 2026-12-17 — run — 422719 submitted: subhalo[1]_[grid] 2x2 dark NFWM200Sph (free c200) on north-up data, slacs-bells-v4, 240 h: grids 422719 (13), 422721 (43), afterok per chain task
