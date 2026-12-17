@@ -5,22 +5,31 @@ Issue: none
 
 ## Now
 
-Restarted from scratch 2026-12-02 on library mains after the profile refactor (pinned base PyAuto_wt/slacs-bells-v3; SHAs in its SHAS.txt). Chain 418939 (62 tasks, 15 running at submission) and grids 418940, 418941, 418957-419016 (afterok per lens). Old RAL output moved to output_pre_refactor_20261201.
+Rerun from scratch 2026-12-17 on north-up data (SLACS rotated 90 deg + WCS, BELLS WCS; Science/dataset/_north_up_20261217) and library mains of 2026-12-17 (PyAuto_wt/slacs-bells-v4), subhalo as NFWM200Sph with free c200. Chains 422718 (pilot), 422722; grids 422719/422721, 422723-422831. Old output in output_pre_north_up_20261217 (old frame).
 
 ## Runs
 
-- 418939 — open — ral — 2026-12-02 — SLaM chain from scratch on library mains of 2026-12-02 after the profile refactor (pinned PyAuto_wt/slacs-bells-v3), all 62 lenses, tasks 0-61, 4 CPU 16 GB
-- 418940 — open — ral — 2026-12-02 — subhalo[1]_[grid] 2x2 dark NFW from scratch on slacs-bells-v3: 62 single-task jobs 418940, 418941, 418957-419016 (task 0, 1, 2-61), each afterok on its 418939 task
-- 421400 — open — ral — 2026-12-09 — 2x2 subhalo grid slacs1451-0239 (afterok chain 421399_34)
-- 421401 — open — ral — 2026-12-09 — 2x2 subhalo grid SDSSJ0237-0641 (afterok chain 421399_45)
-- 421402 — open — ral — 2026-12-09 — resume grids that hit 120 h, 240 h walltime: tasks 1 slacs0029-0055, 25 slacs1205+4910, 43 SDSSJ0113+0250, 47 SDSSJ0755+3445, 56 SDSSJ2228+1205, 57 SDSSJ2342-0120
-- 421403 — open — ral — 2026-12-09 — resume grid task 50 SDSSJ1110+2808, 240 h, afterany 419005_50
-- 421495 — open — ral — 2026-12-10 — 2x2 subhalo grid slacs0728+3835 (afterok chain 421494_6)
-- 421972 — open — ral — 2026-12-11 — SDSSJ1116+0915 (52) mass_total[1] rerun with observed positions in every chained PositionsLH; SP-light[1] reused
-- 421973 — open — ral — 2026-12-11 — 2x2 subhalo grid SDSSJ1116+0915 (afterok chain 421972_52)
+- 422718 — open — ral — 2026-12-17 — pilot SLaM chain from scratch on north-up data (SLACS rot90 + WCS, BELLS WCS), library mains of 2026-12-17 (pinned PyAuto_wt/slacs-bells-v4), tasks 13 slacs0946+1006 and 43 SDSSJ0113+0250
+- 422719 — open — ral — 2026-12-17 — subhalo[1]_[grid] 2x2 dark NFWM200Sph (free c200) on north-up data, slacs-bells-v4, 240 h: grids 422719 (13), 422721 (43), afterok per chain task
+- 422722 — open — ral — 2026-12-17 — SLaM chain from scratch on north-up data, slacs-bells-v4, the other 55 lenses: tasks 0-8,10-12,17-42,44-48,50-61
+- 422723 — open — ral — 2026-12-17 — subhalo[1]_[grid] 2x2 NFWM200Sph on north-up data, slacs-bells-v4, 240 h: 55 single-task jobs 422723-422729, 422784-422831, afterok on their 422722 task
 
 ## Log
 
+- 2026-12-17 — run — 422723 submitted: subhalo[1]_[grid] 2x2 NFWM200Sph on north-up data, slacs-bells-v4, 240 h: 55 single-task jobs 422723-422729, 422784-422831, afterok on their 422722 task
+- 2026-12-17 — run — 422722 submitted: SLaM chain from scratch on north-up data, slacs-bells-v4, the other 55 lenses: tasks 0-8,10-12,17-42,44-48,50-61
+- 2026-12-17 — run — 422719 submitted: subhalo[1]_[grid] 2x2 dark NFWM200Sph (free c200) on north-up data, slacs-bells-v4, 240 h: grids 422719 (13), 422721 (43), afterok per chain task
+- 2026-12-17 — run — 422718 submitted: pilot SLaM chain from scratch on north-up data (SLACS rot90 + WCS, BELLS WCS), library mains of 2026-12-17 (pinned PyAuto_wt/slacs-bells-v4), tasks 13 slacs0946+1006 and 43 SDSSJ0113+0250
+- 2026-12-17 — note — can we update RAL to have the latest repos, move the slacs_bells runs to a separate output folder ready to rerun their analysis, look at the work we did on making north up and making it so the slacs and bells lenses in the dataset folder all conform to this, and then get the slacs_bells pipeline running from scratch on the new data (if it needed updating) on RAL (may require a dataset upload if stuff changes). This includes using the new dark matter model composition API for the subhalo.
+- 2026-12-17 — run — 421403 failed: resume grid task 50 SDSSJ1110+2808, 240 h, afterany 419005_50 — cancelled 2026-12-17 for the north-up rerun; never finished a cell
+- 2026-12-17 — run — 421402 failed: resume grids that hit 120 h, 240 h walltime: tasks 1 slacs0029-0055, 25 slacs1205+4910, 43 SDSSJ0113+0250, 47 SDSSJ0755+3445, 56 SDSSJ2228+1205, 57 SDSSJ2342-0120 — tasks 47, 57 finished; 1, 25, 43, 56 cancelled 2026-12-17 for the north-up rerun (1 and 56 never finished a cell)
+- 2026-12-17 — run — 421972 finished: SDSSJ1116+0915 (52) mass_total[1] rerun with observed positions in every chained PositionsLH; SP-light[1] reused — finished: mass_total[1] slope 1.50 again, ER 0.80; superseded by the 2026-12-17 north-up rerun
+- 2026-12-17 — run — 421973 finished: 2x2 subhalo grid SDSSJ1116+0915 (afterok chain 421972_52) — finished; superseded by the 2026-12-17 north-up rerun
+- 2026-12-17 — run — 421495 finished: 2x2 subhalo grid slacs0728+3835 (afterok chain 421494_6) — finished; superseded by the 2026-12-17 north-up rerun
+- 2026-12-17 — run — 421401 finished: 2x2 subhalo grid SDSSJ0237-0641 (afterok chain 421399_45) — finished; superseded by the 2026-12-17 north-up rerun
+- 2026-12-17 — run — 421400 finished: 2x2 subhalo grid slacs1451-0239 (afterok chain 421399_34) — finished; superseded by the 2026-12-17 north-up rerun
+- 2026-12-17 — run — 418940 finished: subhalo[1]_[grid] 2x2 dark NFW from scratch on slacs-bells-v3: 62 single-task jobs 418940, 418941, 418957-419016 (task 0, 1, 2-61), each afterok on its 418939 task — grids finished except those resumed in 421402/421403; superseded by the 2026-12-17 north-up rerun
+- 2026-12-17 — run — 418939 finished: SLaM chain from scratch on library mains of 2026-12-02 after the profile refactor (pinned PyAuto_wt/slacs-bells-v3), all 62 lenses, tasks 0-61, 4 CPU 16 GB — chains finished (one timeout, task 9, later retired); superseded by the 2026-12-17 north-up rerun
 - 2026-12-11 — run — 421973 submitted: 2x2 subhalo grid SDSSJ1116+0915 (afterok chain 421972_52)
 - 2026-12-11 — run — 421972 submitted: SDSSJ1116+0915 (52) mass_total[1] rerun with observed positions in every chained PositionsLH; SP-light[1] reused
 - 2026-12-11 — run — 421399 finished: chain reruns slacs1451-0239 (34) and SDSSJ0237-0641 (45) from source_lp[1]: tight SP priors (mass centre, ell_comps, shear) and observed positions kept in every chained PositionsLH; replaces 421389_34/45 — chains done with tight SP priors: slacs1451-0239 ER 1.03, slope 2.18; SDSSJ0237-0641 ER 0.64, slope 1.75
