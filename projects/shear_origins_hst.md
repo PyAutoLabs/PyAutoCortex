@@ -9,6 +9,31 @@ Phase 0 done on the laptop (sample frozen, conventions checked). Pilot of six le
 
 ## Runs
 
+- 422844 — open — ral — 2026-12-18 — pilot los on slacs0008-0004 (task 0), after chain 422722
+- 422845 — open — ral — 2026-12-18 — pilot los on slacs0029-0055 (task 1), after chain 422722
+- 422846 — open — ral — 2026-12-18 — pilot los on slacs0252+0039 (task 2), after chain 422722
+- 422847 — open — ral — 2026-12-18 — pilot los on slacs1153+4612 (task 3), after chain 422722
+- 422848 — open — ral — 2026-12-18 — pilot los on slacs1218+0830 (task 4), after chain 422722
+- 422849 — open — ral — 2026-12-18 — pilot los on slacs2341+0000 (task 5), after chain 422722
+- 422850 — open — ral — 2026-12-18 — pilot light_dark on slacs0008-0004 (task 6), after chain 422722
+- 422851 — open — ral — 2026-12-18 — pilot light_dark on slacs0029-0055 (task 7), after chain 422722
+- 422852 — open — ral — 2026-12-18 — pilot light_dark on slacs0252+0039 (task 8), after chain 422722
+- 422853 — open — ral — 2026-12-18 — pilot light_dark on slacs1153+4612 (task 9), after chain 422722
+- 422854 — open — ral — 2026-12-18 — pilot light_dark on slacs1218+0830 (task 10), after chain 422722
+- 422855 — open — ral — 2026-12-18 — pilot light_dark on slacs2341+0000 (task 11), after chain 422722
+
 ## Log
 
+- 2026-12-18 — run — 422855 submitted: pilot light_dark on slacs2341+0000 (task 11), after chain 422722
+- 2026-12-18 — run — 422854 submitted: pilot light_dark on slacs1218+0830 (task 10), after chain 422722
+- 2026-12-18 — run — 422853 submitted: pilot light_dark on slacs1153+4612 (task 9), after chain 422722
+- 2026-12-18 — run — 422852 submitted: pilot light_dark on slacs0252+0039 (task 8), after chain 422722
+- 2026-12-18 — run — 422851 submitted: pilot light_dark on slacs0029-0055 (task 7), after chain 422722
+- 2026-12-18 — run — 422850 submitted: pilot light_dark on slacs0008-0004 (task 6), after chain 422722
+- 2026-12-18 — run — 422849 submitted: pilot los on slacs2341+0000 (task 5), after chain 422722
+- 2026-12-18 — run — 422848 submitted: pilot los on slacs1218+0830 (task 4), after chain 422722
+- 2026-12-18 — run — 422847 submitted: pilot los on slacs1153+4612 (task 3), after chain 422722
+- 2026-12-18 — run — 422846 submitted: pilot los on slacs0252+0039 (task 2), after chain 422722
+- 2026-12-18 — run — 422845 submitted: pilot los on slacs0029-0055 (task 1), after chain 422722
+- 2026-12-18 — run — 422844 submitted: pilot los on slacs0008-0004 (task 0), after chain 422722
 - 2026-12-18 — note — ledger opened
