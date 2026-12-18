@@ -597,3 +597,17 @@ reduce_hst_f160w:
   witness_file: results/**/*.json
   partition: both
   status: active
+
+shear_origins_hst:
+  remote: none
+  local_path: /mnt/c/Users/Jammy/Workspace/Science/active/shear_origins_hst
+  ral_root: /mnt/ral/jnightin/active/shear_origins_hst
+  mirror: none
+  sync_cli: hpc/sync
+  sync_verbs: [push, pull, logs, sync, push-data-init, pull-full, status, submit, push-submit, jobs, sacct, cancel, wait-and-pull]
+  ledger: wiki/project/state.md
+  assistant: autolens_assistant
+  witness_file: results/**/*.json
+  partition: ral
+  status: active
+  note: born 2026-12-18 for the paper Writing/papers/internal_shear; reloads the chain of active/slacs_bells_subhalo_grid read only and adds line-of-sight and stars + gNFW mass fits; no git yet
