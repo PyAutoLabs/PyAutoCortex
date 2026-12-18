@@ -11,7 +11,7 @@ One ledger per science project: what is on the cluster right now, what the human
 | Where | Count |
 |-------|------:|
 | [Running](#projects) | 3 |
-| [Open](#projects) | 4 |
+| [Open](#projects) | 16 |
 | [Active](#active) | 16 |
 | [Dormant](#dormant) | 2 |
 | [Retired](#retired) | 22 |
@@ -47,7 +47,7 @@ Paper-bound science projects (`active/`, and `complete/` or `archive/` once reti
 | Science | Count |
 |-------|------:|
 | Running | 2 |
-| Open | 3 |
+| Open | 15 |
 | Projects | 8 |
 
 ### Summary
@@ -61,7 +61,7 @@ Paper-bound science projects (`active/`, and `complete/` or `archive/` once reti
 | cowls_diana_v2 | 0 | 1 | 2026-12-03 |
 | stars_dm_slope_hst | 0 | 2 | 2026-12-17 |
 | reduce_hst_f814w | 2 | 0 | 2026-12-12 |
-| shear_origins_hst | 0 | 0 | 2026-12-18 |
+| shear_origins_hst | 0 | 12 | 2026-12-18 |
 
 #### Dormant
 
@@ -322,7 +322,7 @@ active · ral · no issue yet
 
 </details>
 
-<details id="project-shear_origins_hst"><summary><b>shear_origins_hst</b> — HST refits of SLACS and GALLERY: line-of-sight and stars + gNFW shears · no runs recorded · updated 2026-12-18</summary>
+<details id="project-shear_origins_hst"><summary><b>shear_origins_hst</b> — HST refits of SLACS and GALLERY: line-of-sight and stars + gNFW shears · 0 running · 12 open · updated 2026-12-18</summary>
 
 **Registered:** 2026-12-18
 
@@ -342,13 +342,30 @@ Use the cortex skill. — resume shear_origins_hst: read PyAutoCortex projects/s
 
 </details>
 
-**Runs** (0)
+**Runs** (12)
 
-_nothing on the cluster_
+| Job | State | Partition | Date | Description |
+|---|---|---|---|---|
+| `422855` | open | ral | 12-18 | pilot light_dark on slacs2341+0000 (task 11), after chain 422722 |
+| `422854` | open | ral | 12-18 | pilot light_dark on slacs1218+0830 (task 10), after chain 422722 |
+| `422853` | open | ral | 12-18 | pilot light_dark on slacs1153+4612 (task 9), after chain 422722 |
+| `422852` | open | ral | 12-18 | pilot light_dark on slacs0252+0039 (task 8), after chain 422722 |
+| `422851` | open | ral | 12-18 | pilot light_dark on slacs0029-0055 (task 7), after chain 422722 |
+| `422850` | open | ral | 12-18 | pilot light_dark on slacs0008-0004 (task 6), after chain 422722 |
+| `422849` | open | ral | 12-18 | pilot los on slacs2341+0000 (task 5), after chain 422722 |
+| `422848` | open | ral | 12-18 | pilot los on slacs1218+0830 (task 4), after chain 422722 |
+| `422847` | open | ral | 12-18 | pilot los on slacs1153+4612 (task 3), after chain 422722 |
+| `422846` | open | ral | 12-18 | pilot los on slacs0252+0039 (task 2), after chain 422722 |
+| `422845` | open | ral | 12-18 | pilot los on slacs0029-0055 (task 1), after chain 422722 |
+| `422844` | open | ral | 12-18 | pilot los on slacs0008-0004 (task 0), after chain 422722 |
 
-<details><summary>Recent log — 1 of 1 entry</summary>
+<details><summary>Recent log — 5 of 13 entries</summary>
 
-- 2026-12-18 — *note* — ledger opened
+- 2026-12-18 — *run* — 422855 submitted: pilot light_dark on slacs2341+0000 (task 11), after chain 422722
+- 2026-12-18 — *run* — 422854 submitted: pilot light_dark on slacs1218+0830 (task 10), after chain 422722
+- 2026-12-18 — *run* — 422853 submitted: pilot light_dark on slacs1153+4612 (task 9), after chain 422722
+- 2026-12-18 — *run* — 422852 submitted: pilot light_dark on slacs0252+0039 (task 8), after chain 422722
+- 2026-12-18 — *run* — 422851 submitted: pilot light_dark on slacs0029-0055 (task 7), after chain 422722
 
 [full log](https://github.com/PyAutoLabs/PyAutoCortex/blob/main/projects/shear_origins_hst.md)
 
