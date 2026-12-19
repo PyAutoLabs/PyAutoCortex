@@ -21,9 +21,11 @@ Phase 0 done on the laptop (sample frozen, conventions checked). Pilot of six le
 - 422853 — open — ral — 2026-12-18 — pilot light_dark on slacs1153+4612 (task 9), after chain 422722
 - 422854 — open — ral — 2026-12-18 — pilot light_dark on slacs1218+0830 (task 10), after chain 422722
 - 422855 — open — ral — 2026-12-18 — pilot light_dark on slacs2341+0000 (task 11), after chain 422722
+- 422905 — open — ral — 2026-12-19 — pilot light_dark on slacs0252+0039 (task 8), resubmit of 422852 after the chain-copy race fix
 
 ## Log
 
+- 2026-12-19 — run — 422905 submitted: pilot light_dark on slacs0252+0039 (task 8), resubmit of 422852 after the chain-copy race fix
 - 2026-12-18 — run — 422855 submitted: pilot light_dark on slacs2341+0000 (task 11), after chain 422722
 - 2026-12-18 — run — 422854 submitted: pilot light_dark on slacs1218+0830 (task 10), after chain 422722
 - 2026-12-18 — run — 422853 submitted: pilot light_dark on slacs1153+4612 (task 9), after chain 422722
