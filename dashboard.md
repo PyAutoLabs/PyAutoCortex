@@ -765,7 +765,7 @@ active · both · no issue yet
 
 **Current position**
 
-ERC demonstrations on Euclid DR1: catalogue baseline and figure scripts; no lens fits yet. Home of the real-data stellar-to-halo geometry relation measurement, not yet started.
+Real-data stellar-to-halo geometry relation measurement on DR1: plan drafted 2026-12-20 (wiki/project/geometry_relations_plan.md), awaiting the human's review. No lens fits yet.
 
 <details><summary title="Copy resume prompt for erc_angular_structure">📋</summary>
 
@@ -841,7 +841,7 @@ active · both · no issue yet
 
 **Current position**
 
-Internal-shear question closed (conclusion approved 2026-12-09). Two live tasks: lopsidedness pilot (SHADOWS Goal 3; waits on the human's claim, a JWST run, pixelised-source false-positive refits) and stellar-to-halo geometry relations recovered on mocks (SHADOWS Objective 1: Stage A, VIS pilot, external shear). Nothing on RAL.
+Internal-shear question closed (conclusion approved 2026-12-09). Lopsidedness dropped from the ERC 2026-12-20, pilot parked. Live: stellar-to-halo geometry relations recovered on mocks (Stage A, VIS pilot, external shear); the real-data measurement continues in erc_angular_structure. Nothing on RAL.
 
 <details><summary title="Copy resume prompt for internal_shear">📋</summary>
 
