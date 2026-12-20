@@ -11,7 +11,7 @@ One ledger per science project: what is on the cluster right now, what the human
 | Where | Count |
 |-------|------:|
 | [Running](#projects) | 3 |
-| [Open](#projects) | 22 |
+| [Open](#projects) | 23 |
 | [Active](#active) | 16 |
 | [Dormant](#dormant) | 2 |
 | [Retired](#retired) | 22 |
@@ -47,7 +47,7 @@ Paper-bound science projects (`active/`, and `complete/` or `archive/` once reti
 | Science | Count |
 |-------|------:|
 | Running | 2 |
-| Open | 16 |
+| Open | 17 |
 | Projects | 8 |
 
 ### Summary
@@ -61,7 +61,7 @@ Paper-bound science projects (`active/`, and `complete/` or `archive/` once reti
 | cowls_diana_v2 | 0 | 1 | 2026-12-03 |
 | stars_dm_slope_hst | 0 | 2 | 2026-12-17 |
 | reduce_hst_f814w | 2 | 0 | 2026-12-12 |
-| shear_origins_hst | 0 | 13 | 2026-12-19 |
+| shear_origins_hst | 0 | 14 | 2026-12-20 |
 
 #### Dormant
 
@@ -322,7 +322,7 @@ active · ral · no issue yet
 
 </details>
 
-<details id="project-shear_origins_hst"><summary><b>shear_origins_hst</b> — HST refits of SLACS and GALLERY: line-of-sight and stars + gNFW shears · 0 running · 13 open · updated 2026-12-19</summary>
+<details id="project-shear_origins_hst"><summary><b>shear_origins_hst</b> — HST refits of SLACS and GALLERY: line-of-sight and stars + gNFW shears · 0 running · 14 open · updated 2026-12-20</summary>
 
 **Registered:** 2026-12-18
 
@@ -342,10 +342,11 @@ Use the cortex skill. — resume shear_origins_hst: read PyAutoCortex projects/s
 
 </details>
 
-**Runs** (13)
+**Runs** (14)
 
 | Job | State | Partition | Date | Description |
 |---|---|---|---|---|
+| `423218` | open | ral | 12-20 | pilot light_dark on slacs1218+0830 (task 10) resumed at 8 CPUs from 422854's checkpoint (cancelled at 33 h, human) |
 | `422905` | open | ral | 12-19 | pilot light_dark on slacs0252+0039 (task 8), resubmit of 422852 after the chain-copy race fix |
 | `422855` | open | ral | 12-18 | pilot light_dark on slacs2341+0000 (task 11), after chain 422722 |
 | `422854` | open | ral | 12-18 | pilot light_dark on slacs1218+0830 (task 10), after chain 422722 |
@@ -360,13 +361,13 @@ Use the cortex skill. — resume shear_origins_hst: read PyAutoCortex projects/s
 | `422845` | open | ral | 12-18 | pilot los on slacs0029-0055 (task 1), after chain 422722 |
 | `422844` | open | ral | 12-18 | pilot los on slacs0008-0004 (task 0), after chain 422722 |
 
-<details><summary>Recent log — 5 of 14 entries</summary>
+<details><summary>Recent log — 5 of 15 entries</summary>
 
+- 2026-12-20 — *run* — 423218 submitted: pilot light_dark on slacs1218+0830 (task 10) resumed at 8 CPUs from 422854's checkpoint (cancelled at 33 h, human)
 - 2026-12-19 — *run* — 422905 submitted: pilot light_dark on slacs0252+0039 (task 8), resubmit of 422852 after the chain-copy race fix
 - 2026-12-18 — *run* — 422855 submitted: pilot light_dark on slacs2341+0000 (task 11), after chain 422722
 - 2026-12-18 — *run* — 422854 submitted: pilot light_dark on slacs1218+0830 (task 10), after chain 422722
 - 2026-12-18 — *run* — 422853 submitted: pilot light_dark on slacs1153+4612 (task 9), after chain 422722
-- 2026-12-18 — *run* — 422852 submitted: pilot light_dark on slacs0252+0039 (task 8), after chain 422722
 
 [full log](https://github.com/PyAutoLabs/PyAutoCortex/blob/main/projects/shear_origins_hst.md)
 
