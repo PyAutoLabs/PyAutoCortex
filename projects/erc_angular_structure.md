@@ -5,7 +5,7 @@ Issue: none
 
 ## Now
 
-ERC demonstrations on Euclid DR1: catalogue baseline and figure scripts; no lens fits yet. Home of the real-data stellar-to-halo geometry relation measurement, not yet started.
+Real-data stellar-to-halo geometry relation measurement on DR1: plan drafted 2026-12-20 (wiki/project/geometry_relations_plan.md), awaiting the human's review. No lens fits yet.
 
 ## Runs
 

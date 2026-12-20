@@ -5,7 +5,7 @@ Issue: none
 
 ## Now
 
-Internal-shear question closed (conclusion approved 2026-12-09). Two live tasks: lopsidedness pilot (SHADOWS Goal 3; waits on the human's claim, a JWST run, pixelised-source false-positive refits) and stellar-to-halo geometry relations recovered on mocks (SHADOWS Objective 1: Stage A, VIS pilot, external shear). Nothing on RAL.
+Internal-shear question closed (conclusion approved 2026-12-09). Lopsidedness dropped from the ERC 2026-12-20, pilot parked. Live: stellar-to-halo geometry relations recovered on mocks (Stage A, VIS pilot, external shear); the real-data measurement continues in erc_angular_structure. Nothing on RAL.
 
 ## Runs
 
