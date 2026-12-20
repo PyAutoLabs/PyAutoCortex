@@ -9,9 +9,13 @@ Internal-shear question closed (conclusion approved 2026-12-09). Lopsidedness dr
 
 ## Runs
 
+- 423001 — open — ral — 2026-12-20 — stage D array 1 (shear paper): D0L, D0n, D1, D2 — 650 lenses x 4 sources, power law + shear, HST size, noise, LOS in truth; 2 CPUs, 12 h, throttle 40 (commit 00c6465+uncommitted)
+- 423042 — open — ral — 2026-12-20 — stage D array 2 (shear paper): Dflat, Dperp, D2max — 600 lenses x 4 sources, afterany 423001; 2 CPUs, 12 h, throttle 40 (commit 00c6465+uncommitted)
 
 ## Log
 
+- 2026-12-20 — run — 423042 submitted: stage D array 2 (shear paper): Dflat, Dperp, D2max — 600 lenses x 4 sources, afterany 423001; 2 CPUs, 12 h, throttle 40 (commit 00c6465+uncommitted)
+- 2026-12-20 — run — 423001 submitted: stage D array 1 (shear paper): D0L, D0n, D1, D2 — 650 lenses x 4 sources, power law + shear, HST size, noise, LOS in truth; 2 CPUs, 12 h, throttle 40 (commit 00c6465+uncommitted)
 - 2026-12-20 — note — Housekeeping: down to just the paper, lopsidedness and the ERC stellar-to-halo geometry relation measurement tasks; all project work committed (f1f7bf0).
 - 2026-12-04 — run — 420210 finished — wall 3:56: array B: power-law sample vs Etherington 2024, B1 50 + B2 200 lenses x 4 sources (commit 541f1de)
 - 2026-12-04 — run — 420169 finished — wall 8:49: array A: aligned flatter halo at full size, 54 lenses x 12 sources, power law + shear (commit 541f1de)
