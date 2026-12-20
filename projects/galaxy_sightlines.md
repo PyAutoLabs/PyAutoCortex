@@ -5,7 +5,7 @@ Issue: none
 
 ## Now
 
-Paused 2026-12-03: the external-shear investigation is done for now. Left for the human: review the six intake prompts (Science/scratch/galaxy_sightlines_intake_prompts/), then file them.
+Parked 2026-12-20: line-of-sight shear budget done and in the ERC text. The six library intake prompts in Science/scratch/galaxy_sightlines_intake_prompts/ stay unfiled until the human picks them up.
 
 ## Runs
 

@@ -5,7 +5,7 @@ Issue: none
 
 ## Now
 
-Just opened — nothing submitted yet.
+ERC demonstrations on Euclid DR1: catalogue baseline and figure scripts; no lens fits yet. Home of the real-data stellar-to-halo geometry relation measurement, not yet started.
 
 ## Runs
 
