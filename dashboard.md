@@ -11,7 +11,7 @@ One ledger per science project: what is on the cluster right now, what the human
 | Where | Count |
 |-------|------:|
 | [Running](#projects) | 3 |
-| [Open](#projects) | 17 |
+| [Open](#projects) | 20 |
 | [Active](#active) | 16 |
 | [Dormant](#dormant) | 2 |
 | [Retired](#retired) | 22 |
@@ -476,7 +476,7 @@ Development projects (`development/`): exploratory work that develops or validat
 | Development | Count |
 |-------|------:|
 | Running | 1 |
-| Open | 1 |
+| Open | 4 |
 | Projects | 10 |
 
 ### Summary
@@ -491,7 +491,7 @@ Development projects (`development/`): exploratory work that develops or validat
 | ic50_workspace | 0 | 0 | 2026-10-29 |
 | dm_sightlines | 0 | 0 | 2026-11-25 |
 | adapt_snr_cap | 1 | 1 | 2026-11-25 |
-| erc_angular_structure | 0 | 0 | 2026-11-26 |
+| erc_angular_structure | 0 | 3 | 2026-12-20 |
 | galaxy_sightlines | 0 | 0 | 2026-12-03 |
 | internal_shear | 0 | 0 | 2026-12-20 |
 | reduce_hst_f160w | 0 | 0 | 2026-12-12 |
@@ -755,7 +755,7 @@ active · both · no issue yet
 
 </details>
 
-<details id="project-erc_angular_structure"><summary><b>erc_angular_structure</b> — Measure angular mass structure in galaxies with Euclid strong lenses · no runs recorded · updated 2026-11-26</summary>
+<details id="project-erc_angular_structure"><summary><b>erc_angular_structure</b> — Measure angular mass structure in galaxies with Euclid strong lenses · 0 running · 3 open · updated 2026-12-20</summary>
 
 **Registered:** 2026-11-26
 
@@ -765,7 +765,7 @@ active · both · no issue yet
 
 **Current position**
 
-DR1 geometry relations: stages 0-1 done 2026-12-20 on the laptop (results/geometry/stage1/summary.md, draft). Mass aligned with and tracking the stars, tighter at high stellar mass; pilot calibration does not transfer. Next: stage 2, a DR1-matched calibration library.
+Geometry relations stage 2 running on RAL (422946 tasks 1-49, 422995 task 0): 1,500-lens DR1-matched calibration library. Stages 0-1 done (results/geometry/stage1/summary.md).
 
 <details><summary title="Copy resume prompt for erc_angular_structure">📋</summary>
 
@@ -775,12 +775,19 @@ Use the cortex skill. — resume erc_angular_structure: read PyAutoCortex projec
 
 </details>
 
-**Runs** (0)
+**Runs** (3)
 
-_nothing on the cluster_
+| Job | State | Partition | Date | Description |
+|---|---|---|---|---|
+| `422995` | open | ral | 12-20 | geometry stage 2 task 0, after the smoke job 422945 ends (resumes its per-lens JSONs) |
+| `422946` | open | ral | 12-20 | geometry stage 2 DR1-matched calibration library, tasks 1-49: 30 lenses per cut-out, 1 CPU, 6 h; ~30 core-hours in all (commit 0638656) |
+| `422945` | open | ral | 12-20 | geometry stage 2 smoke: task 0 alone, 15 min limit; first 4 lenses reproduce the laptop fits exactly (commit 0638656) |
 
-<details><summary>Recent log — 1 of 1 entry</summary>
+<details><summary>Recent log — 4 of 4 entries</summary>
 
+- 2026-12-20 — *run* — 422995 submitted: geometry stage 2 task 0, after the smoke job 422945 ends (resumes its per-lens JSONs)
+- 2026-12-20 — *run* — 422946 submitted: geometry stage 2 DR1-matched calibration library, tasks 1-49: 30 lenses per cut-out, 1 CPU, 6 h; ~30 core-hours in all (commit 0638656)
+- 2026-12-20 — *run* — 422945 submitted: geometry stage 2 smoke: task 0 alone, 15 min limit; first 4 lenses reproduce the laptop fits exactly (commit 0638656)
 - 2026-11-26 — *note* — ledger opened
 
 [full log](https://github.com/PyAutoLabs/PyAutoCortex/blob/main/projects/erc_angular_structure.md)
