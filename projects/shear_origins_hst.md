@@ -22,9 +22,11 @@ Six-lens pilot of HST refits running on RAL behind the chain (jobs 422844-55, 42
 - 422854 — open — ral — 2026-12-18 — pilot light_dark on slacs1218+0830 (task 10), after chain 422722
 - 422855 — open — ral — 2026-12-18 — pilot light_dark on slacs2341+0000 (task 11), after chain 422722
 - 422905 — open — ral — 2026-12-19 — pilot light_dark on slacs0252+0039 (task 8), resubmit of 422852 after the chain-copy race fix
+- 423218 — open — ral — 2026-12-20 — pilot light_dark on slacs1218+0830 (task 10) resumed at 8 CPUs from 422854's checkpoint (cancelled at 33 h, human)
 
 ## Log
 
+- 2026-12-20 — run — 423218 submitted: pilot light_dark on slacs1218+0830 (task 10) resumed at 8 CPUs from 422854's checkpoint (cancelled at 33 h, human)
 - 2026-12-19 — run — 422905 submitted: pilot light_dark on slacs0252+0039 (task 8), resubmit of 422852 after the chain-copy race fix
 - 2026-12-18 — run — 422855 submitted: pilot light_dark on slacs2341+0000 (task 11), after chain 422722
 - 2026-12-18 — run — 422854 submitted: pilot light_dark on slacs1218+0830 (task 10), after chain 422722
