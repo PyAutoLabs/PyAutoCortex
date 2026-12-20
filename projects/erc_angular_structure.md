@@ -5,7 +5,7 @@ Issue: none
 
 ## Now
 
-Real-data stellar-to-halo geometry relation measurement on DR1: plan drafted 2026-12-20 (wiki/project/geometry_relations_plan.md), awaiting the human's review. No lens fits yet.
+DR1 geometry relations: stages 0-1 done 2026-12-20 on the laptop (results/geometry/stage1/summary.md, draft). Mass aligned with and tracking the stars, tighter at high stellar mass; pilot calibration does not transfer. Next: stage 2, a DR1-matched calibration library.
 
 ## Runs
 
