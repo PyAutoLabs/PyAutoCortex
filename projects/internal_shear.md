@@ -5,13 +5,14 @@ Issue: none
 
 ## Now
 
-Just opened — nothing submitted yet.
+Internal-shear question closed (conclusion approved 2026-12-09). Two live tasks: lopsidedness pilot (SHADOWS Goal 3; waits on the human's claim, a JWST run, pixelised-source false-positive refits) and stellar-to-halo geometry relations recovered on mocks (SHADOWS Objective 1: Stage A, VIS pilot, external shear). Nothing on RAL.
 
 ## Runs
 
 
 ## Log
 
+- 2026-12-20 — note — Housekeeping: down to just the paper, lopsidedness and the ERC stellar-to-halo geometry relation measurement tasks; all project work committed (f1f7bf0).
 - 2026-12-04 — run — 420210 finished — wall 3:56: array B: power-law sample vs Etherington 2024, B1 50 + B2 200 lenses x 4 sources (commit 541f1de)
 - 2026-12-04 — run — 420169 finished — wall 8:49: array A: aligned flatter halo at full size, 54 lenses x 12 sources, power law + shear (commit 541f1de)
 - 2026-12-04 — run — 419968 finished — wall 18:35: stage 1 array: 151 lenses x 12 sources x 2 models, full size; 2 CPUs, 24 h, throttle 50; commit 753acaa

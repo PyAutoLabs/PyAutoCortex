@@ -5,7 +5,7 @@ Issue: none
 
 ## Now
 
-Phase 0 done on the laptop (sample frozen, conventions checked). Pilot of six lenses waits for the chain's mass_total[1].
+Six-lens pilot of HST refits running on RAL behind the chain (jobs 422844-55, 422905); check 0008 fit 3 for a half-copied chain at review.
 
 ## Runs
 
