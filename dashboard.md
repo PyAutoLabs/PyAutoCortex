@@ -11,7 +11,7 @@ One ledger per science project: what is on the cluster right now, what the human
 | Where | Count |
 |-------|------:|
 | [Running](#projects) | 3 |
-| [Open](#projects) | 21 |
+| [Open](#projects) | 19 |
 | [Active](#active) | 16 |
 | [Dormant](#dormant) | 2 |
 | [Retired](#retired) | 22 |
@@ -478,7 +478,7 @@ Development projects (`development/`): exploratory work that develops or validat
 | Development | Count |
 |-------|------:|
 | Running | 1 |
-| Open | 3 |
+| Open | 1 |
 | Projects | 10 |
 
 ### Summary
@@ -495,7 +495,7 @@ Development projects (`development/`): exploratory work that develops or validat
 | adapt_snr_cap | 1 | 1 | 2026-11-25 |
 | erc_angular_structure | 0 | 0 | 2026-12-21 |
 | galaxy_sightlines | 0 | 0 | 2026-12-03 |
-| internal_shear | 0 | 2 | 2026-12-20 |
+| internal_shear | 0 | 0 | 2026-12-21 |
 | reduce_hst_f160w | 0 | 0 | 2026-12-12 |
 
 #### Dormant
@@ -837,7 +837,7 @@ active · both · no issue yet
 
 </details>
 
-<details id="project-internal_shear"><summary><b>internal_shear</b> — Fitted shear of lenses with internal angular structure and no external shear; ERC proposal · 0 running · 2 open · updated 2026-12-20</summary>
+<details id="project-internal_shear"><summary><b>internal_shear</b> — Fitted shear of lenses with internal angular structure and no external shear; ERC proposal · no runs recorded · updated 2026-12-21</summary>
 
 **Registered:** 2026-12-03
 
@@ -857,26 +857,17 @@ Use the cortex skill. — resume internal_shear: read PyAutoCortex projects/inte
 
 </details>
 
-**Runs** (2)
+**Runs** (0)
 
-| Job | State | Partition | Date | Description |
-|---|---|---|---|---|
-| `423042` | open | ral | 12-20 | stage D array 2 (shear paper): Dflat, Dperp, D2max — 600 lenses x 4 sources, afterany 423001; 2 CPUs, 12 h, throttle 40 (commit 00c6465+uncommitted) |
-| `423001` | open | ral | 12-20 | stage D array 1 (shear paper): D0L, D0n, D1, D2 — 650 lenses x 4 sources, power law + shear, HST size, noise, LOS in truth; 2 CPUs, 12 h, throttle 40 (commit 0… |
+_nothing on the cluster_
 
-<details><summary>Full descriptions (1 shortened above)</summary>
+<details><summary>Recent log — 5 of 16 entries</summary>
 
-- `423001` — stage D array 1 (shear paper): D0L, D0n, D1, D2 — 650 lenses x 4 sources, power law + shear, HST size, noise, LOS in truth; 2 CPUs, 12 h, throttle 40 (commit 00c6465+uncommitted)
-
-</details>
-
-<details><summary>Recent log — 5 of 14 entries</summary>
-
+- 2026-12-21 — *run* — 423042 finished: stage D array 2 (shear paper): Dflat, Dperp, D2max — 600 lenses x 4 sources, afterany 423001; 2 CPUs, 12 h, throttle 40 (commit 00c6465+uncommitted) — 600/600 tasks completed, no errors; pulled 2026-12-21, read in results/stage_d/ (SUMMARY.md, MIXTURE.md)
+- 2026-12-21 — *run* — 423001 finished: stage D array 1 (shear paper): D0L, D0n, D1, D2 — 650 lenses x 4 sources, power law + shear, HST size, noise, LOS in truth; 2 CPUs, 12 h, throttle 40 (commit 00c6465+uncommitted) — 650/650 tasks completed, no errors; pulled 2026-12-21, read in results/stage_d/ (SUMMARY.md, MIXTURE.md)
 - 2026-12-20 — *run* — 423042 submitted: stage D array 2 (shear paper): Dflat, Dperp, D2max — 600 lenses x 4 sources, afterany 423001; 2 CPUs, 12 h, throttle 40 (commit 00c6465+uncommitted)
 - 2026-12-20 — *run* — 423001 submitted: stage D array 1 (shear paper): D0L, D0n, D1, D2 — 650 lenses x 4 sources, power law + shear, HST size, noise, LOS in truth; 2 CPUs, 12 h, throttle 40 (commit 00c6465+uncommitted)
 - 2026-12-20 — *note* — Housekeeping: down to just the paper, lopsidedness and the ERC stellar-to-halo geometry relation measurement tasks; all project work committed (f1f7bf0).
-- 2026-12-04 — *run* — 420210 finished — wall 3:56: array B: power-law sample vs Etherington 2024, B1 50 + B2 200 lenses x 4 sources (commit 541f1de)
-- 2026-12-04 — *run* — 420169 finished — wall 8:49: array A: aligned flatter halo at full size, 54 lenses x 12 sources, power law + shear (commit 541f1de)
 
 [full log](https://github.com/PyAutoLabs/PyAutoCortex/blob/main/projects/internal_shear.md)
 
