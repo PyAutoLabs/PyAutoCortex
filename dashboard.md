@@ -294,7 +294,7 @@ Wave 1 (noise) done: default reduction = PyAutoReduce defaults + empirical noise
 <details><summary title="Copy resume prompt for reduce_hst_f814w">📋</summary>
 
 ```
-Use the cortex skill. — resume reduce_hst_f814w: read PyAutoCortex projects/reduce_hst_f814w.md (Now, Runs, Log) and then /mnt/c/Users/Jammy/Workspace/Science/complete/reduce_hst_f814w/wiki/project/state.md and the assistant autolens_assistant's AGENTS.md; tell me where I left off and what I said I would do next. Submit nothing and log nothing until I say.
+Use the cortex skill. — resume reduce_hst_f814w: read PyAutoCortex projects/reduce_hst_f814w.md (Now, Runs, Log) and then /mnt/c/Users/Jammy/Workspace/Science/complete/reduce_hst_f814w/wiki/project/state.md and the assistant autoreduce_assistant's AGENTS.md; tell me where I left off and what I said I would do next. Submit nothing and log nothing until I say.
 ```
 
 </details>
@@ -892,7 +892,7 @@ Wrapped up 2026-12-12 (done for now, stays in development/). Wave 1 complete: 14
 <details><summary title="Copy resume prompt for reduce_hst_f160w">📋</summary>
 
 ```
-Use the cortex skill. — resume reduce_hst_f160w: read PyAutoCortex projects/reduce_hst_f160w.md (Now, Runs, Log) and then /mnt/c/Users/Jammy/Workspace/Science/development/reduce_hst_f160w/wiki/project/state.md and the assistant autolens_assistant's AGENTS.md; tell me where I left off and what I said I would do next. Submit nothing and log nothing until I say.
+Use the cortex skill. — resume reduce_hst_f160w: read PyAutoCortex projects/reduce_hst_f160w.md (Now, Runs, Log) and then /mnt/c/Users/Jammy/Workspace/Science/development/reduce_hst_f160w/wiki/project/state.md and the assistant autoreduce_assistant's AGENTS.md; tell me where I left off and what I said I would do next. Submit nothing and log nothing until I say.
 ```
 
 </details>
