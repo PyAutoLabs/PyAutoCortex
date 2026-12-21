@@ -9,11 +9,11 @@ Internal-shear question closed (conclusion approved 2026-12-09). Lopsidedness dr
 
 ## Runs
 
-- 423001 — open — ral — 2026-12-20 — stage D array 1 (shear paper): D0L, D0n, D1, D2 — 650 lenses x 4 sources, power law + shear, HST size, noise, LOS in truth; 2 CPUs, 12 h, throttle 40 (commit 00c6465+uncommitted)
-- 423042 — open — ral — 2026-12-20 — stage D array 2 (shear paper): Dflat, Dperp, D2max — 600 lenses x 4 sources, afterany 423001; 2 CPUs, 12 h, throttle 40 (commit 00c6465+uncommitted)
 
 ## Log
 
+- 2026-12-21 — run — 423042 finished: stage D array 2 (shear paper): Dflat, Dperp, D2max — 600 lenses x 4 sources, afterany 423001; 2 CPUs, 12 h, throttle 40 (commit 00c6465+uncommitted) — 600/600 tasks completed, no errors; pulled 2026-12-21, read in results/stage_d/ (SUMMARY.md, MIXTURE.md)
+- 2026-12-21 — run — 423001 finished: stage D array 1 (shear paper): D0L, D0n, D1, D2 — 650 lenses x 4 sources, power law + shear, HST size, noise, LOS in truth; 2 CPUs, 12 h, throttle 40 (commit 00c6465+uncommitted) — 650/650 tasks completed, no errors; pulled 2026-12-21, read in results/stage_d/ (SUMMARY.md, MIXTURE.md)
 - 2026-12-20 — run — 423042 submitted: stage D array 2 (shear paper): Dflat, Dperp, D2max — 600 lenses x 4 sources, afterany 423001; 2 CPUs, 12 h, throttle 40 (commit 00c6465+uncommitted)
 - 2026-12-20 — run — 423001 submitted: stage D array 1 (shear paper): D0L, D0n, D1, D2 — 650 lenses x 4 sources, power law + shear, HST size, noise, LOS in truth; 2 CPUs, 12 h, throttle 40 (commit 00c6465+uncommitted)
 - 2026-12-20 — note — Housekeeping: down to just the paper, lopsidedness and the ERC stellar-to-halo geometry relation measurement tasks; all project work committed (f1f7bf0).
