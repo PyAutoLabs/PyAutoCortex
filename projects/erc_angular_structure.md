@@ -5,14 +5,14 @@ Issue: none
 
 ## Now
 
-Testing the fit set-up difference: 200 real DR1 lenses refitted with the library pipeline on RAL (423958), to compare with the catalogue. Stage 2 analysis done (results/geometry/stage2/summary.md).
+Refit test done (results/geometry/refit/summary.md): stage 2 tension is largely the fit set-up; calibration must be built with the vis_pix pipeline and structured sources. Awaiting the human.
 
 ## Runs
 
-- 423958 — open — ral — 2026-12-21 — refit of 200 real DR1 lenses with the stage 2 library pipeline (parametric source, exact DR1 lens light subtracted), 20 tasks x 10
 
 ## Log
 
+- 2026-12-21 — run — 423958 finished — wall 0:39: refit of 200 real DR1 lenses with the stage 2 library pipeline (parametric source, exact DR1 lens light subtracted), 20 tasks x 10 — 200 of 200 refitted, 0 errors, 91 solved; catalogue masses rounder than parametric refit (e1 0.094 vs 0.137); parametric fit unstable on real sources
 - 2026-12-21 — run — 423958 submitted: refit of 200 real DR1 lenses with the stage 2 library pipeline (parametric source, exact DR1 lens light subtracted), 20 tasks x 10
 - 2026-12-21 — run — 423953 finished — wall 0:02: refit data extraction: DR1 vis_pix dataset and lens-light images for 200 primary lenses into bundle.npz — 200 of 200 extracted
 - 2026-12-21 — run — 423953 submitted: refit data extraction: DR1 vis_pix dataset and lens-light images for 200 primary lenses into bundle.npz
