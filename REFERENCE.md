@@ -96,7 +96,9 @@ creates an issue; `Issue:` is set with `new --issue` or `link`.
 | `now <project> "<text>"` | the body of `## Now` | empty text |
 | `issue <project> [-n N]` | nothing (prints) | — |
 | `link <project> <ref>` | the `Issue:` header line | the ref is not `Repo#N`, an issue URL or `none` |
-| `retire <project> --why "…"` | `projects.yaml` (`status: retired`, `note:`), one `note` entry | the row is already retired; the ledger still lists a run; `--why` holds `"` |
+| `retire <project> --why "…"` | `projects.yaml` (`status: retired`, `note:`), one `note` entry | the row is already retired; the ledger still lists a run; `--why` holds `"`. Handoff problems are printed as warnings and never refuse |
+| `birth <project> --local-path … --ral-root … --sync-verbs … --summary "…" [--writeup NAME]` | one `projects.yaml` row and its ledger ("Birth" below) | the key, `local_path` or ledger is taken; a value would not read back |
+| `handoff <project>` | nothing (prints each handoff finding and where it was routed, then a count) | the key is not a row |
 | `library <project> <index_dir> [--name NAME] [--dry-run]` | one `library` entry at the head of the log | the folder or its `index.json` is missing; `index.json` is not schema 1; the key is not a row; a `--today` earlier than the head entry |
 | `sync-runs <project> [--digest PATH] [--dry-run]` | each run line the digest settles: `open` → `running` (+ a `run` entry), or `done` with the task counts | the digest is not a schema-1 `digest.json` with a readable `tasks.jsonl` beside it; no `--digest` and no `digest:` in the row |
 
@@ -130,6 +132,7 @@ scans the raw column-0 keys and reports every duplicate with its line numbers:
 | `results_site` | an `https://` URL (quoted for its `:`) or `none`, **optional** | the project's section of the private results site; `issue_block`'s metadata line (and the board card, rendered by the Brain's cortex conductor) show a "results site →" link when set; an empty value is drift |
 | `campaign_file` | path relative to `local_path` (or absolute), **optional** | the project's PyAutoFit `campaign.yaml`; must end `.yaml`/`.yml`, no `..` |
 | `digest` | path relative to `local_path` (or absolute), **optional** | the pulled campaign `digest.json` `sync-runs` reads by default; must name a `digest.json`, no `..` |
+| `writeup` | a workspace-relative repo name or `none`, **optional** | the workspace the project's findings are written up in; `autoreduce_workspace` means it owes a handoff file (below) |
 
 **Category is derived, not a field.** A project's category — `active`,
 `development`, `complete` or `archive` — is the folder its `local_path` names
@@ -147,6 +150,30 @@ hours. Only exemption: small CPU timing legs on `gpu` without `--gres` with ≤8
 CPUs/task, throttle ≤`%2` and no pending gres/gpu jobs (`squeue -p gpu -t PD`).
 Record a run as GPU only after `scontrol show job` shows `gres/gpu` in its TRES.
 Never reorder, hold or cancel another campaign's jobs without the human's OK.
+
+## The handoff file (`handoff`)
+
+A project with `writeup: autoreduce_workspace` lists everything it found for
+PyAutoReduce in `<local_path>/wiki/project/handoff_pyautoreduce.md`. The
+template is PyAutoBrain `skills/reduction_pipeline/handoff_template.md`.
+
+A finding is a table row whose id (the `#` column, or the first cell), with
+`*` and backticks stripped, is capitals then a number: `B1`, `F2`, `G3`.
+Columns are found by header name in any order and any case: `#`, `Item`,
+`Evidence tag`, `Status`, `Routed to`, `Evidence`. Write a pipe inside a cell
+as `\|`. Fenced code is skipped.
+
+- **Routed**: `Routed to` holds an issue (`Repo#N`), a Mind prompt path
+  (`draft|active|complete/….md`), an epic phase (`phase 6a`), or
+  `none: <reason>` for a finding dropped on purpose. An empty cell, "not
+  filed" or no such column means unrouted.
+- **Tagged**: `Evidence tag` holds `STAR`, `LENS` or both.
+
+A missing file, a file with no findings, unrouted findings and untagged
+findings are each one **warning**. `retire` prints them on stderr and still
+retires, and the Brain's `cortex drift` lists them for every row that is not
+retired. `check` never reads the file: it runs in CI, where no project folder
+exists. A `local_path` that is not on this machine gives no warnings.
 
 ## Run status from a campaign digest (`sync-runs`)
 

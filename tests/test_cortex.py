@@ -419,7 +419,7 @@ def test_retire_preserves_every_other_byte_of_projects_yaml(tmp_path):
 def test_every_verb_is_registered():
     parser = cortex.build_parser()
     verbs = set(parser._subparsers._group_actions[0].choices)
-    assert verbs == {"check", "new", "run", "running", "done", "log", "now", "issue", "link", "retire", "birth", "sync-runs", "library"}
+    assert verbs == {"check", "new", "run", "running", "done", "log", "now", "issue", "link", "retire", "birth", "sync-runs", "library", "handoff"}
 
 
 def test_a_bad_root_is_a_usage_error(tmp_path):
@@ -582,3 +582,162 @@ def test_the_live_sdssj0946_v2_row_links_its_results_site():
     assert problems == []
     assert rows["sdssj0946_subhalo_v2"]["results_site"] == \
         "https://pyauto-results-site.pages.dev/sdssj0946_subhalo_v2/"
+
+
+# --- writeup and the handoff file (schema decision 68) ----------------------
+HANDOFF = """# Handoff
+
+## Bugs
+
+| # | Item | Evidence tag | Status | Routed to | Evidence |
+|---|---|---|---|---|---|
+| **B1** | a \\| b | STAR | Fixed | PyAutoReduce#101 | `x.md` |
+| `B2` | two | STAR + LENS | Open | `draft/bug/autoreduce/two.md` | y |
+
+Prose about B9 | not a row.
+
+## Guidance
+
+| Routed to | evidence TAG | # |
+|:--|---|--:|
+| data-reduction Phase 6a | LENS | G1 |
+| none: superseded by B1 | STAR | G2 |
+"""
+
+
+def _handoff(tmp_path: Path, text=None, writeup="autoreduce_workspace") -> Path:
+    """The skeleton with `single` living in a real folder, owing a write-up."""
+    root = _copy(tmp_path)
+    local = tmp_path / "single"
+    local.mkdir()
+    _edit(root, "projects.yaml", "local_path: /tmp/single\n", f"local_path: {local}\n")
+    if writeup:
+        _edit(root, "projects.yaml", "  partition: ral\n  status: active\n",
+              f"  partition: ral\n  status: active\n  writeup: {writeup}\n")
+    if text is not None:
+        path = local / cortex.HANDOFF_FILE
+        path.parent.mkdir(parents=True)
+        path.write_text(text, encoding="utf-8")
+    return root
+
+
+def _handoff_problems(root: Path):
+    return cortex.handoff_problems("single", cortex.load_projects(root)[0]["single"])
+
+
+def test_the_handoff_reader_finds_columns_by_name():
+    found = cortex.parse_handoff(HANDOFF)
+    assert [(f.ident, f.item, f.tag, f.routed_to, f.section) for f in found] == [
+        ("B1", "a | b", "STAR", "PyAutoReduce#101", "Bugs"),
+        ("B2", "two", "STAR + LENS", "draft/bug/autoreduce/two.md", "Bugs"),
+        ("G1", "", "LENS", "data-reduction Phase 6a", "Guidance"),
+        ("G2", "", "STAR", "none: superseded by B1", "Guidance"),
+    ]
+    assert all(f.routed and f.tagged for f in found)
+
+
+@pytest.mark.parametrize("cell", ["", "-", "not filed", "none", "none:", "none: -", "#99",
+                                  "drafts/bug_x.md", "Science/active/p/notes.md", "phase"])
+def test_a_cell_naming_no_destination_is_unrouted(cell):
+    text = f"| # | Routed to |\n|---|---|\n| B1 | {cell} |\n"
+    [f] = cortex.parse_handoff(text)
+    assert not f.routed
+
+
+def test_a_finding_outside_a_full_table_is_still_counted():
+    text = "| # | Item |\n|---|---|\n| B1 | no routing column |\n\n| B2 | no header |\n"
+    found = cortex.parse_handoff(text)
+    assert [f.ident for f in found] == ["B1", "B2"]
+    assert not any(f.routed or f.tagged for f in found)
+
+
+def test_fenced_rows_are_not_findings():
+    assert cortex.parse_handoff("```\n| B1 | an example |\n```\n") == []
+
+
+def test_a_fully_routed_handoff_has_no_problems(tmp_path):
+    assert _handoff_problems(_handoff(tmp_path, HANDOFF)) == []
+
+
+def test_handoff_problems_name_each_kind_and_the_findings(tmp_path):
+    text = (HANDOFF.replace("PyAutoReduce#101", "not filed").replace("| LENS | G1", "| - | G1")
+            .replace("none: superseded by B1", "-"))
+    assert _handoff_problems(_handoff(tmp_path, text)) == [
+        "single has findings routed nowhere: B1, G2",
+        "single has findings with no STAR or LENS tag: G1"]
+
+
+def test_a_missing_or_empty_handoff_is_one_problem(tmp_path):
+    root = _handoff(tmp_path)
+    [missing] = _handoff_problems(root)
+    assert "no handoff file" in missing
+    path = tmp_path / "single" / cortex.HANDOFF_FILE
+    path.parent.mkdir(parents=True)
+    path.write_text("# Handoff\n")
+    [empty] = _handoff_problems(root)
+    assert "lists no findings" in empty
+
+
+@pytest.mark.parametrize("writeup", [None, "none", "autolens_workspace"])
+def test_only_the_reduction_writeup_owes_a_handoff(tmp_path, writeup):
+    root = _handoff(tmp_path, writeup=writeup)
+    assert _handoff_problems(root) == [] and _problems(root) == []
+
+
+def test_a_folder_on_another_machine_owes_nothing_here(tmp_path):
+    root = _handoff(tmp_path)
+    (tmp_path / "single").rmdir()
+    assert _handoff_problems(root) == []
+    r = _run("handoff", "single", root=root)
+    assert r.returncode == 0 and "not on this machine" in r.stdout
+
+
+def test_check_never_reads_the_handoff_file(tmp_path):
+    root = _handoff(tmp_path)
+    assert _handoff_problems(root) and _problems(root) == []
+
+
+def test_retire_warns_about_the_handoff_and_still_retires(tmp_path):
+    root = _handoff(tmp_path, HANDOFF.replace("PyAutoReduce#101", ""))
+    r = _run("retire", "single", "--why", "done", "--today", TODAY, root=root)
+    assert r.returncode == 0 and r.stdout == "retired single\n"
+    assert "warning: single has findings routed nowhere: B1" in r.stderr
+    assert cortex.load_projects(root)[0]["single"]["status"] == "retired"
+
+
+def test_handoff_lists_each_finding_with_its_destination(tmp_path):
+    root = _handoff(tmp_path, HANDOFF.replace("PyAutoReduce#101", "not filed"))
+    before = (root / "projects.yaml").read_text()
+    r = _run("handoff", "single", root=root)
+    assert r.returncode == 0, r.stderr
+    assert "UNROUTED (not filed)" in r.stdout and "draft/bug/autoreduce/two.md" in r.stdout
+    assert r.stdout.endswith("single: 4 findings, 3 routed, 1 unrouted, 0 untagged\n")
+    assert (root / "projects.yaml").read_text() == before
+    assert _run("handoff", "nobody", root=root).returncode == 1
+
+
+def test_handoff_without_a_file_or_a_writeup_says_so(tmp_path):
+    r = _run("handoff", "single", root=_handoff(tmp_path, writeup=None))
+    assert r.returncode == 0
+    assert "no handoff is expected" in r.stdout and "no handoff file" in r.stdout
+
+
+@pytest.mark.parametrize("value,message", [
+    ('""', "writeup is empty"),
+    ("a/path", "writeup must be 'none' or a bare"),
+])
+def test_check_rejects_a_writeup_that_is_not_a_bare_name(tmp_path, value, message):
+    root = _handoff(tmp_path, writeup=value)
+    assert any(message in p for p in _problems(root)), _problems(root)
+
+
+def test_birth_writes_the_writeup_only_when_given(tmp_path):
+    root = _copy(tmp_path)
+    assert _run(*BIRTH, root=root).returncode == 0
+    assert "writeup" not in cortex.load_projects(root)[0]["fresh"]
+    other = _copy(tmp_path / "b")
+    assert _run(*BIRTH, "--writeup", "autoreduce_workspace", root=other).returncode == 0
+    assert cortex.load_projects(other)[0]["fresh"]["writeup"] == "autoreduce_workspace"
+    third = _copy(tmp_path / "c")
+    r = _run(*BIRTH, "--writeup", "a/path", root=third)
+    assert r.returncode == 1 and "writeup must be" in r.stderr

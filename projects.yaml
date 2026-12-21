@@ -34,6 +34,8 @@
 #                                 # issue block and board card link it; empty is drift
 #     campaign_file: <path>       # OPTIONAL — the PyAutoFit campaign.yaml (REFERENCE.md)
 #     digest: <path>              # OPTIONAL — the pulled campaign digest.json (REFERENCE.md)
+#     writeup: <name | none>      # OPTIONAL — the workspace its findings are written up in; on
+#                                 # `autoreduce_workspace` the project owes a handoff file
 #
 # Scalars are bare unless they contain `#`, `:` or edge spaces (then "..."
 # with no escapes); comments on their own line or after ` #`; no block lists,
@@ -585,6 +587,7 @@ reduce_hst_f814w:
   witness_file: results/**/*.json
   partition: ral
   status: active
+  writeup: autoreduce_workspace
 reduce_hst_f160w:
   remote: none
   local_path: /mnt/c/Users/Jammy/Workspace/Science/development/reduce_hst_f160w
@@ -597,6 +600,7 @@ reduce_hst_f160w:
   witness_file: results/**/*.json
   partition: both
   status: active
+  writeup: autoreduce_workspace
 
 shear_origins_hst:
   remote: none

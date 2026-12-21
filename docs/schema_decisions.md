@@ -578,3 +578,13 @@ Choices made in phase 2 — the conductor, the board and the workflows
     from the public board — the link reveals only that a section exists, the
     login guards the content. It is a link, not a fact about the science: the
     Cortex never reads the site.
+
+68. **`projects.yaml` gains an optional `writeup`, and a handoff file is read
+    but never enforced** (2026-12-21, PyAutoBrain#891; data-reduction phase
+    3). `writeup` is a bare repo name or `none`. On `autoreduce_workspace`
+    the project owes `wiki/project/handoff_pyautoreduce.md`, whose findings
+    each name where they went. `retire` and the Brain's `cortex drift` warn
+    about a missing file and about unrouted or untagged findings; nothing
+    fails, and `check` does not look, because the file is on the laptop and
+    `check` runs in CI. Why: two finished reduction projects left findings
+    that were never filed.
