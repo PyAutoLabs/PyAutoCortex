@@ -11,7 +11,7 @@ One ledger per science project: what is on the cluster right now, what the human
 | Where | Count |
 |-------|------:|
 | [Running](#projects) | 3 |
-| [Open](#projects) | 22 |
+| [Open](#projects) | 21 |
 | [Active](#active) | 16 |
 | [Dormant](#dormant) | 2 |
 | [Retired](#retired) | 22 |
@@ -478,7 +478,7 @@ Development projects (`development/`): exploratory work that develops or validat
 | Development | Count |
 |-------|------:|
 | Running | 1 |
-| Open | 4 |
+| Open | 3 |
 | Projects | 10 |
 
 ### Summary
@@ -493,7 +493,7 @@ Development projects (`development/`): exploratory work that develops or validat
 | ic50_workspace | 0 | 0 | 2026-10-29 |
 | dm_sightlines | 0 | 0 | 2026-11-25 |
 | adapt_snr_cap | 1 | 1 | 2026-11-25 |
-| erc_angular_structure | 0 | 1 | 2026-12-21 |
+| erc_angular_structure | 0 | 0 | 2026-12-21 |
 | galaxy_sightlines | 0 | 0 | 2026-12-03 |
 | internal_shear | 0 | 2 | 2026-12-20 |
 | reduce_hst_f160w | 0 | 0 | 2026-12-12 |
@@ -757,7 +757,7 @@ active · both · no issue yet
 
 </details>
 
-<details id="project-erc_angular_structure"><summary><b>erc_angular_structure</b> — Measure angular mass structure in galaxies with Euclid strong lenses · 0 running · 1 open · updated 2026-12-21</summary>
+<details id="project-erc_angular_structure"><summary><b>erc_angular_structure</b> — Measure angular mass structure in galaxies with Euclid strong lenses · no runs recorded · updated 2026-12-21</summary>
 
 **Registered:** 2026-11-26
 
@@ -767,7 +767,7 @@ active · both · no issue yet
 
 **Current position**
 
-Testing the fit set-up difference: 200 real DR1 lenses refitted with the library pipeline on RAL (423958), to compare with the catalogue. Stage 2 analysis done (results/geometry/stage2/summary.md).
+Refit test done (results/geometry/refit/summary.md): stage 2 tension is largely the fit set-up; calibration must be built with the vis_pix pipeline and structured sources. Awaiting the human.
 
 <details><summary title="Copy resume prompt for erc_angular_structure">📋</summary>
 
@@ -777,19 +777,17 @@ Use the cortex skill. — resume erc_angular_structure: read PyAutoCortex projec
 
 </details>
 
-**Runs** (1)
+**Runs** (0)
 
-| Job | State | Partition | Date | Description |
-|---|---|---|---|---|
-| `423958` | open | ral | 12-21 | refit of 200 real DR1 lenses with the stage 2 library pipeline (parametric source, exact DR1 lens light subtracted), 20 tasks x 10 |
+_nothing on the cluster_
 
-<details><summary>Recent log — 5 of 10 entries</summary>
+<details><summary>Recent log — 5 of 11 entries</summary>
 
+- 2026-12-21 — *run* — 423958 finished — wall 0:39: refit of 200 real DR1 lenses with the stage 2 library pipeline (parametric source, exact DR1 lens light subtracted), 20 tasks x 10 — 200 of 200 refitted, 0 errors, 91 solved; catalogue masses rounder than parametric refit (e1 0.094 vs 0.137); parametric fit unstable on real sources
 - 2026-12-21 — *run* — 423958 submitted: refit of 200 real DR1 lenses with the stage 2 library pipeline (parametric source, exact DR1 lens light subtracted), 20 tasks x 10
 - 2026-12-21 — *run* — 423953 finished — wall 0:02: refit data extraction: DR1 vis_pix dataset and lens-light images for 200 primary lenses into bundle.npz — 200 of 200 extracted
 - 2026-12-21 — *run* — 423953 submitted: refit data extraction: DR1 vis_pix dataset and lens-light images for 200 primary lenses into bundle.npz
 - 2026-12-20 — *run* — 422946 finished — wall 2:47: geometry stage 2 DR1-matched calibration library, tasks 1-49: 30 lenses per cut-out, 1 CPU, 6 h; ~30 core-hours in all (commit 0638656) — tasks 1-49 complete; 1,500 of 1,500 lenses, 1,423 solved, 425 with start disagreement; 62 core-hours; pulled to ~/Code/PyAutoLabs/scratch/erc_geometry_stage2_ral
-- 2026-12-20 — *run* — 422995 finished — wall 0:43: geometry stage 2 task 0, after the smoke job 422945 ends (resumes its per-lens JSONs) — task 0 complete, 30 lenses
 
 [full log](https://github.com/PyAutoLabs/PyAutoCortex/blob/main/projects/erc_angular_structure.md)
 
