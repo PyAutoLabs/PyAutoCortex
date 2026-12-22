@@ -615,3 +615,17 @@ shear_origins_hst:
   partition: ral
   status: active
   note: born 2026-12-18 for the paper Writing/papers/internal_shear; reloads the chain of active/slacs_bells_subhalo_grid read only and adds line-of-sight and stars + gNFW mass fits; no git yet
+
+slacs_reductions:
+  remote: none
+  local_path: /mnt/c/Users/Jammy/Workspace/Science/active/slacs_reductions
+  ral_root: /mnt/ral/jnightin/active/slacs_reductions
+  mirror: none
+  sync_cli: hpc/sync
+  sync_verbs: [push, pull, logs, sync, push-data-init, pull-full, status, plan, pilot, resubmit, report, act, results, publish, submit, push-submit, jobs, sacct, cancel, wait-and-pull, tail, du, check, clear-logs]
+  ledger: wiki/project/state.md
+  assistant: autoreduce_assistant
+  witness_file: results/**/*.json
+  partition: ral
+  status: active
+  note: born 2026-12-22; production reductions into Science/dataset/slacs, pinned to PyAutoReduce 2026.12.22.1; no git yet
