@@ -566,3 +566,25 @@ Choices made in phase 2 — the conductor, the board and the workflows
     undivided list. **No `category` or `intent` field** (human ruling,
     2026-11-19): a second copy of the category in `projects.yaml` would be
     one more thing to drift, and moving the folder is what changes the kind.
+
+67. **`projects.yaml` gains an optional `results_site` link** (2026-12-10,
+    PyAutoFit#1843; results-library slice 6e). The value is an `https://` URL —
+    the project's section (`/<project key>/`) of the private results site,
+    behind a Cloudflare Access login — or `none`; an empty value is drift, as
+    for `note`. When set, the italic metadata line of the project's
+    `issue_block` carries a "results site →" link, and so does its board card
+    once the Brain's cortex conductor (which renders the board) reads the
+    field; rows without it render byte-identically. Why: the human approved linking the private site
+    from the public board — the link reveals only that a section exists, the
+    login guards the content. It is a link, not a fact about the science: the
+    Cortex never reads the site.
+
+68. **`projects.yaml` gains an optional `writeup`, and a handoff file is read
+    but never enforced** (2026-12-21, PyAutoBrain#891; data-reduction phase
+    3). `writeup` is a bare repo name or `none`. On `autoreduce_workspace`
+    the project owes `wiki/project/handoff_pyautoreduce.md`, whose findings
+    each name where they went. `retire` and the Brain's `cortex drift` warn
+    about a missing file and about unrouted or untagged findings; nothing
+    fails, and `check` does not look, because the file is on the laptop and
+    `check` runs in CI. Why: two finished reduction projects left findings
+    that were never filed.
