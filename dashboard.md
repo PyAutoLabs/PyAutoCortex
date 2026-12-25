@@ -11,8 +11,8 @@ One ledger per science project: what is on the cluster right now, what the human
 | Where | Count |
 |-------|------:|
 | [Running](#projects) | 3 |
-| [Open](#projects) | 19 |
-| [Active](#active) | 16 |
+| [Open](#projects) | 25 |
+| [Active](#active) | 17 |
 | [Dormant](#dormant) | 2 |
 | [Retired](#retired) | 23 |
 
@@ -47,8 +47,8 @@ Paper-bound science projects (`active/`, and `complete/` or `archive/` once reti
 | Science | Count |
 |-------|------:|
 | Running | 2 |
-| Open | 18 |
-| Projects | 8 |
+| Open | 24 |
+| Projects | 9 |
 
 ### Summary
 
@@ -57,6 +57,7 @@ Paper-bound science projects (`active/`, and `complete/` or `archive/` once reti
 | Project | Running | Open | Last update |
 |---|---:|---:|---|
 | sdssj0946_subhalo_v2 | 0 | 0 | 2026-11-29 |
+| slacs_bells_subhalo_grid | 0 | 6 | 2026-12-17 |
 | cowls_diana_v2 | 0 | 1 | 2026-12-03 |
 | stars_dm_slope_hst | 0 | 2 | 2026-12-17 |
 | reduce_hst_f814w | 2 | 0 | 2026-12-12 |
@@ -137,6 +138,60 @@ _nothing on the cluster_
 [full log](https://github.com/PyAutoLabs/PyAutoCortex/blob/main/projects/sdssj0946_subhalo_v2.md) · [results site →](https://pyauto-results-site.pages.dev/sdssj0946_subhalo_v2/)
 
 active · gpu · no issue yet
+
+</details>
+
+</details>
+
+<details id="project-slacs_bells_subhalo_grid"><summary><b>slacs_bells_subhalo_grid</b> — Dark-subhalo 2x2 grid search on SLACS, BELLS and simulated lenses · 0 running · 6 open · updated 2026-12-17</summary>
+
+**Registered:** 2026-11-26
+
+**Local:** `` /mnt/c/Users/Jammy/Workspace/Science/active/slacs_bells_subhalo_grid ``
+
+**RAL:** `` /mnt/ral/jnightin/active/slacs_bells_subhalo_grid ``
+
+**Current position**
+
+Rerun from scratch 2026-12-17 on north-up data (SLACS rotated 90 deg + WCS, BELLS WCS; Science/dataset/_north_up_20261217) and library mains of 2026-12-17 (PyAuto_wt/slacs-bells-v4), subhalo as NFWM200Sph with free c200. Chains 422718 (pilot), 422722; grids 422719/422721, 422723-422831. Old output in output_pre_north_up_20261217 (old frame).
+
+<details><summary title="Copy resume prompt for slacs_bells_subhalo_grid">📋</summary>
+
+```
+Use the cortex skill. — resume slacs_bells_subhalo_grid: read PyAutoCortex projects/slacs_bells_subhalo_grid.md (Now, Runs, Log) and then /mnt/c/Users/Jammy/Workspace/Science/active/slacs_bells_subhalo_grid/wiki/project/state.md and the assistant autolens_assistant's AGENTS.md; tell me where I left off and what I said I would do next. Submit nothing and log nothing until I say.
+```
+
+</details>
+
+**Runs** (6)
+
+| Job | State | Partition | Date | Description |
+|---|---|---|---|---|
+| `422835` | open | ral | 12-17 | 2x2 subhalo grid SDSSJ1116+0915, afterok 422834_52; replaces 422822 |
+| `422834` | open | ral | 12-17 | SDSSJ1116+0915 (52) chain resubmitted with mass_total[1] slope prior Uniform(1.8, 3.0); replaces 422722_52 (cancelled after 41 min in source_lp[1], resumed fro… |
+| `422723` | open | ral | 12-17 | subhalo[1]_[grid] 2x2 NFWM200Sph on north-up data, slacs-bells-v4, 240 h: 55 single-task jobs 422723-422729, 422784-422831, afterok on their 422722 task |
+| `422722` | open | ral | 12-17 | SLaM chain from scratch on north-up data, slacs-bells-v4, the other 55 lenses: tasks 0-8,10-12,17-42,44-48,50-61 |
+| `422719` | open | ral | 12-17 | subhalo[1]_[grid] 2x2 dark NFWM200Sph (free c200) on north-up data, slacs-bells-v4, 240 h: grids 422719 (13), 422721 (43), afterok per chain task |
+| `422718` | open | ral | 12-17 | pilot SLaM chain from scratch on north-up data (SLACS rot90 + WCS, BELLS WCS), library mains of 2026-12-17 (pinned PyAuto_wt/slacs-bells-v4), tasks 13 slacs094… |
+
+<details><summary>Full descriptions (2 shortened above)</summary>
+
+- `422834` — SDSSJ1116+0915 (52) chain resubmitted with mass_total[1] slope prior Uniform(1.8, 3.0); replaces 422722_52 (cancelled after 41 min in source_lp[1], resumed from its checkpoint)
+- `422718` — pilot SLaM chain from scratch on north-up data (SLACS rot90 + WCS, BELLS WCS), library mains of 2026-12-17 (pinned PyAuto_wt/slacs-bells-v4), tasks 13 slacs0946+1006 and 43 SDSSJ0113+0250
+
+</details>
+
+<details><summary>Recent log — 5 of 62 entries</summary>
+
+- 2026-12-17 — *run* — 422835 submitted: 2x2 subhalo grid SDSSJ1116+0915, afterok 422834_52; replaces 422822
+- 2026-12-17 — *run* — 422834 submitted: SDSSJ1116+0915 (52) chain resubmitted with mass_total[1] slope prior Uniform(1.8, 3.0); replaces 422722_52 (cancelled after 41 min in source_lp[1], resumed from its checkpoint)
+- 2026-12-17 — *note* — actually raise to 1.8 (SDSSJ1116+0915 mass_total[1] PowerLaw slope lower limit)
+- 2026-12-17 — *run* — 422723 submitted: subhalo[1]_[grid] 2x2 NFWM200Sph on north-up data, slacs-bells-v4, 240 h: 55 single-task jobs 422723-422729, 422784-422831, afterok on their 422722 task
+- 2026-12-17 — *run* — 422722 submitted: SLaM chain from scratch on north-up data, slacs-bells-v4, the other 55 lenses: tasks 0-8,10-12,17-42,44-48,50-61
+
+[full log](https://github.com/PyAutoLabs/PyAutoCortex/blob/main/projects/slacs_bells_subhalo_grid.md)
+
+active · ral · no issue yet
 
 </details>
 
