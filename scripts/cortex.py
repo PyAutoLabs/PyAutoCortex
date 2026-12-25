@@ -35,6 +35,7 @@ Usage:
     python3 scripts/cortex.py retire <project> --why "<one line>"   # a project's row
     python3 scripts/cortex.py sync-runs <project> --digest <digest.json> [--dry-run]
     python3 scripts/cortex.py library <project> <index_dir> [--name NAME] [--dry-run]
+    python3 scripts/cortex.py handoff <project>                     # its findings and where each went
 
 Exit codes: 0 = done · 1 = drift or a refused edit · 2 = bad arguments.
 """
@@ -48,6 +49,7 @@ import re
 import sys
 from datetime import date, datetime
 from pathlib import Path
+from typing import NamedTuple
 
 import yaml
 
@@ -72,13 +74,21 @@ RUN_STATES = ("open", "running")
 SUMMARY_MAX_WORDS = 15
 #: the board's window on the log.
 LOG_WINDOW = 5
+#: how much of a finding's text `handoff` prints.
+HANDOFF_CLIP = 100
 
 PROJECT_FIELDS = ("remote", "local_path", "ral_root", "mirror", "sync_cli",
                   "sync_verbs", "ledger", "assistant", "witness_file", "partition",
                   "status")
-PROJECT_OPTIONAL_FIELDS = ("note", "campaign_file", "digest")
+PROJECT_OPTIONAL_FIELDS = ("note", "results_site", "campaign_file", "digest", "writeup")
 #: the optional campaign fields: paths relative to `local_path` (or absolute).
 CAMPAIGN_FIELDS = ("campaign_file", "digest")
+#: the `writeup` whose projects must hand their findings over, and the file
+#: (relative to `local_path`) they do it in.
+HANDOFF_WRITEUP = "autoreduce_workspace"
+HANDOFF_FILE = "wiki/project/handoff_pyautoreduce.md"
+#: `results_site`: the project's section of the private results site, or `none`.
+RESULTS_SITE_RE = re.compile(r"^(?:none|https://[^\s/]+(?:/\S*)?)$")
 PARTITIONS = ("gpu", "ral", "both")
 PROJECT_STATUSES = ("active", "dormant", "planned", "retired")
 
@@ -98,6 +108,18 @@ ISSUE_RE = re.compile(
     r"^(?:none|(?<![\w/])[A-Za-z0-9_.-]+#\d+|"
     r"https://github\.com/[\w.-]+/[\w.-]+/issues/\d+)$")
 DEFAULT_ISSUE_OWNER = "PyAutoLabs"
+#: a handoff finding's id, once `*` and backticks are stripped: B1, F2, G3.
+FINDING_ID_RE = re.compile(r"^[A-Z]+\d+$")
+#: what a `Routed to` cell must hold one of: an issue (`Repo#N`), a Mind
+#: prompt, an epic phase, or `none: <reason>` for a finding dropped on purpose.
+ROUTED_RES = (
+    re.compile(r"[A-Za-z][\w.-]*#\d+"),
+    re.compile(r"(?<![\w./-])(?:PyAutoMind/)?(?:draft|active|complete)/[\w./-]+\.md\b"),
+    re.compile(r"\bphase\s+\d+[a-z]?\b", re.I),
+    re.compile(r"^none:.*\w", re.I),
+)
+EVIDENCE_TAG_RE = re.compile(r"\b(?:STAR|LENS)\b")
+TABLE_RULE_RE = re.compile(r"^\|?\s*:?-+:?\s*(?:\|\s*:?-+:?\s*)*\|?$")
 RUN_LINE_RE = re.compile(
     r"^- (?P<ident>\d+(?:_\d+|_\[[\d,\-]+\])?) — (?P<state>open|running) — "
     r"(?P<partition>[a-z][a-z0-9_-]*) — (?P<date>\d{4}-\d{2}-\d{2}) — (?P<what>\S.*)$")
@@ -283,10 +305,15 @@ def _finish_row(key: str, row: dict, problems: "list[str]") -> None:
             problems.append(f"projects.yaml: {key}.{f} must be an absolute path")
     if row.get("mirror") and row["mirror"] != "none" and not row["mirror"].startswith("/"):
         problems.append(f"projects.yaml: {key}.mirror must be an absolute path or none")
-    assistant = row.get("assistant")
-    if assistant and assistant != "none" and not re.match(r"^[A-Za-z0-9_.-]+$", assistant):
-        problems.append(f"projects.yaml: {key}.assistant must be 'none' or a bare "
-                        f"workspace-relative directory name (got {assistant!r})")
+    for f in ("assistant", "writeup"):
+        name = row.get(f)
+        if name and name != "none" and not re.match(r"^[A-Za-z0-9_.-]+$", name):
+            problems.append(f"projects.yaml: {key}.{f} must be 'none' or a bare "
+                            f"workspace-relative directory name (got {name!r})")
+    site = row.get("results_site")
+    if site and site.strip() and not RESULTS_SITE_RE.match(site):
+        problems.append(f"projects.yaml: {key}.results_site must be an https URL or none "
+                        f"(got {site!r})")
     for f in CAMPAIGN_FIELDS:
         value = row.get(f)
         if not value:
@@ -723,6 +750,12 @@ def issue_url(ref: str) -> str:
     return f"https://github.com/{DEFAULT_ISSUE_OWNER}/{repo}/issues/{n}"
 
 
+def results_site(row: dict) -> str:
+    """The row's results-site URL, or "" when it has none (absent or `none`)."""
+    site = (row.get("results_site") or "").strip()
+    return site if site and site != "none" else ""
+
+
 def issue_block(led: Ledger, row: dict, n: int = LOG_WINDOW, home: str = "") -> str:
     """The concise, human-readable ledger that sits at the top of a project's
     issue: Now, the runs on the cluster, the last `n` entries. Markdown, fenced
@@ -731,7 +764,9 @@ def issue_block(led: Ledger, row: dict, n: int = LOG_WINDOW, home: str = "") -> 
     out = [ISSUE_BEGIN.format(key=led.key),
            f"**{led.key}** — {led.summary}  ",
            f"_{row.get('status', '?')} · ledger: [{led.rel}]({link})"
-           + (f" · updated {led.updated()}" if led.updated() else "") + "_",
+           + (f" · updated {led.updated()}" if led.updated() else "")
+           + (f" · [results site →]({site})" if (site := results_site(row)) else "")
+           + "_",
            "", "**Now**", "", led.now or "_(nothing yet)_", "", "**Runs**", ""]
     if led.runs:
         out += [f"- `{r.ident}` — {r.state} — {r.partition} — {r.date} — {r.text()}"
@@ -770,6 +805,134 @@ def cmd_issue(args) -> int:
     led = _ledger_at(args.root, args.project)
     projects, _ = load_projects(args.root)
     print(issue_block(led, projects.get(args.project, {}), args.n), end="")
+    return 0
+
+
+# --------------------------------------------------------------------------- #
+# the handoff file (REFERENCE.md "The handoff file") — read, never written, and
+# never by `check`: it lives in the project's folder, on one machine
+# --------------------------------------------------------------------------- #
+class Finding(NamedTuple):
+    ident: str
+    item: str
+    tag: str
+    routed_to: str
+    section: str
+
+    @property
+    def routed(self) -> bool:
+        return any(r.search(self.routed_to) for r in ROUTED_RES)
+
+    @property
+    def tagged(self) -> bool:
+        return bool(EVIDENCE_TAG_RE.search(self.tag))
+
+
+def _cells(line: str) -> "list[str]":
+    """The cells of one markdown table row; `\\|` is a pipe inside a cell."""
+    line = re.sub(r"(?<!\\)\|$", "", line.strip().removeprefix("|"))
+    return [c.strip().replace("\\|", "|") for c in re.split(r"(?<!\\)\|", line)]
+
+
+def _bare(cell: str) -> str:
+    return re.sub(r"[*`]", "", cell).strip()
+
+
+def parse_handoff(text: str) -> "list[Finding]":
+    """Every finding in a handoff file's tables, in order. Columns are found by
+    header name. A finding row in a table with no such column — or under no
+    header at all — still counts, with that cell empty."""
+    out: "list[Finding]" = []
+    lines = text.split("\n")
+    section, fenced = "", False
+    columns: "dict[str, int]" = {}
+    for n, line in enumerate(lines):
+        if line.lstrip().startswith("```"):
+            fenced = not fenced
+        if fenced or "|" not in line:
+            columns = {}
+            if not fenced and re.match(r"^#{1,6} ", line):
+                section = line.lstrip("#").strip()
+            continue
+        cells = _cells(line)
+        below = lines[n + 1].strip() if n + 1 < len(lines) else ""
+        if "|" in below and TABLE_RULE_RE.match(below):
+            columns = {_bare(c).casefold(): i for i, c in enumerate(cells)}
+            continue
+        if not columns and not line.lstrip().startswith("|"):
+            continue  # prose holding a pipe
+
+        def cell(name: str) -> str:
+            at = columns.get(name)
+            return _bare(cells[at]) if at is not None and at < len(cells) else ""
+
+        ident = cell("#") or _bare(cells[0])
+        if FINDING_ID_RE.match(ident):
+            out.append(Finding(ident, cell("item"), cell("evidence tag"),
+                               cell("routed to"), section))
+    return out
+
+
+def handoff_path(row: dict) -> Path:
+    return Path(row.get("local_path") or "") / HANDOFF_FILE
+
+
+def read_handoff(row: dict) -> "list[Finding]":
+    return parse_handoff(handoff_path(row).read_text(encoding="utf-8", errors="replace"))
+
+
+def handoff_problems(key: str, row: dict) -> "list[str]":
+    """What a project owing a write-up has not handed over yet, one message per
+    kind. Warnings: no caller fails on them. Empty when the row's `writeup` is
+    not `HANDOFF_WRITEUP`, or its folder is not on this machine."""
+    if row.get("writeup") != HANDOFF_WRITEUP or not row.get("local_path"):
+        return []
+    if not Path(row["local_path"]).is_dir():
+        return []
+    if not handoff_path(row).is_file():
+        return [f"{key} has no handoff file ({HANDOFF_FILE})"]
+    try:
+        found = read_handoff(row)
+    except OSError as e:
+        return [f"{key}: {HANDOFF_FILE} cannot be read: {e.strerror or e}"]
+    if not found:
+        return [f"{key}: {HANDOFF_FILE} lists no findings"]
+    out = []
+    unrouted = [f.ident for f in found if not f.routed]
+    if unrouted:
+        out.append(f"{key} has findings routed nowhere: {', '.join(unrouted)}")
+    untagged = [f.ident for f in found if not f.tagged]
+    if untagged:
+        out.append(f"{key} has findings with no STAR or LENS tag: {', '.join(untagged)}")
+    return out
+
+
+def cmd_handoff(args) -> int:
+    projects, _ = load_projects(args.root)
+    if args.project not in projects:
+        raise CortexError(f"{args.project} is not a projects.yaml key")
+    row = projects[args.project]
+    if not Path(row.get("local_path") or "").is_dir():
+        print(f"{args.project}: {row.get('local_path')} is not on this machine")
+        return 0
+    if row.get("writeup") != HANDOFF_WRITEUP:
+        print(f"{args.project}: `writeup` is not {HANDOFF_WRITEUP}, so no handoff is expected")
+    if not handoff_path(row).is_file():
+        print(f"{args.project}: no handoff file ({HANDOFF_FILE})")
+        return 0
+    found = read_handoff(row)
+    section = None
+    for f in found:
+        if f.section != section:
+            section = f.section
+            print(f"\n{section}")
+        where = f.routed_to if f.routed else f"UNROUTED ({f.routed_to or 'empty'})"
+        print(f"  {f.ident:<4} {f.tag or 'UNTAGGED':<12} -> {where}")
+        if f.item:
+            print(f"       {f.item[:HANDOFF_CLIP]}{'…' if len(f.item) > HANDOFF_CLIP else ''}")
+    routed = sum(f.routed for f in found)
+    print(f"\n{args.project}: {len(found)} findings, {routed} routed, "
+          f"{len(found) - routed} unrouted, {sum(not f.tagged for f in found)} untagged")
     return 0
 
 
@@ -1321,6 +1484,8 @@ def cmd_birth(args) -> int:
     }
     if args.note:
         row["note"] = args.note
+    if args.writeup is not None:
+        row["writeup"] = args.writeup
     print(birth_project(args.root, args.project, row, args.summary, _today(args),
                         issue=args.issue, now=args.now or ""))
     return 0
@@ -1342,6 +1507,9 @@ def cmd_library(args) -> int:
 
 def cmd_retire(args) -> int:
     print(retire_project(args.root, args.project, args.why, _today(args)))
+    projects, _ = load_projects(args.root)
+    for problem in handoff_problems(args.project, projects[args.project]):
+        print(f"cortex retire: warning: {problem}", file=sys.stderr)
     return 0
 
 
@@ -1431,6 +1599,7 @@ def build_parser() -> argparse.ArgumentParser:
     p.add_argument("--partition", default="ral", choices=PARTITIONS)
     p.add_argument("--status", default="active", choices=PROJECT_STATUSES)
     p.add_argument("--note")
+    p.add_argument("--writeup", help="the workspace its findings are written up in, or none")
     p.add_argument("--summary", required=True, help=f"one line, at most {SUMMARY_MAX_WORDS} words")
     p.add_argument("--issue", default="none", help="Repo#N or an issue URL (default none)")
     p.add_argument("--now", help="the opening `## Now` text")
@@ -1453,6 +1622,12 @@ def build_parser() -> argparse.ArgumentParser:
     p.add_argument("--dry-run", action="store_true", help="print the entry; write nothing")
     _common(p, dated=True)
     p.set_defaults(func=cmd_library)
+
+    p = sub.add_parser("handoff", help="list a project's handoff findings and where each was "
+                                       "routed; writes nothing")
+    p.add_argument("project")
+    _common(p)
+    p.set_defaults(func=cmd_handoff)
 
     p = sub.add_parser("retire", help="retire a project's row (with `birth`, the only verbs "
                                       "that write projects.yaml)")

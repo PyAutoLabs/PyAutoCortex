@@ -12,6 +12,8 @@ The top-1000 DR1 sep1 vis_lp array finished 971 of 1000; 29 hit the 18-hour wall
 
 ## Log
 
+- 2026-12-11 — library — dr1_v5_sample500_census: index 7242982c39e3 — 1559 results (completed 1500, interrupted_valid_ckpt 52, never_started 7)
+- 2026-12-08 — note — results-library 5c census submitted as RAL job 421193 (partition ral, 2 CPU, 24 h; hardened census.sbatch.20261206 via hpc/sync submit, shift 2026-12-08-pm under the Q49 grant). Read-only census of the v5 500-lens sample; replaces 415560, which exited in 1 s because the bundle lacked census.py. Logged as a note because a retired ledger lists no runs; PyAutoCortex#111
 - 2026-11-13 — note — retired: Complete, on the human's decision in the 2026-11-13 project review
 - 2026-11-13 — run — 413331 finished — wall 1:11: LensTwin p4 stellar+dark identifiability: 5 DR1 lenses x {NFW, gNFW free slope} x 5 seeds (50 tasks, twins/stellar_dark_identifiability/submit_ral, private lib main bf18d5c/7efb52a, NumPy route) — sacct checked 2026-11-13: 50 completed
 - 2026-11-13 — run — 402912 finished — wall 6:00: DR1 SED fill 4 pass 2 (retry) part 04/4 (euclid_dr1_sed_fill4_retry_p04): indices 0-862 of sed_fill_20261009/part04.txt; same script submit_sersic_waveband_sed_fill_20261010 and manifest; afterany on pass 1 400282/400308/400309/400310 (old, running tasks) and 402719-402722; complete tiles exit at once and tiles with vis given up are skipped, so it reruns only what is still incomplete; %25, 6 h, partition ral only, --nice=100 — sacct checked 2026-11-13: 824 completed, 2 timeout, 37 failed
